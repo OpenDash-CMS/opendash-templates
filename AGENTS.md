@@ -34,3 +34,15 @@ Every template or collection under `library/items/` should be reviewed through f
 - **OpenDash CLI:** Resolve via `OPENDASH_BIN` or sibling checkout (`../opendash-cms/cms/target/debug/opendash` on macOS/Linux, `..\opendash-cms\cms\target\debug\opendash.exe` on Windows).
 - **Schema Probe:** Run `"$OPENDASH_BIN" docs --ai` (or inspect `opendash://docs/ai`, `opendash://blocks/digest`, `opendash://schemas/builder`) before authoring new block layouts, and export Studio drafts with `"$OPENDASH_BIN" cloud-library export`.
 - **Authoring Skills:** Install `opendash-theme-kit` from `../opendash-cms/cms/packages/opendash-theme-kit` when authoring/reviewing OpenDash UI outside `opendash-cms`.
+
+### Bundled Design Intelligence (`.agents/skills/ui-ux-pro-max`)
+
+- **Collection Design System Briefs:** Generate structured moodboard/design-system specs into `research/` before authoring templates:
+  ```bash
+  python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<niche> <style>" --design-system -p "<Collection Name>" --persist --output-dir research
+  ```
+- **Targeted Design Review Lookups:** Query domain rules (`style`, `color`, `typography`, `ux`, `landing`) during 4-lens critiques:
+  ```bash
+  python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<query>" --domain <style|color|typography|ux|landing>
+  ```
+- **OpenDash Portability Bridge:** Use `ui-ux-pro-max` font pairings, hex palettes, and layout patterns as design-brief intelligence only — never paste external `fonts.googleapis.com` or CDN links into `library/items/`, and always translate layouts into portable `core/*` block props and `"$media:<key>"` local assets.

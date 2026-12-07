@@ -10,6 +10,10 @@ Design research workspace, multi-style review framework, and portable **`CloudLi
 
 ```text
 opendash-templates/
+├── .agents/
+│   └── skills/
+│       ├── README.md                # Bundled design skill manifest & upstream tracking
+│       └── ui-ux-pro-max/           # Searchable UI/UX styles, palettes, typography & UX rules
 ├── AGENTS.md                        # CloudLibraryV1 guardrails & 4-lens Design Review gates
 ├── README.md                        # Overview & authoring/validation/packaging quickstart
 ├── research/
@@ -32,6 +36,12 @@ opendash-templates/
 ### 1. Research & Design a Collection
 
 Copy [research/TEMPLATE-BRIEF.md](research/TEMPLATE-BRIEF.md) to `research/<collection-slug>/brief.md`, lock the aesthetic direction and anti-slop guardrails, and map every section to portable OpenDash `core/*` blocks.
+
+Use the bundled [`ui-ux-pro-max`](.agents/skills/ui-ux-pro-max/SKILL.md) design intelligence skill to generate a palette, font pairing, and anti-pattern baseline for each collection:
+
+```bash
+python3 .agents/skills/ui-ux-pro-max/scripts/search.py "bento saas developer tools" --design-system -p "OpenDash Bento"
+```
 
 ### 2. Export from Studio or Author into `library/`
 
