@@ -9,6 +9,7 @@ import json
 import math
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,8 @@ SCHEMA_VERSION = 1
 MAX_ITEMS = 1000
 MAX_ASSETS = 24
 MAX_MEDIA_BYTES = 8 * 1024 * 1024
+MAX_IMAGE_DIMENSION = 6000
+MAX_IMAGE_PIXELS = 20_000_000
 MAX_TOTAL_ASSETS_BYTES = 48 * 1024 * 1024
 MAX_ITEM_BYTES = 2 * 1024 * 1024
 MAX_INDEX_BYTES = 2 * 1024 * 1024
@@ -163,16 +166,86 @@ def load_catalog_taxonomy(path: Path, label: str) -> tuple[list[dict[str, Any]],
     return entries, keys
 
 
+def validate_image_bounds(data: bytes, expected_mime: str | None, label: str) -> tuple[int, int]:
+    """Verify WebP/PNG/JPEG container headers and enforce OpenDash CMS 6000px / 20MP bounds."""
+    actual_mime: str | None = None
+    dims: tuple[int, int] | None = None
+
+    if len(data) >= 24 and data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR":
+        actual_mime = "image/png"
+        dims = struct.unpack_from(">II", data, 16)
+    elif len(data) >= 25 and data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        actual_mime = "image/webp"
+        chunk = data[12:16]
+        if chunk == b"VP8 " and len(data) >= 30 and data[23:26] == b"\x9d\x01\x2a":
+            w, h = struct.unpack_from("<HH", data, 26)
+            dims = (w & 0x3FFF, h & 0x3FFF)
+        elif chunk == b"VP8L" and data[20] == 0x2F:
+            bits = int.from_bytes(data[21:25], "little")
+            dims = ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+        elif chunk == b"VP8X" and len(data) >= 30:
+            w = int.from_bytes(data[24:27], "little") + 1
+            h = int.from_bytes(data[27:30], "little") + 1
+            dims = (w, h)
+    elif len(data) >= 4 and data[:2] == b"\xff\xd8":
+        pos = 2
+        n = len(data)
+        while pos + 2 <= n:
+            if data[pos] != 0xFF:
+                break
+            while pos < n and data[pos] == 0xFF:
+                pos += 1
+            if pos >= n:
+                break
+            marker = data[pos]
+            pos += 1
+            if marker in (0x00, 0x01, 0xD8) or (0xD0 <= marker <= 0xD7):
+                continue
+            if marker in (0xD9, 0xDA) or pos + 2 > n:
+                break
+            seg_len = int.from_bytes(data[pos : pos + 2], "big")
+            if seg_len < 2 or pos + seg_len > n:
+                break
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                if pos + 7 <= n:
+                    h, w = struct.unpack_from(">HH", data, pos + 3)
+                    actual_mime = "image/jpeg"
+                    dims = (w, h)
+                break
+            pos += seg_len
+
+    if actual_mime is None or dims is None:
+        raise ValueError(f"{label}: corrupted or unrecognized image container.")
+    if expected_mime is not None and actual_mime != expected_mime:
+        raise ValueError(f"{label}: actual format '{actual_mime}' mismatches '{expected_mime}'.")
+    w, h = dims
+    if not (1 <= w <= MAX_IMAGE_DIMENSION and 1 <= h <= MAX_IMAGE_DIMENSION):
+        raise ValueError(
+            f"{label}: image dimensions {w}x{h} exceed OpenDash CMS {MAX_IMAGE_DIMENSION}x{MAX_IMAGE_DIMENSION} limit.",
+        )
+    if w * h > MAX_IMAGE_PIXELS:
+        raise ValueError(
+            f"{label}: image pixel count {w * h} exceeds {MAX_IMAGE_PIXELS} limit.",
+        )
+    return dims
+
+
 def _optional_preview_file(source_dir: Path, rel: str | None, fallback_rel: str) -> tuple[str | None, Path | None]:
     if rel:
         path = safe_rel_path(source_dir, rel)
-        size = path.stat().st_size
-        if not (0 < size <= MAX_MEDIA_BYTES):
+        raw = path.read_bytes()
+        if not (0 < len(raw) <= MAX_MEDIA_BYTES):
             raise ValueError(f"Preview '{rel}' exceeds size bounds (1B..8MiB).")
+        validate_image_bounds(raw, EXT_TO_MIME.get(path.suffix.lower()), f"preview '{rel}'")
         return rel, path
     candidate = source_dir / fallback_rel
-    if candidate.is_file() and candidate.stat().st_size <= MAX_MEDIA_BYTES:
-        return fallback_rel, candidate.resolve()
+    if candidate.is_file():
+        resolved = candidate.resolve()
+        raw = resolved.read_bytes()
+        if len(raw) > MAX_MEDIA_BYTES:
+            raise ValueError(f"Preview '{fallback_rel}' exceeds 8MiB.")
+        validate_image_bounds(raw, EXT_TO_MIME.get(resolved.suffix.lower()), f"preview '{fallback_rel}'")
+        return fallback_rel, resolved
     return None, None
 
 
@@ -266,6 +339,7 @@ def validate_and_collect(source_dir: Path, *, allow_empty: bool = False) -> dict
             asset_bytes = asset_file.read_bytes()
             if not (0 < len(asset_bytes) <= MAX_MEDIA_BYTES):
                 raise ValueError(f"{slug}: asset '{asset.get('url')}' out of size bounds.")
+            validate_image_bounds(asset_bytes, mime, f"{slug}: asset '{asset.get('url')}'")
             total_asset_bytes += len(asset_bytes)
             if total_asset_bytes > MAX_TOTAL_ASSETS_BYTES:
                 raise ValueError(f"{slug}: total assets exceed 48 MiB.")
@@ -844,6 +918,7 @@ def cmd_asset_entry(args: argparse.Namespace) -> int:
     raw = asset_path.read_bytes()
     if not (0 < len(raw) <= MAX_MEDIA_BYTES):
         raise ValueError(f"Asset size ({len(raw)} bytes) outside allowed 1B..8MiB range.")
+    validate_image_bounds(raw, mime, f"asset '{asset_path.name}'")
 
     key = args.key or re.sub(r"[^a-z0-9_-]+", "_", asset_path.stem.lower()).strip("_-")[:48]
     if not ASSET_KEY_RE.match(key):
@@ -873,12 +948,17 @@ class CloudPackSelfTests(unittest.TestCase):
         (src / "assets").mkdir(parents=True)
         (src / "categories.json").write_text(json.dumps([{"key": "hero", "label": "Hero"}]), encoding="utf-8")
         (src / "collections.json").write_text(json.dumps([{"key": "starter", "label": "Starter"}]), encoding="utf-8")
-        img_bytes = b"\x89PNG\r\n\x1a\n" + b"0" * 32
+        img_bytes = (
+            b"\x89PNG\r\n\x1a\n"
+            b"\x00\x00\x00\rIHDR\x00\x00\x00\x01\x00\x00\x00\x01\x08\x06\x00\x00\x00\x1f\x15\xc4\x89"
+        )
         img_path = src / "assets" / "hero.png"
         img_path.write_bytes(img_bytes)
         if with_preview:
             (src / "previews").mkdir(parents=True)
-            (src / "previews" / "hero-ok.webp").write_bytes(b"RIFF\x00\x00\x00\x00WEBPVP8 ")
+            (src / "previews" / "hero-ok.webp").write_bytes(
+                b"RIFF\x1a\x00\x00\x00WEBPVP8L\x0e\x00\x00\x00/\x00\x00\x00\x00\x07\x10\x11\x11\x88\x88\xfe\x07\x00",
+            )
 
         pkg = {
             "schema_version": 1,
@@ -966,6 +1046,15 @@ class CloudPackSelfTests(unittest.TestCase):
                 (bad / "items" / "hero-ok.json").write_text(json.dumps(pkg), encoding="utf-8")
                 with self.assertRaises(ValueError, msg=f"Expected failure for {label}"):
                     validate_and_collect(bad, allow_empty=False)
+
+            bad_dim = root / "bad-oversized-preview"
+            shutil.copytree(src, bad_dim)
+            (bad_dim / "previews").mkdir(exist_ok=True)
+            (bad_dim / "previews" / "hero-ok-mobile.webp").write_bytes(
+                b"RIFF\x1e\x00\x00\x00WEBPVP8X\n\x00\x00\x00\x00\x00\x00\x00\x85\x01\x00p\x17\x00\x00\x00\x00\x00",
+            )
+            with self.assertRaisesRegex(ValueError, "6000x6000"):
+                validate_and_collect(bad_dim, allow_empty=False)
 
     def _seed_diversity_item(
         self,
