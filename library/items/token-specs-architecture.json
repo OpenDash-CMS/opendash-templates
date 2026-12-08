@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "slug": "token-specs-architecture",
+  "title": "Two-Column Architecture Specifications",
+  "kind": "section",
+  "category": "specs",
+  "collection": "token-first-starter",
+  "tags": [
+    "specs",
+    "architecture",
+    "tokens",
+    "swiss-grid"
+  ],
+  "description": "Two-column Swiss specification section detailing portable core block invariants, semantic token contracts, and asset bounds.",
+  "preview_url": "previews/token-specs-architecture.webp",
+  "mobile_preview_url": "previews/token-specs-architecture-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenspecsarchitecture-section-1",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenspecsarchitecture-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 28
+            },
+            "children": [
+              {
+                "id": "tokenspecsarchitecture-stack-3",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 12,
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenspecsarchitecture-heading-4",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Engineered around portable block contracts.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "tracking": "tight"
+                    }
+                  },
+                  {
+                    "id": "tokenspecsarchitecture-text-5",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Every section compiles to semantic Core primitives and design tokens, keeping theme transitions predictable and runtime payloads bounded.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenspecsarchitecture-row-6",
+                "block_id": "core/row",
+                "props": {
+                  "layout_mode": "equal",
+                  "columns": 2,
+                  "gap": 32,
+                  "v_align": "start",
+                  "stack_below": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenspecsarchitecture-column-7",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenspecsarchitecture-spec-list-8",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "Block & Token Contract",
+                          "variant": "specs",
+                          "columns": 1,
+                          "items": [
+                            {
+                              "label": "Core Block Allowlist",
+                              "meta": "Schema v1",
+                              "detail": "Restricts AST nodes exclusively to portable core/* primitives with zero site-bound template parts.",
+                              "value": "100% Core",
+                              "highlight": true
+                            },
+                            {
+                              "label": "Semantic Surface Tokens",
+                              "meta": "Cross-theme",
+                              "detail": "Maps default, alt, and contrast bands to --od-* theme variables instead of inline hex overrides.",
+                              "value": "Zero hex",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Heading Outline Guard",
+                              "meta": "A11y & SEO",
+                              "detail": "Reserves h1 for hero leads and structures downstream section headers cleanly as h2–h4.",
+                              "value": "Strict h1–h4",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Responsive Breakpoints",
+                              "meta": "4 viewports",
+                              "detail": "Collapses equal and 12-column rows below 1024px for zero horizontal overflow down to 320px.",
+                              "value": "0px overflow",
+                              "highlight": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenspecsarchitecture-column-9",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenspecsarchitecture-spec-list-10",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "Asset & Runtime Bounds",
+                          "variant": "specs",
+                          "columns": 1,
+                          "items": [
+                            {
+                              "label": "Content-Addressed Media",
+                              "meta": "SHA-256",
+                              "detail": "Rewrites local media IDs into named media placeholders verified by digest on every import.",
+                              "value": "<= 24 files",
+                              "highlight": true
+                            },
+                            {
+                              "label": "Single Asset Ceiling",
+                              "meta": "WebP / PNG / JPEG",
+                              "detail": "Enforces per-image and 48 MiB aggregate bundle caps with zero unused orphan asset entries.",
+                              "value": "<= 8 MiB",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Package AST Footprint",
+                              "meta": "CloudLibraryV1",
+                              "detail": "Keeps serialized section and page manifests compact for instant Studio cloning and feed indexing.",
+                              "value": "<= 2 MiB",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Sanitized Rich Copy",
+                              "meta": "C-SEC",
+                              "detail": "Omits arbitrary HTML blocks and external stylesheet links so imported layouts stay CSP-clean.",
+                              "value": "CSP strict",
+                              "highlight": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "slug": "craft-menu-seasonal",
+  "title": "Centered Two-Column Seasonal Tasting Menu",
+  "kind": "section",
+  "category": "specs",
+  "collection": "commerce-hospitality",
+  "tags": [
+    "menu",
+    "dining",
+    "seasonal",
+    "hospitality"
+  ],
+  "description": "Centered seasonal menu masthead and narrow divider above a 2-column culinary tasting course ledger.",
+  "preview_url": "previews/craft-menu-seasonal.webp",
+  "mobile_preview_url": "previews/craft-menu-seasonal-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "craftmenuseasonal-section-6",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "craftmenuseasonal-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "craftmenuseasonal-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>AUTUMN TASTING · SIX COURSES</em></p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "craftmenuseasonal-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Seasonal Tasting Menu.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              }
+            ]
+          },
+          {
+            "id": "craftmenuseasonal-divider-4",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 15,
+              "align": "center",
+              "margin": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "craftmenuseasonal-speclist-5",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "menu",
+              "columns": {
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "items": [
+                {
+                  "label": "Charred Turnip & Smoked Dashi",
+                  "meta": "Course I · Broth",
+                  "detail": "Roasted garden turnips poured tableside from stoneware carafe.",
+                  "value": "$24",
+                  "highlight": false
+                },
+                {
+                  "label": "Cured Scallop & Sea Buckthorn",
+                  "meta": "Course II · Raw",
+                  "detail": "Cold-pressed rapeseed oil, shaved fennel, and crispy buckwheat.",
+                  "value": "$32",
+                  "highlight": false
+                },
+                {
+                  "label": "Hearth-Baked Celeriac",
+                  "meta": "Course III · Ember",
+                  "detail": "Slow-roasted in clay crust with hazelnut emulsion.",
+                  "value": "$28",
+                  "highlight": false
+                },
+                {
+                  "label": "Line-Caught Sea Bass",
+                  "meta": "Course IV · Ash",
+                  "detail": "Fennel pollen glaze, wild leeks, and preserved lemon jus.",
+                  "value": "$46",
+                  "highlight": false
+                },
+                {
+                  "label": "Dry-Aged Duck Breast",
+                  "meta": "Course V · Hearth",
+                  "detail": "Blackcurrant reduction over blistered Savoy cabbage.",
+                  "value": "$52",
+                  "highlight": false
+                },
+                {
+                  "label": "Roasted Barley Ice Cream",
+                  "meta": "Course VI · Finish",
+                  "detail": "Warm chestnut honey poured over toasted sobacha crunch.",
+                  "value": "$20",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

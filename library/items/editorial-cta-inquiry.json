@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-cta-inquiry",
+  "title": "Centered Monochrome Monograph Inquiry Callout",
+  "kind": "section",
+  "category": "cta",
+  "collection": "editorial-studio",
+  "tags": [
+    "cta",
+    "editorial",
+    "narrow",
+    "monochrome"
+  ],
+  "description": "Centered narrow paper-alt commission callout framed with top/bottom borders, hairline divider, and monochrome buttons.",
+  "preview_url": "previews/editorial-cta-inquiry.webp",
+  "mobile_preview_url": "previews/editorial-cta-inquiry-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialctainquiry-section-9",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialctainquiry-stack-8",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 16,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "editorialctainquiry-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>AUTUMN STUDIO CYCLE</p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialctainquiry-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Initiate an editorial or spatial commission.",
+                  "size": "4xl",
+                  "weight": "normal",
+                  "line_height": "tight",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialctainquiry-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>Share exhibition dates, monograph length, or archival requirements with our Zürich &amp; Kyoto partners.</em></p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "editorialctainquiry-divider-4",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 20,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialctainquiry-stack-7",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "justify": "center",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "editorialctainquiry-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/inquire",
+                        "label": "Send Brief",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  },
+                  {
+                    "id": "editorialctainquiry-button-6",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/dossier",
+                        "label": "Read Print Dossier",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

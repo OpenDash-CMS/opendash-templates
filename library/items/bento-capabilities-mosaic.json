@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "slug": "bento-capabilities-mosaic",
+  "title": "2D Bento Capabilities Mosaic",
+  "kind": "section",
+  "category": "features",
+  "collection": "bento-saas",
+  "tags": [
+    "features",
+    "bento",
+    "grid",
+    "telemetry",
+    "routing"
+  ],
+  "description": "Asymmetric 2D grid pairing a 5x2 contrast telemetry card, brand-tinted capability cell, and wide horizontal edge routing tile with 2xl corners.",
+  "preview_url": "previews/bento-capabilities-mosaic.webp",
+  "mobile_preview_url": "previews/bento-capabilities-mosaic-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "bento_telemetry_card",
+      "url": "assets/bento-telemetry-card.webp",
+      "sha256": "bb2d84041d7cb87cb67386a26734bccfa330e5492f526262b8392d826a00ec68",
+      "mime_type": "image/webp",
+      "filename": "bento-telemetry-card.webp",
+      "title": "Distributed Trace Waterfall & Telemetry Card",
+      "alt": "Distributed trace waterfall and latency percentile readout card for edge API monitoring"
+    },
+    {
+      "key": "bento_edge_routing",
+      "url": "assets/bento-edge-routing.webp",
+      "sha256": "8a412f69175350ef7e6280a6ff5ee5c54e53df4defe95ae755e8e392fc79bfb1",
+      "mime_type": "image/webp",
+      "filename": "bento-edge-routing.webp",
+      "title": "Multi-Region Edge Routing & WAL Sync Topology",
+      "alt": "Multi-region edge routing schematic illustrating stateless worker nodes and WAL replica sync"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "bentocapabilitiesmosaic-section-22",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "bentocapabilitiesmosaic-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 12,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "bentocapabilitiesmosaic-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Modular observability and edge routing built on a 2D Bento canvas.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "tracking": "tight",
+                  "line_height": "tight",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "bentocapabilitiesmosaic-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Combine tall dark trace cards, tinted capability tiles, and horizontal Anycast routing panels without cluttering your hierarchy.</p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "bentocapabilitiesmosaic-row-21",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 20,
+              "v_align": "stretch",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "bentocapabilitiesmosaic-column-7",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "bentocapabilitiesmosaic-card-6",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:bento_telemetry_card",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "elevated",
+                      "tone": "contrast",
+                      "radius": "2xl"
+                    },
+                    "children": [
+                      {
+                        "id": "bentocapabilitiesmosaic-heading-4",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Trace Waterfalls & Latency Histograms",
+                          "size": "xl",
+                          "weight": "semibold"
+                        }
+                      },
+                      {
+                        "id": "bentocapabilitiesmosaic-text-5",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Stream per-route cold starts, SQLite read spans, and isolate heap ceilings inline alongside deploy commits.</p><p>Inspect structured span correlation across edge regions without sampling blind spots during rollout spikes.</p>",
+                          "tone": "default",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bentocapabilitiesmosaic-column-20",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "bentocapabilitiesmosaic-row-16",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "equal",
+                      "columns": 2,
+                      "gap": 20,
+                      "v_align": "stretch",
+                      "stack_below": "md",
+                      "margin": {
+                        "top": 0,
+                        "right": 0,
+                        "bottom": 20,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "bentocapabilitiesmosaic-column-11",
+                        "block_id": "core/column",
+                        "props": {
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "bentocapabilitiesmosaic-card-10",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "brand",
+                              "radius": "2xl",
+                              "icon": "settings",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "bentocapabilitiesmosaic-heading-8",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "Deterministic Schema Diffs",
+                                  "size": "lg",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "bentocapabilitiesmosaic-text-9",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Preview transactional SQLite migrations and index changes on isolated branch replicas before promotion.</p>",
+                                  "tone": "default",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "bentocapabilitiesmosaic-column-15",
+                        "block_id": "core/column",
+                        "props": {
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "bentocapabilitiesmosaic-card-14",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "elevated",
+                              "tone": "default",
+                              "radius": "2xl",
+                              "icon": "shield",
+                              "icon_style": "badge"
+                            },
+                            "children": [
+                              {
+                                "id": "bentocapabilitiesmosaic-heading-12",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "Scoped Isolates",
+                                  "size": "lg",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "bentocapabilitiesmosaic-text-13",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Strict Wasmi memory caps and signed Ed25519 request tokens enforce sandboxed execution.</p>",
+                                  "tone": "default",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "bentocapabilitiesmosaic-card-19",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:bento_edge_routing",
+                      "media_position": "right",
+                      "media_ratio": "16_9",
+                      "surface_style": "elevated",
+                      "tone": "default",
+                      "radius": "2xl"
+                    },
+                    "children": [
+                      {
+                        "id": "bentocapabilitiesmosaic-heading-17",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Global Anycast Routing & WAL Sync",
+                          "size": "xl",
+                          "weight": "semibold"
+                        }
+                      },
+                      {
+                        "id": "bentocapabilitiesmosaic-text-18",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Replicate incremental SQLite frames across edge points of presence with automatic nearest-healthy region failover.</p>",
+                          "tone": "default",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

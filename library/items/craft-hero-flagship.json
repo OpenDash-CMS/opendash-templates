@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "slug": "craft-hero-flagship",
+  "title": "Full-Bleed Atmospheric Dining Room Banner Hero",
+  "kind": "section",
+  "category": "hero",
+  "collection": "commerce-hospitality",
+  "tags": [
+    "hero",
+    "banner",
+    "full-bleed",
+    "hospitality"
+  ],
+  "description": "Edge-to-edge full-bleed photographic banner hero with neutral dark scrim, bottom-anchored headline, and centered pill booking button.",
+  "preview_url": "previews/craft-hero-flagship.webp",
+  "mobile_preview_url": "previews/craft-hero-flagship-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "craft_dining_room",
+      "url": "assets/craft-dining-room.webp",
+      "sha256": "bf4864951c89161c9a45df0e539a7cc000c5142c1ed5b99d6617c6b6bb2da332",
+      "mime_type": "image/webp",
+      "filename": "craft-dining-room.webp",
+      "title": "Boutique Dining Room in Limewash & Solid Oak",
+      "alt": "Intimate boutique dining room with limewashed plaster walls, solid oak tables, and stoneware serviceware"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "craftheroflagship-section-8",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "contrast",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "craftheroflagship-banner-7",
+            "block_id": "core/banner",
+            "props": {
+              "bg_image": "$media:craft_dining_room",
+              "bg_overlay": "#0f172a8c",
+              "tone": "contrast",
+              "text_scheme": "light",
+              "min_height": {
+                "desktop": 560,
+                "tablet": 460,
+                "mobile": 400
+              },
+              "v_align": "end",
+              "h_align": "center",
+              "radius": "none",
+              "padding": {
+                "desktop": {
+                  "top": 64,
+                  "right": 32,
+                  "bottom": 64,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 48,
+                  "right": 20,
+                  "bottom": 48,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "craftheroflagship-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "center"
+                },
+                "children": [
+                  {
+                    "id": "craftheroflagship-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>HOUSE OF STONEWARE &amp; TABLE · EDITION 04</em></p>",
+                      "font_size": "sm",
+                      "tone": "default",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "craftheroflagship-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h1",
+                      "text": "Hand-turned stoneware shaped for shared tables.",
+                      "size": "display",
+                      "weight": "semibold",
+                      "line_height": "tight",
+                      "align": "center",
+                      "max_width": "wide"
+                    }
+                  },
+                  {
+                    "id": "craftheroflagship-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Small-batch wood-fired vessels and intimate evening seatings rooted in raw clay and oiled oak.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "2xl"
+                    }
+                  },
+                  {
+                    "id": "craftheroflagship-stack-5",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "justify": "center",
+                      "wrap": true,
+                      "padding": {
+                        "top": 8,
+                        "right": 0,
+                        "bottom": 0,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "craftheroflagship-button-4",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/reservations",
+                            "label": "Reserve Evening Seating",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "full",
+                          "icon": "calendar",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

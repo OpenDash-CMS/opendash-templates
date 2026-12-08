@@ -1,0 +1,1532 @@
+{
+  "schema_version": 1,
+  "slug": "platform-cloud-infrastructure",
+  "title": "Complete Enterprise Cloud Infrastructure Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "enterprise-platform",
+  "tags": [
+    "landing",
+    "enterprise",
+    "infrastructure",
+    "zero-trust"
+  ],
+  "description": "Dark-first 6-band cloud architecture page featuring hero topology, protocols grid, runtime pipeline, governance tabs, deployment ledger, and action bar.",
+  "preview_url": "previews/platform-cloud-infrastructure.webp",
+  "mobile_preview_url": "previews/platform-cloud-infrastructure-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "platform_topology_map",
+      "url": "assets/platform-topology-map.webp",
+      "sha256": "cc562249ae254821f709742a454017ddf9a538ae57080d8880f66e1817fd83e6",
+      "mime_type": "image/webp",
+      "filename": "platform-topology-map.webp",
+      "title": "Multi-Region Zero-Trust Control Plane Topology",
+      "alt": "Multi-region cloud infrastructure topology schematic showing isolated control plane nodes, failover routing, and encrypted ingress boundaries"
+    },
+    {
+      "key": "platform_isolation_layers",
+      "url": "assets/platform-isolation-layers.webp",
+      "sha256": "f759c494e9fd16e57ba5db14ecf8bba72fa91361f0c5260a6618f72127aa0e73",
+      "mime_type": "image/webp",
+      "filename": "platform-isolation-layers.webp",
+      "title": "Layered Zero-Trust Runtime Isolation Boundary",
+      "alt": "Layered zero-trust runtime architecture schematic illustrating sandboxed execution boundaries, build attestation, and isolated key enclaves"
+    },
+    {
+      "key": "platform_audit_stream",
+      "url": "assets/platform-audit-stream.webp",
+      "sha256": "a0f49b39922877884fe016c0eddabf6e84563f634b1aaa5096917817836ede16",
+      "mime_type": "image/webp",
+      "filename": "platform-audit-stream.webp",
+      "title": "Cryptographically Signed Append-Only Audit Ledger",
+      "alt": "Append-only audit event ledger schematic displaying cryptographically signed log entries, retention checkpoints, and failover verification"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "platformcloudinfrastructure-section-13",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "bg_gradient": "contrast_glow",
+          "border": "bottom",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-row-11",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-column-8",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-stack-7",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 18,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-text-1",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>SYS-01 // ZERO-TRUST CONTROL PLANE</strong></p>",
+                          "font_size": "sm",
+                          "tone": "default"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-heading-2",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h1",
+                          "text": "Sovereign cloud infrastructure built for verifiable isolation.",
+                          "size": "display",
+                          "weight": "bold",
+                          "tracking": "tight",
+                          "line_height": "tight",
+                          "decoration": "line_side"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-text-3",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Enforce deterministic workload isolation, hardware-backed key custody, and signed append-only audit logs across every private cluster node.</p>",
+                          "tone": "default",
+                          "max_width": "prose",
+                          "font_size": "lg"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-stack-6",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-button-4",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/contact",
+                                "label": "Schedule Security Briefing",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "primary",
+                              "size": "lg",
+                              "radius": "md",
+                              "icon": "shield",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "platformcloudinfrastructure-button-5",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/security/specs",
+                                "label": "Inspect Control Matrix",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "secondary",
+                              "size": "lg",
+                              "radius": "md"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-column-10",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-image-9",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:platform_topology_map",
+                      "alt": "Multi-region cloud infrastructure topology schematic showing isolated control plane nodes, failover routing, and encrypted ingress boundaries",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-stats-12",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 4,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "align": "start",
+              "padding": {
+                "top": 32,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "items": [
+                {
+                  "value": "3 Zones",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Active Failover Topology",
+                  "caption": "Regional consensus routing"
+                },
+                {
+                  "value": "WASM",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Isolation Boundary",
+                  "caption": "Scoped tenant memory caps"
+                },
+                {
+                  "value": "Ed25519",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Log Signatures",
+                  "caption": "Chained append-only digest"
+                },
+                {
+                  "value": "TLS 1.3",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Transport Posture",
+                  "caption": "Mutual service auth (mTLS)"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "platformcloudinfrastructure-section-18",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "border": "bottom",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-stack-16",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 8,
+              "align": "start",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-text-14",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-05 // CRYPTOGRAPHIC INTEROPERABILITY</strong></p>",
+                  "font_size": "sm",
+                  "tone": "default"
+                }
+              },
+              {
+                "id": "platformcloudinfrastructure-heading-15",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Open transport, identity, and verification primitives.",
+                  "size": "2xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-logostrip-17",
+            "block_id": "core/logo-strip",
+            "props": {
+              "eyebrow": "",
+              "layout": "grid",
+              "columns": {
+                "desktop": 4,
+                "tablet": 2,
+                "mobile": 2
+              },
+              "grayscale": true,
+              "items": [
+                {
+                  "name": "Ed25519 Signing",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "WASM Sandbox",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "mTLS 1.3",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "FIPS 140-3 KMS",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "W3C CSP3",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "OAuth 2.1",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "OIDC Core",
+                  "image": "",
+                  "url": ""
+                },
+                {
+                  "name": "HMAC-SHA256",
+                  "image": "",
+                  "url": ""
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "platformcloudinfrastructure-section-43",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "border": "bottom",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-stack-21",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-text-19",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-02 // RUNTIME ISOLATION PIPELINE</strong></p>",
+                  "font_size": "sm",
+                  "tone": "default"
+                }
+              },
+              {
+                "id": "platformcloudinfrastructure-heading-20",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Four verifiable enforcement boundaries before traffic lands.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-row-42",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 24,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-column-23",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-image-22",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:platform_isolation_layers",
+                      "alt": "Layered zero-trust runtime architecture schematic illustrating sandboxed execution boundaries, build attestation, and isolated key enclaves",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-column-41",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-row-40",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 16,
+                      "v_align": "stretch",
+                      "equal_rows": true,
+                      "stack_below": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-column-27",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-card-26",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "settings",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-24",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "01. Ephemeral Attestation",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-25",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Every deployment artifact compiles inside a read-only build jail verified via SHA-256 checksums.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-31",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-card-30",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "shield",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-28",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "02. Zero-Trust Ingress",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-29",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Mutual TLS certificates rotate per tunnel with deny-by-default network policy enforcement.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-35",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-card-34",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "lock",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-32",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "03. Isolated Key Enclaves",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-33",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Tenant signing keys remain sealed from worker memory during request and batch execution.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-39",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-card-38",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "file-text",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-36",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "04. Immutable Audit Stream",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-37",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Administrative actions emit cryptographically chained entries replicated to cold storage.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "platformcloudinfrastructure-section-75",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-stack-73",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-text-71",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-03 // GOVERNANCE CONTROLS</strong></p>",
+                  "font_size": "sm",
+                  "tone": "muted"
+                }
+              },
+              {
+                "id": "platformcloudinfrastructure-heading-72",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Inspectable control planes across policy, custody, and audit.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-tabs-74",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "boxed",
+              "default_tab": 1,
+              "aria_label": "Platform governance planes"
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-tabpanel-52",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Ingress Policy"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-row-51",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 24,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-column-45",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-image-44",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:platform_topology_map",
+                              "alt": "Multi-region cloud infrastructure topology schematic showing isolated control plane nodes, failover routing, and encrypted ingress boundaries",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "sm"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-50",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-stack-49",
+                            "block_id": "core/stack",
+                            "props": {
+                              "direction": "column",
+                              "gap": 14,
+                              "align": "start"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-46",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "Strict Policy Routing",
+                                  "size": "xl",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-47",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Inspect mutual TLS origins, rate ceilings, and strict CSP headers before payloads reach compute.</p>",
+                                  "tone": "muted",
+                                  "max_width": "prose"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-featurelist-48",
+                                "block_id": "core/feature-list",
+                                "props": {
+                                  "variant": "compact",
+                                  "columns": {
+                                    "desktop": 2,
+                                    "tablet": 1,
+                                    "mobile": 1
+                                  },
+                                  "icon_default": "check-circle",
+                                  "items": [
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Deny-by-default firewall",
+                                      "description": "Explicit allowlist per tenant VPC subnet."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Automatic cert rotation",
+                                      "description": "Short-lived client certificates renewed hourly."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Strict Content-Security-Policy",
+                                      "description": "Script nonces generated per server response."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Payload size quarantine",
+                                      "description": "Reject oversized JSON AST nodes at edge ingress."
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-tabpanel-61",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Key Custody"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-row-60",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 24,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-column-54",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-image-53",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:platform_isolation_layers",
+                              "alt": "Layered zero-trust runtime architecture schematic illustrating sandboxed execution boundaries, build attestation, and isolated key enclaves",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "sm"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-59",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-stack-58",
+                            "block_id": "core/stack",
+                            "props": {
+                              "direction": "column",
+                              "gap": 14,
+                              "align": "start"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-55",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "Tenant Key Enclaves",
+                                  "size": "xl",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-56",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Isolate symmetric data-encryption keys from runtime workers via dedicated HMAC custody.</p>",
+                                  "tone": "muted",
+                                  "max_width": "prose"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-featurelist-57",
+                                "block_id": "core/feature-list",
+                                "props": {
+                                  "variant": "compact",
+                                  "columns": {
+                                    "desktop": 2,
+                                    "tablet": 1,
+                                    "mobile": 1
+                                  },
+                                  "icon_default": "check-circle",
+                                  "items": [
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Scoped bearer tokens",
+                                      "description": "11 granular API scopes with expiration windows."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Hardware KMS unsealing",
+                                      "description": "Tenant roots never written to unencrypted disk."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Per-plugin DB isolation",
+                                      "description": "Separate SQLite database files per extension."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Signed manifest hashes",
+                                      "description": "SHA-256 content digests pinned on import."
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-tabpanel-70",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Audit Ledger"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-row-69",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 24,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-column-63",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-image-62",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:platform_audit_stream",
+                              "alt": "Append-only audit event ledger schematic displaying cryptographically signed log entries, retention checkpoints, and failover verification",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "sm"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-column-68",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "platformcloudinfrastructure-stack-67",
+                            "block_id": "core/stack",
+                            "props": {
+                              "direction": "column",
+                              "gap": 14,
+                              "align": "start"
+                            },
+                            "children": [
+                              {
+                                "id": "platformcloudinfrastructure-heading-64",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "Append-Only Verification",
+                                  "size": "xl",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-text-65",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Verify operational mutations, schema deployments, and access reviews with tamper-evident proofs.</p>",
+                                  "tone": "muted",
+                                  "max_width": "prose"
+                                }
+                              },
+                              {
+                                "id": "platformcloudinfrastructure-featurelist-66",
+                                "block_id": "core/feature-list",
+                                "props": {
+                                  "variant": "compact",
+                                  "columns": {
+                                    "desktop": 2,
+                                    "tablet": 1,
+                                    "mobile": 1
+                                  },
+                                  "icon_default": "check-circle",
+                                  "items": [
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Chained hash receipts",
+                                      "description": "Every state mutation signs parent entry digest."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Structured SIEM stream",
+                                      "description": "Push normalized JSON events to cold storage."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Dual-control approvals",
+                                      "description": "Protect destructive purge and key rotation actions."
+                                    },
+                                    {
+                                      "icon": "check-circle",
+                                      "title": "Deterministic replay",
+                                      "description": "Restore isolated point-in-time WAL snapshots."
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "platformcloudinfrastructure-section-93",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "border": "bottom",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-stack-78",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-text-76",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-07 // ENTERPRISE LICENSING & ENTITLEMENTS</strong></p>",
+                  "font_size": "sm",
+                  "tone": "default"
+                }
+              },
+              {
+                "id": "platformcloudinfrastructure-heading-77",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Deployment architectures scoped by residency and SLA.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-row-91",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "equal",
+              "columns": 2,
+              "gap": 24,
+              "v_align": "stretch",
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-column-84",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-card-83",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-heading-79",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "DEPLOYMENT TIER A // DEDICATED CLUSTER",
+                          "size": "xl",
+                          "font_family": "mono",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-text-80",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Isolated multi-AZ runtime clusters with private VPC ingress and automated snapshots.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-featurelist-81",
+                        "block_id": "core/feature-list",
+                        "props": {
+                          "variant": "compact",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "icon_default": "shield",
+                          "items": [
+                            {
+                              "icon": "shield",
+                              "title": "Single-tenant compute & SQLite WAL",
+                              "description": "Zero noisy-neighbor storage contention."
+                            },
+                            {
+                              "icon": "shield",
+                              "title": "Custom OIDC / SAML 2.0 SSO",
+                              "description": "Scoped operator presets and API audit."
+                            },
+                            {
+                              "icon": "shield",
+                              "title": "24/7 engineering escalation",
+                              "description": "Named Slack & PagerDuty routing."
+                            }
+                          ],
+                          "padding": {
+                            "top": 12,
+                            "right": 0,
+                            "bottom": 16,
+                            "left": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-button-82",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/enterprise/contact",
+                            "label": "Request Cluster Quote",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "contrast",
+                          "size": "lg",
+                          "radius": "md",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-column-90",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-card-89",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "muted",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "platformcloudinfrastructure-heading-85",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "DEPLOYMENT TIER B // SOVEREIGN AIR-GAPPED",
+                          "size": "xl",
+                          "font_family": "mono",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-text-86",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Self-hosted binary distribution licensed for sovereign defense, health, or regulated VPCs.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-featurelist-87",
+                        "block_id": "core/feature-list",
+                        "props": {
+                          "variant": "compact",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "icon_default": "shield",
+                          "items": [
+                            {
+                              "icon": "shield",
+                              "title": "Zero outbound telemetry calls",
+                              "description": "Offline package digest & license verification."
+                            },
+                            {
+                              "icon": "shield",
+                              "title": "Customer-managed KMS root",
+                              "description": "Byo-HSM unsealing inside client boundary."
+                            },
+                            {
+                              "icon": "shield",
+                              "title": "Long-term LTS binary branch",
+                              "description": "18-month backported security patch guarantees."
+                            }
+                          ],
+                          "padding": {
+                            "top": 12,
+                            "right": 0,
+                            "bottom": 16,
+                            "left": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "platformcloudinfrastructure-button-88",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/enterprise/contact",
+                            "label": "Download Sovereign Spec",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "primary",
+                          "size": "lg",
+                          "radius": "md",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "platformcloudinfrastructure-speclist-92",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "table",
+              "col_label": "Tier",
+              "col_meta": "Entitlement & Residency",
+              "col_value": "Target",
+              "padding": {
+                "top": 24,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "items": [
+                {
+                  "label": "RTO Goal",
+                  "meta": "Failover",
+                  "detail": "Automated regional promotion under degradation",
+                  "value": "< 15 sec",
+                  "highlight": true
+                },
+                {
+                  "label": "RPO Tier",
+                  "meta": "Replication",
+                  "detail": "Synchronous write quorum or 60s WAL ship",
+                  "value": "Zero Loss",
+                  "highlight": false
+                },
+                {
+                  "label": "Data Zone",
+                  "meta": "Residency",
+                  "detail": "Pinned EU, US-Gov, or APAC single-country hosts",
+                  "value": "Strict Pin",
+                  "highlight": false
+                },
+                {
+                  "label": "Key Vault",
+                  "meta": "Encryption",
+                  "detail": "HSM-backed tenant root + per-table rotation",
+                  "value": "FIPS 140-3",
+                  "highlight": false
+                },
+                {
+                  "label": "SLA Desk",
+                  "meta": "Escalation",
+                  "detail": "Direct systems engineering incident channel",
+                  "value": "15m P1",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "platformcloudinfrastructure-section-102",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "md",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "platformcloudinfrastructure-banner-101",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "min_height": 220,
+              "content_layout": "split",
+              "v_align": "center",
+              "h_align": "start",
+              "text_scheme": "light",
+              "radius": "md",
+              "padding": {
+                "top": 36,
+                "right": 32,
+                "bottom": 36,
+                "left": 32
+              }
+            },
+            "children": [
+              {
+                "id": "platformcloudinfrastructure-stack-97",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 10,
+                  "align": "start",
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-text-94",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>ARCH-REV // ENGINEERING BRIEFING</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "platformcloudinfrastructure-heading-95",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Initiate an infrastructure architecture review.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "platformcloudinfrastructure-text-96",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Connect directly with systems architects to validate VPC topologies, sovereign binaries, and compliance artifacts.</p>",
+                      "tone": "default",
+                      "align": "left",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformcloudinfrastructure-stack-100",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "platformcloudinfrastructure-button-98",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/security/packet",
+                        "label": "Request Security Packet",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "md",
+                      "icon": "file-text",
+                      "icon_pos": "right"
+                    }
+                  },
+                  {
+                    "id": "platformcloudinfrastructure-button-99",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/contact",
+                        "label": "Talk to Architect",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "secondary",
+                      "size": "lg",
+                      "radius": "md"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

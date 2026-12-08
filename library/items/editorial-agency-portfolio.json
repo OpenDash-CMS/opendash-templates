@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-agency-portfolio",
+  "title": "Swiss Editorial Studio Portfolio Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "editorial-studio",
+  "tags": [
+    "landing",
+    "portfolio",
+    "editorial",
+    "swiss"
+  ],
+  "description": "Complete 6-band monochrome agency monograph integrating centered masthead, curated plates gallery, 3/9 practice ledger, archive index, commissioning schedule, and paper inquiry callout.",
+  "preview_url": "previews/editorial-agency-portfolio.webp",
+  "mobile_preview_url": "previews/editorial-agency-portfolio-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "editorial_monolith_study",
+      "url": "assets/editorial-monolith-study.webp",
+      "sha256": "823809106df5234d51277e6bb77a4cd226cf0a0cb611c1d09d1c9b293e1bd36f",
+      "mime_type": "image/webp",
+      "filename": "editorial-monolith-study.webp",
+      "title": "Sunlit Limestone Pavilion & Travertine Colonnade",
+      "alt": "Sunlit architectural limestone pavilion and travertine colonnade bathed in directional daylight"
+    },
+    {
+      "key": "editorial_plate_01",
+      "url": "assets/editorial-plate-01.webp",
+      "sha256": "466f341614a875f668690309e1311fe0fbcd735e72f8a38e0384522670b931e5",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-01.webp",
+      "title": "Linen-Bound Monograph Spread on Limestone Plinth",
+      "alt": "Linen-bound architectural monograph open to a typographic grid spread on honed limestone"
+    },
+    {
+      "key": "editorial_plate_02",
+      "url": "assets/editorial-plate-02.webp",
+      "sha256": "73dcb6da52d70397012071f92643461a730e597776e6f4d829aa56ee52e9b14d",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-02.webp",
+      "title": "Gallery Interior with Framed Archival Prints",
+      "alt": "Quiet gallery interior with plastered arches and framed archival architectural prints under skylight"
+    },
+    {
+      "key": "editorial_plate_03",
+      "url": "assets/editorial-plate-03.webp",
+      "sha256": "3920f94f35c44f56ce693e7517e41ae99d957387cf30d24c27f451e7e98a58f7",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-03.webp",
+      "title": "Material Study: Travertine, Brass & Archival Stock",
+      "alt": "Tactile studio material composition of raw travertine, brushed brass, and uncoated archival paper"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialagencyportfolio-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "both",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-stack-9",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 20,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>MONOGRAPH 04 — ZÜRICH &amp; KYOTO</p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h1",
+                  "text": "Architectural clarity shaped by typographic proportion.",
+                  "size": "display",
+                  "weight": "normal",
+                  "tracking": "tight",
+                  "line_height": "none",
+                  "align": "center",
+                  "max_width": "wide"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>We partner with cultural institutions, architectural practices, and independent publishers to compose quiet print monographs and enduring digital archives.</p>",
+                  "tone": "lead",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "justify": "center",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/inquire",
+                        "label": "Request Commission Dossier",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  },
+                  {
+                    "id": "editorialagencyportfolio-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/archive",
+                        "label": "Explore Selected Index",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialagencyportfolio-divider-7",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 100,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-image-8",
+                "block_id": "core/image",
+                "props": {
+                  "image": "$media:editorial_monolith_study",
+                  "alt": "Sunlit architectural limestone pavilion and travertine colonnade bathed in directional daylight",
+                  "caption": "Plate 00 — Sunlit travertine colonnade, archival proportion study.",
+                  "aspect_ratio": "16_9",
+                  "object_fit": "cover",
+                  "radius": "none"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "editorialagencyportfolio-section-19",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-row-16",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 24,
+              "v_align": "end",
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-column-13",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-text-11",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>02 / VISUAL PLATES</p>",
+                      "font_size": "sm",
+                      "tone": "muted"
+                    }
+                  },
+                  {
+                    "id": "editorialagencyportfolio-heading-12",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Curated plates & archival object studies.",
+                      "size": "3xl",
+                      "weight": "normal",
+                      "line_height": "tight"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialagencyportfolio-column-15",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-text-14",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>Edition of three plates recorded in 4:3 format for lightbox inspection.</em></p>",
+                      "tone": "muted",
+                      "font_size": "sm"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "editorialagencyportfolio-divider-17",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 20,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "editorialagencyportfolio-gallery-18",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:editorial_plate_01",
+                "$media:editorial_plate_02",
+                "$media:editorial_plate_03"
+              ],
+              "captions": "Plate 01 — Linen Monograph Spread on Limestone Plinth\nPlate 02 — Plastered Gallery Room with Archival Prints\nPlate 03 — Studio Material Study: Travertine & Brass",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "24",
+              "aspect_ratio": "4_3",
+              "radius": "none",
+              "lightbox": true,
+              "show_captions": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "editorialagencyportfolio-section-40",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-row-39",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-column-24",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 3,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-stack-23",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 10,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "editorialagencyportfolio-text-20",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>01 / PRACTICE</p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-heading-21",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Editorial discipline across print and screen.",
+                          "size": "2xl",
+                          "weight": "normal",
+                          "line_height": "tight"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-22",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><em>Spatial systems, print monographs, and durable digital archives.</em></p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "editorialagencyportfolio-column-38",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 9,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-stack-37",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 20,
+                      "align": "stretch"
+                    },
+                    "children": [
+                      {
+                        "id": "editorialagencyportfolio-heading-25",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "I · Spatial Identity & Print Systems",
+                          "size": "xl",
+                          "weight": "normal"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-26",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Construct editorial grids, bespoke titling proportions, and uncoated linen binding specifications built to endure decades of archival handling.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-divider-27",
+                        "block_id": "core/divider",
+                        "props": {
+                          "line_style": "solid",
+                          "thickness": 1,
+                          "width_pct": 100
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-heading-28",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "II · Digital Monographs & Exhibitions",
+                          "size": "xl",
+                          "weight": "normal"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-29",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Translate exhibition essays, curated high-resolution plates, and footnotes into calm browser typography free of decorative SaaS chrome.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-divider-30",
+                        "block_id": "core/divider",
+                        "props": {
+                          "line_style": "solid",
+                          "thickness": 1,
+                          "width_pct": 100
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-heading-31",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "III · Material & Colophon Research",
+                          "size": "xl",
+                          "weight": "normal"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-32",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Establish rigorous provenance notes, archival index schemas, and accessible semantic templates across bilingual cultural catalogs.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-divider-33",
+                        "block_id": "core/divider",
+                        "props": {
+                          "line_style": "solid",
+                          "thickness": 1,
+                          "width_pct": 100
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-card-36",
+                        "block_id": "core/card",
+                        "props": {
+                          "image": "$media:editorial_plate_01",
+                          "media_position": "right",
+                          "media_ratio": "4_3",
+                          "surface_style": "flat",
+                          "tone": "ghost",
+                          "radius": "none",
+                          "padding": {
+                            "desktop": {
+                              "top": 12,
+                              "right": 24,
+                              "bottom": 12,
+                              "left": 0
+                            },
+                            "mobile": {
+                              "top": 16,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            }
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "editorialagencyportfolio-heading-34",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Archival Print Colophon",
+                              "size": "lg",
+                              "weight": "normal"
+                            }
+                          },
+                          {
+                            "id": "editorialagencyportfolio-text-35",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Unbound signatures, blind-debossed linen boards, and open digital spreads authored from a single shared structural document.</p>",
+                              "tone": "muted",
+                              "font_size": "sm"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "editorialagencyportfolio-section-49",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-row-48",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-column-45",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-stack-44",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 10,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "editorialagencyportfolio-text-41",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>03 / ARCHIVE INDEX</p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-heading-42",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Selected publications & commissions.",
+                          "size": "2xl",
+                          "weight": "normal",
+                          "line_height": "tight"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-43",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Chronological registry of architectural monographs and digital archival commissions.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "editorialagencyportfolio-column-47",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-speclist-46",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Kulturhaus Basel",
+                          "meta": "Exhibition Monograph",
+                          "detail": "288 pp linen hardcover catalog with bilingual essay index",
+                          "value": "2026",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Kyoto Pavilions",
+                          "meta": "Spatial Identity",
+                          "detail": "Environmental signage, wayfinding plates, and digital archive",
+                          "value": "2025",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Atelier Nord",
+                          "meta": "Print & Digital",
+                          "detail": "Quarterly architectural journal compiled from Core tokens",
+                          "value": "2025",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Kunsthalle Bern Archive",
+                          "meta": "Catalog Schema",
+                          "detail": "Portable structured exhibition records across 40+ volumes",
+                          "value": "2024",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Form & Travertine",
+                          "meta": "Type Specimen",
+                          "detail": "Limited monograph examining Swiss grid proportion",
+                          "value": "2024",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "editorialagencyportfolio-section-62",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-text-50",
+            "block_id": "core/text",
+            "props": {
+              "content": "<p>04 / COMMISSIONING SCHEDULE</p>",
+              "font_size": "sm",
+              "tone": "muted"
+            }
+          },
+          {
+            "id": "editorialagencyportfolio-heading-51",
+            "block_id": "core/heading",
+            "props": {
+              "level": "h2",
+              "text": "Studio engagements structured by scope.",
+              "size": "3xl",
+              "weight": "normal",
+              "line_height": "tight",
+              "margin": {
+                "top": 6,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "editorialagencyportfolio-divider-52",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "editorialagencyportfolio-row-61",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-column-54",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-speclist-53",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Identity Monograph",
+                          "meta": "8 Weeks · Print & Web",
+                          "detail": "Foundational typographic system, grid architecture, editorial voice guidelines, and portable template suite.",
+                          "value": "From CHF 14,000",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Digital Archive & Exhibition",
+                          "meta": "10 Weeks · Full Build",
+                          "detail": "Curated plate layouts, bilingual catalog architecture, lightbox galleries, and clean semantic CMS handoff.",
+                          "value": "From CHF 22,000",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Quarterly Editorial Direction",
+                          "meta": "Ongoing Retainer",
+                          "detail": "Art direction for seasonal essays, exhibition press packets, and annual publication cycles.",
+                          "value": "CHF 6,500 / qtr",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialagencyportfolio-column-60",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-card-59",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "outline",
+                      "radius": "none"
+                    },
+                    "children": [
+                      {
+                        "id": "editorialagencyportfolio-heading-55",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Studio Scheduling Terms",
+                          "size": "lg",
+                          "weight": "normal"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-text-56",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>We open three commissioning slots per quarter across cultural archives and independent design houses.</p><p><em>Next availability: Autumn Cycle.</em></p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-divider-57",
+                        "block_id": "core/divider",
+                        "props": {
+                          "line_style": "solid",
+                          "thickness": 1,
+                          "width_pct": 100,
+                          "margin": {
+                            "top": 12,
+                            "right": 0,
+                            "bottom": 16,
+                            "left": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "editorialagencyportfolio-button-58",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/inquire",
+                            "label": "Request Dossier",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "contrast",
+                          "size": "lg",
+                          "radius": "none"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "editorialagencyportfolio-section-71",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialagencyportfolio-stack-70",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 16,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "editorialagencyportfolio-text-63",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>AUTUMN STUDIO CYCLE</p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-heading-64",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Initiate an editorial or spatial commission.",
+                  "size": "4xl",
+                  "weight": "normal",
+                  "line_height": "tight",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-text-65",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>Share exhibition dates, monograph length, or archival requirements with our Zürich &amp; Kyoto partners.</em></p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-divider-66",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 20,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialagencyportfolio-stack-69",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "justify": "center",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "editorialagencyportfolio-button-67",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/inquire",
+                        "label": "Send Brief",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  },
+                  {
+                    "id": "editorialagencyportfolio-button-68",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/dossier",
+                        "label": "Read Print Dossier",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "slug": "bento-faq-developer",
+  "title": "Centered Separated Developer FAQ Cards",
+  "kind": "section",
+  "category": "faq",
+  "collection": "bento-saas",
+  "tags": [
+    "faq",
+    "accordion",
+    "bento",
+    "developer"
+  ],
+  "description": "Single-column separated card disclosure stack centered inside a boxed band.",
+  "preview_url": "previews/bento-faq-developer.webp",
+  "mobile_preview_url": "previews/bento-faq-developer-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "bentofaqdeveloper-section-17",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "bentofaqdeveloper-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 12,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "bentofaqdeveloper-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Frequently asked runtime questions.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "bentofaqdeveloper-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Direct architectural notes covering previews, isolation boundaries, and portable tokens.</p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "bentofaqdeveloper-accordion-14",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "separated",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "bentofaqdeveloper-accordionitem-5",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How do isolated branch previews handle SQLite state?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "bentofaqdeveloper-text-4",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Each branch preview forks a clean seed snapshot inside its own temporary directory so experiments never touch shared production WAL files.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "bentofaqdeveloper-accordionitem-7",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Are all Bento layouts portable across non-default themes?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "bentofaqdeveloper-text-6",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Every surface, card border, and radius reads semantic --od-* variables with zero hardcoded hex values or external font imports.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "bentofaqdeveloper-accordionitem-9",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "What happens when telemetry volume spikes unexpectedly?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "bentofaqdeveloper-text-8",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Buffered non-blocking dispatch drops duplicate sampling safely while preserving error traces and P99 outliers.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "bentofaqdeveloper-accordionitem-11",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can I export packages back out as standard CloudLibraryV1 JSON?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "bentofaqdeveloper-text-10",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Running the CLI export command bundles local WebP media, computes SHA-256 digests, and outputs schema-validated Core blocks.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "bentofaqdeveloper-accordionitem-13",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Do accordion controls and tab bars work without JavaScript blockers?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "bentofaqdeveloper-text-12",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>All interactive tabs and disclosures use accessible native buttons, ARIA attributes, and keyboard arrow/focus bindings.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bentofaqdeveloper-stack-16",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "row",
+              "justify": "center",
+              "padding": {
+                "top": 24,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "bentofaqdeveloper-button-15",
+                "block_id": "core/button",
+                "props": {
+                  "link_source": "custom",
+                  "cta": {
+                    "url": "/docs",
+                    "label": "Browse Full Runtime Docs",
+                    "new_tab": false,
+                    "nofollow": false
+                  },
+                  "variant": "link",
+                  "size": "lg",
+                  "radius": "theme",
+                  "icon": "arrow-right",
+                  "icon_pos": "right"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

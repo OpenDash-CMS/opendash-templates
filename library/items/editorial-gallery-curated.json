@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-gallery-curated",
+  "title": "Boxed Sharp-Edge Curated Plates Gallery",
+  "kind": "section",
+  "category": "gallery",
+  "collection": "editorial-studio",
+  "tags": [
+    "gallery",
+    "editorial",
+    "plates",
+    "lightbox"
+  ],
+  "description": "Three-column 0px radius curated lightbox gallery framed under an 8/4 colophon heading row and hairline divider.",
+  "preview_url": "previews/editorial-gallery-curated.webp",
+  "mobile_preview_url": "previews/editorial-gallery-curated-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "editorial_plate_01",
+      "url": "assets/editorial-plate-01.webp",
+      "sha256": "466f341614a875f668690309e1311fe0fbcd735e72f8a38e0384522670b931e5",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-01.webp",
+      "title": "Linen-Bound Monograph Spread on Limestone Plinth",
+      "alt": "Linen-bound architectural monograph open to a typographic grid spread on honed limestone"
+    },
+    {
+      "key": "editorial_plate_02",
+      "url": "assets/editorial-plate-02.webp",
+      "sha256": "73dcb6da52d70397012071f92643461a730e597776e6f4d829aa56ee52e9b14d",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-02.webp",
+      "title": "Gallery Interior with Framed Archival Prints",
+      "alt": "Quiet gallery interior with plastered arches and framed archival architectural prints under skylight"
+    },
+    {
+      "key": "editorial_plate_03",
+      "url": "assets/editorial-plate-03.webp",
+      "sha256": "3920f94f35c44f56ce693e7517e41ae99d957387cf30d24c27f451e7e98a58f7",
+      "mime_type": "image/webp",
+      "filename": "editorial-plate-03.webp",
+      "title": "Material Study: Travertine, Brass & Archival Stock",
+      "alt": "Tactile studio material composition of raw travertine, brushed brass, and uncoated archival paper"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialgallerycurated-section-9",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialgallerycurated-row-6",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 24,
+              "v_align": "end",
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "editorialgallerycurated-column-3",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialgallerycurated-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>02 / VISUAL PLATES</p>",
+                      "font_size": "sm",
+                      "tone": "muted"
+                    }
+                  },
+                  {
+                    "id": "editorialgallerycurated-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Curated plates & archival object studies.",
+                      "size": "3xl",
+                      "weight": "normal",
+                      "line_height": "tight"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialgallerycurated-column-5",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "editorialgallerycurated-text-4",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>Edition of three plates recorded in 4:3 format for lightbox inspection.</em></p>",
+                      "tone": "muted",
+                      "font_size": "sm"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "editorialgallerycurated-divider-7",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 20,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "editorialgallerycurated-gallery-8",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:editorial_plate_01",
+                "$media:editorial_plate_02",
+                "$media:editorial_plate_03"
+              ],
+              "captions": "Plate 01 — Linen Monograph Spread on Limestone Plinth\nPlate 02 — Plastered Gallery Room with Archival Prints\nPlate 03 — Studio Material Study: Travertine & Brass",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "24",
+              "aspect_ratio": "4_3",
+              "radius": "none",
+              "lightbox": true,
+              "show_captions": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -65,6 +65,6 @@ Every file in `items/` follows `CloudTemplatePackageRawV1` plus catalog index fi
   - `<= 2 MiB` per item JSON (`items/<slug>.json`) and catalog `index.json`
 - **No Unused Assets or Unverified Digests:** Generate `assets[]` snippets with `python3 scripts/cloud_pack.py asset-entry <file>` so `sha256` and `mime_type` stay exact.
 
-## Packaging for OpenDash Hub (`Import Cloud ZIP`)
+## Packaging & Future Hub Publishing
 
-Run `python3 scripts/cloud_pack.py pack-zip <slug> --out dist/zips` (or `--all`) to create `dist/zips/<slug>.zip` containing `items/<slug>.json`, `item.json` (preserving `tags` and `preview_url`/`mobile_preview_url`), referenced `assets/*`, and available `previews/*`.
+`library/` is the canonical source of truth. Local `dist/` packaging (`build` / `pack-zip`) is optional while `opendashcms.com` completes its Cloud Library Hub logic — future workflows will let agents upload and publish templates directly from `library/` via Hub API & MCP. When an offline Hub bundle is needed manually, run `python3 scripts/cloud_pack.py pack-zip <slug> --out dist/zips` (or `--all`) to create `dist/zips/<slug>.zip` containing `items/<slug>.json`, `item.json` (preserving `tags` and `preview_url`/`mobile_preview_url`), referenced `assets/*`, and available `previews/*`.

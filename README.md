@@ -43,14 +43,24 @@ Use the bundled [`ui-ux-pro-max`](.agents/skills/ui-ux-pro-max/SKILL.md) design 
 python3 .agents/skills/ui-ux-pro-max/scripts/search.py "bento saas developer tools" --design-system -p "OpenDash Bento"
 ```
 
-### 2. Export from Studio or Author into `library/`
+### 2. Author Templates into `library/`
 
-Use your sibling OpenDash binary (`OPENDASH_BIN` or `../opendash-cms/cms/target/debug/opendash`) to export a pattern or page crafted in Studio directly into `library/`:
+#### Option A (Recommended): Build Visually in an Isolated Studio Site & Export
+
+Spin up a temporary OpenDash Studio site **outside** this repository (so `.sqlite` databases never enter the workspace), craft your `Pattern` (`kind: "section"`) or Builder `Page` (`kind: "page"`) visually, and export it straight into `library/`. The exporter automatically copies referenced uploads into `library/assets/`, computes `sha256` digests, rewrites local 64-hex `media_id` values into `"$media:<key>"` placeholders, and enforces `core/*` portability:
 
 ```bash
 # macOS / Linux
 export OPENDASH_BIN="${OPENDASH_BIN:-../opendash-cms/cms/target/debug/opendash}"
+export STUDIO_SITE="${STUDIO_SITE:-/tmp/opendash-studio}"
+
+# 1. Initialize & launch an isolated Studio site
+"$OPENDASH_BIN" init "$STUDIO_SITE" --port 18890
+"$OPENDASH_BIN" --site "$STUDIO_SITE" serve --port 18890 --open
+
+# 2. Export a Pattern (pattern:<slug>) or Page (page:<slug>) into library/
 "$OPENDASH_BIN" cloud-library export \
+  --site-root "$STUDIO_SITE" \
   --source page:<slug> \
   --out library \
   --category landing \
@@ -60,20 +70,32 @@ export OPENDASH_BIN="${OPENDASH_BIN:-../opendash-cms/cms/target/debug/opendash}"
 ```powershell
 # Windows PowerShell
 $OPENDASH_BIN = if ($env:OPENDASH_BIN) { $env:OPENDASH_BIN } else { "..\opendash-cms\cms\target\debug\opendash.exe" }
+$STUDIO_SITE = if ($env:STUDIO_SITE) { $env:STUDIO_SITE } else { Join-Path $env:TEMP "opendash-studio" }
+
+# 1. Initialize & launch an isolated Studio site
+& $OPENDASH_BIN init $STUDIO_SITE --port 18890
+& $OPENDASH_BIN --site $STUDIO_SITE serve --port 18890 --open
+
+# 2. Export a Pattern (pattern:<slug>) or Page (page:<slug>) into library/
 & $OPENDASH_BIN cloud-library export `
+  --site-root $STUDIO_SITE `
   --source page:<slug> `
   --out library `
   --category landing `
   --collection bento-saas
 ```
 
-To generate a verified `assets[]` JSON entry for a manually added image inside `library/assets/`:
+#### Option B: Author or Fine-Tune JSON Directly in `library/`
+
+Edit or create portable `CloudTemplatePackageRawV1` JSON directly at `library/items/<slug>.json`. When adding or replacing an image manually inside `library/assets/`, generate a verified `assets[]` snippet with exact `sha256` and `mime_type`:
 
 ```bash
 python3 scripts/cloud_pack.py asset-entry library/assets/hero-visual.webp --title "Hero Visual" --alt "Editorial studio workspace"
 ```
 
-### 3. Validate, Capture Previews & Package
+### 3. Validate & Capture Previews (Canonical `library/` Source)
+
+Treat `library/` (`items/`, `assets/`, `previews/`) as the canonical source of truth:
 
 ```bash
 # Run built-in CLI self-tests
@@ -85,10 +107,12 @@ python3 scripts/cloud_pack.py check
 
 # Capture real Desktop (800w) & Mobile (390w) WebP previews via isolated OpenDash CMS
 python3 ../opendash-cms/cms/scripts/capture-cloud-library-previews.py --source-dir library
-
-# Build static feed (index.json + items/ + assets/ + previews/)
-python3 scripts/cloud_pack.py build --out dist/feed
-
-# Package individual .zip bundles ready for OpenDash Hub "Import Cloud ZIP"
-python3 scripts/cloud_pack.py pack-zip --all --out dist/zips
 ```
+
+> **Note on `dist/` Packaging & Hub Publishing:** Static `dist/` builds (`build` and `pack-zip`) are optional for now while `opendashcms.com` finalizes its Cloud Library Hub logic. Future releases are planned for agents to upload and publish templates directly from `library/` to `opendashcms.com` via Hub REST API & MCP:
+>
+> ```bash
+> # Optional local static feed / Hub ZIP packaging
+> python3 scripts/cloud_pack.py build --out dist/feed
+> python3 scripts/cloud_pack.py pack-zip --all --out dist/zips
+> ```

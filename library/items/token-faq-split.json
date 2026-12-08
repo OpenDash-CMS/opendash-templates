@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "slug": "token-faq-split",
+  "title": "Split Intro & Bordered FAQ Accordion",
+  "kind": "section",
+  "category": "faq",
+  "collection": "token-first-starter",
+  "tags": [
+    "faq",
+    "accordion",
+    "support",
+    "split"
+  ],
+  "description": "Asymmetric 4/8 split pairing concise technical intro copy and documentation CTA with a bordered interactive FAQ accordion.",
+  "preview_url": "previews/token-faq-split.webp",
+  "mobile_preview_url": "previews/token-faq-split-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenfaqsplit-section-1",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenfaqsplit-row-2",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenfaqsplit-column-3",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenfaqsplit-stack-4",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenfaqsplit-heading-5",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Answers for architecture and migration.",
+                          "size": "3xl",
+                          "weight": "bold",
+                          "tracking": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenfaqsplit-text-6",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Review block portability rules, digest-verified media handling, and upgrade isolation before importing templates.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "tokenfaqsplit-button-7",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/docs",
+                            "label": "Read Documentation",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "outline",
+                          "size": "lg",
+                          "icon": "arrow-up-right",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenfaqsplit-column-8",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenfaqsplit-accordion-9",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "bordered",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "tokenfaqsplit-accordion-item-10",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "How do token-first templates adapt across different themes?",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "tokenfaqsplit-text-11",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Every section relies on semantic Core props such as surface, spacing_y, and tone rather than hardcoded hex colors, so switching your active OpenDash theme updates typography, borders, and surface contrast automatically.</p>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenfaqsplit-accordion-item-12",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Why are external font CDNs and raw HTML blocks omitted?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "tokenfaqsplit-text-13",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Portable CloudLibraryV1 packages ban external stylesheet imports, inline scripts, and core/html nodes so imported layouts render cleanly offline, honor strict CSP policies, and pass automated validation.</p>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenfaqsplit-accordion-item-14",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Does importing a section overwrite existing site pages?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "tokenfaqsplit-text-15",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>No. Imported items arrive as independent patterns or draft page copies in your workspace. Published routes and existing templates remain untouched until you explicitly insert or publish edits.</p>"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenfaqsplit-accordion-item-16",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "How does asset verification work when templates include media?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "tokenfaqsplit-text-17",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Media references use symbolic media keys backed by explicit SHA-256 digests. During import, the server verifies every digest, deduplicates files into local storage, and rewrites the block AST atomically.</p>"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "bento-cta-countdown",
+  "title": "Split Launch Countdown Contrast Banner",
+  "kind": "section",
+  "category": "cta",
+  "collection": "bento-saas",
+  "tags": [
+    "cta",
+    "banner",
+    "countdown",
+    "launch"
+  ],
+  "description": "High-contrast glow split banner pairing release badge and dual CTAs alongside a target launch timer.",
+  "preview_url": "previews/bento-cta-countdown.webp",
+  "mobile_preview_url": "previews/bento-cta-countdown-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "bentoctacountdown-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "bentoctacountdown-banner-9",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "contrast",
+              "bg_gradient": "contrast_glow",
+              "min_height": 340,
+              "content_layout": "split",
+              "v_align": "center",
+              "h_align": "start",
+              "text_scheme": "light",
+              "radius": "2xl",
+              "padding": {
+                "top": 48,
+                "right": 32,
+                "bottom": 48,
+                "left": 32
+              }
+            },
+            "children": [
+              {
+                "id": "bentoctacountdown-stack-7",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 14,
+                  "align": "start",
+                  "max_width": "md"
+                },
+                "children": [
+                  {
+                    "id": "bentoctacountdown-badge-1",
+                    "block_id": "core/badge",
+                    "props": {
+                      "text": "RELEASE V2.4 WINDOW",
+                      "variant": "solid",
+                      "tone": "primary",
+                      "size": "sm",
+                      "icon": "clock"
+                    }
+                  },
+                  {
+                    "id": "bentoctacountdown-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Ship deterministic edge workflows in minutes.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "line_height": "tight",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "bentoctacountdown-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Reserve your team workspace for the v2.4 edge rollout or inspect the portable runtime manifest before upgrading.</p>",
+                      "tone": "default",
+                      "align": "left",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "bentoctacountdown-stack-6",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "wrap": true,
+                      "padding": {
+                        "top": 8,
+                        "right": 0,
+                        "bottom": 0,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "bentoctacountdown-button-4",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/signup",
+                            "label": "Provision Workspace",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "primary",
+                          "size": "lg",
+                          "radius": "lg",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "bentoctacountdown-button-5",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/docs/changelog",
+                            "label": "Read Release Notes",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "lg"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bentoctacountdown-countdown-8",
+                "block_id": "core/countdown",
+                "props": {
+                  "target_datetime": "2027-02-15T16:00:00Z",
+                  "label": "",
+                  "expired_text": "Release v2.4 is now available",
+                  "days_label": "Days",
+                  "hours_label": "Hours",
+                  "minutes_label": "Mins",
+                  "seconds_label": "Secs",
+                  "variant": "pills",
+                  "align": "center"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

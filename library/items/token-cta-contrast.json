@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "slug": "token-cta-contrast",
+  "title": "High-Contrast Split Call to Action",
+  "kind": "section",
+  "category": "cta",
+  "collection": "token-first-starter",
+  "tags": [
+    "cta",
+    "contrast",
+    "conversion",
+    "split"
+  ],
+  "description": "High-contrast conversion band pairing a tight architectural headline and prose with wrapping primary and secondary action buttons.",
+  "preview_url": "previews/token-cta-contrast.webp",
+  "mobile_preview_url": "previews/token-cta-contrast-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenctacontrast-section-1",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "tokenctacontrast-row-2",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenctacontrast-column-3",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenctacontrast-stack-4",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12
+                    },
+                    "children": [
+                      {
+                        "id": "tokenctacontrast-heading-5",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Build portable sites on one clean token baseline.",
+                          "size": "3xl",
+                          "weight": "bold",
+                          "tracking": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenctacontrast-text-6",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Open an isolated Studio workspace, inspect every Core block prop, and ship responsive layouts with zero vendor lock-in.</p>",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenctacontrast-column-7",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenctacontrast-stack-8",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "wrap": true,
+                      "justify": "end"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenctacontrast-button-9",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/studio",
+                            "label": "Launch Studio",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "primary",
+                          "size": "lg",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "tokenctacontrast-button-10",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/specs",
+                            "label": "View Specs",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

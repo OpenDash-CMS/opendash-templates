@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "slug": "craft-cta-reservation",
+  "title": "Full-Bleed Photographic Reservation Banner CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "commerce-hospitality",
+  "tags": [
+    "cta",
+    "banner",
+    "bleed",
+    "reservation"
+  ],
+  "description": "Full-bleed photographic banner with dark neutral scrim, centered invitation copy, and rounded-full secondary button.",
+  "preview_url": "previews/craft-cta-reservation.webp",
+  "mobile_preview_url": "previews/craft-cta-reservation-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "craft_atelier_detail",
+      "url": "assets/craft-atelier-detail.webp",
+      "sha256": "93408b4fa27594ebb6439e7db930a3e108fde684230f1e7456fc22ed473843d6",
+      "mime_type": "image/webp",
+      "filename": "craft-atelier-detail.webp",
+      "title": "Atelier Craft: Stoneware Grain, Linen & Walnut",
+      "alt": "Close-up material study of unglazed stoneware texture, woven flax linen, and hand-planed walnut joinery"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "craftctareservation-section-8",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "contrast",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "craftctareservation-banner-7",
+            "block_id": "core/banner",
+            "props": {
+              "bg_image": "$media:craft_atelier_detail",
+              "bg_overlay": "#0f172a99",
+              "tone": "contrast",
+              "text_scheme": "light",
+              "min_height": {
+                "desktop": 420,
+                "tablet": 380,
+                "mobile": 340
+              },
+              "v_align": "center",
+              "h_align": "center",
+              "radius": "none",
+              "padding": {
+                "desktop": {
+                  "top": 56,
+                  "right": 32,
+                  "bottom": 56,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 40,
+                  "right": 20,
+                  "bottom": 40,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "craftctareservation-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "center"
+                },
+                "children": [
+                  {
+                    "id": "craftctareservation-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>OPEN THURSDAY TO SUNDAY</em></p>",
+                      "font_size": "sm",
+                      "tone": "default",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "craftctareservation-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Reserve a quiet evening table or studio viewing.",
+                      "size": "4xl",
+                      "weight": "semibold",
+                      "align": "center",
+                      "max_width": "medium"
+                    }
+                  },
+                  {
+                    "id": "craftctareservation-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Twelve counter seats per evening plus private afternoon visits inside the ceramic salon.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "craftctareservation-stack-5",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "justify": "center",
+                      "wrap": true,
+                      "padding": {
+                        "top": 8,
+                        "right": 0,
+                        "bottom": 0,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "craftctareservation-button-4",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/reservations",
+                            "label": "Reserve Your Seating",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "full",
+                          "icon": "calendar",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

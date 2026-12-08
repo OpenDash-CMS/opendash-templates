@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "slug": "bento-hero-spotlight",
+  "title": "Centered Product Stage Bento Hero",
+  "kind": "section",
+  "category": "hero",
+  "collection": "bento-saas",
+  "tags": [
+    "hero",
+    "centered",
+    "bento",
+    "saas",
+    "spotlight"
+  ],
+  "description": "Centered radial-spotlight hero spotlighting a primary release badge, centered display headline, dual actions, and 16:9 command surface visual.",
+  "preview_url": "previews/bento-hero-spotlight.webp",
+  "mobile_preview_url": "previews/bento-hero-spotlight-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "bento_command_surface",
+      "url": "assets/bento-command-surface.webp",
+      "sha256": "febf8b7e0c45b4302f21eecac9a863639cdbc49759b53536623155029675eaa1",
+      "mime_type": "image/webp",
+      "filename": "bento-command-surface.webp",
+      "title": "Developer Command Surface & Deploy Queue",
+      "alt": "Developer command surface showing branch deploy queue, schema diff panel, and token-aligned controls"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "bentoherospotlight-section-9",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "bg_gradient": "radial_spotlight",
+          "spacing_y": "xl",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "bentoherospotlight-stack-8",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 20,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "bentoherospotlight-badge-1",
+                "block_id": "core/badge",
+                "props": {
+                  "text": "RELEASE V2.4 · EDGE RUNTIME",
+                  "variant": "subtle",
+                  "tone": "primary",
+                  "size": "sm"
+                }
+              },
+              {
+                "id": "bentoherospotlight-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h1",
+                  "text": "Ship edge APIs and schema diffs from one command surface.",
+                  "size": "display",
+                  "weight": "extrabold",
+                  "tracking": "tight",
+                  "line_height": "tight",
+                  "align": "center",
+                  "max_width": "wide"
+                }
+              },
+              {
+                "id": "bentoherospotlight-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Unify isolated branch previews, live request traces, and deterministic WAL migrations in a modular developer console built around instant keyboard flows.</p>",
+                  "tone": "lead",
+                  "align": "center",
+                  "max_width": "2xl"
+                }
+              },
+              {
+                "id": "bentoherospotlight-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "justify": "center",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "bentoherospotlight-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/signup",
+                        "label": "Launch Workspace",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "primary",
+                      "size": "lg",
+                      "radius": "lg",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  },
+                  {
+                    "id": "bentoherospotlight-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/docs/cli",
+                        "label": "Inspect CLI Spec",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "lg"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "bentoherospotlight-image-7",
+                "block_id": "core/image",
+                "props": {
+                  "image": "$media:bento_command_surface",
+                  "alt": "Developer command surface showing branch deploy queue, schema diff panel, and token-aligned controls",
+                  "aspect_ratio": "16_9",
+                  "object_fit": "cover",
+                  "radius": "2xl"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

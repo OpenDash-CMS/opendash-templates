@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-hero-monolith",
+  "title": "Centered Swiss Print Monograph Hero",
+  "kind": "section",
+  "category": "hero",
+  "collection": "editorial-studio",
+  "tags": [
+    "hero",
+    "editorial",
+    "swiss",
+    "monochrome"
+  ],
+  "description": "Centered Swiss monograph masthead pairing normal-weight display typography, monochrome 0px actions, hairline rule, and sharp 16:9 limestone plate.",
+  "preview_url": "previews/editorial-hero-monolith.webp",
+  "mobile_preview_url": "previews/editorial-hero-monolith-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "editorial_monolith_study",
+      "url": "assets/editorial-monolith-study.webp",
+      "sha256": "823809106df5234d51277e6bb77a4cd226cf0a0cb611c1d09d1c9b293e1bd36f",
+      "mime_type": "image/webp",
+      "filename": "editorial-monolith-study.webp",
+      "title": "Sunlit Limestone Pavilion & Travertine Colonnade",
+      "alt": "Sunlit architectural limestone pavilion and travertine colonnade bathed in directional daylight"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialheromonolith-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "border": "both",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialheromonolith-stack-9",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 20,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "editorialheromonolith-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>MONOGRAPH 04 — ZÜRICH &amp; KYOTO</p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialheromonolith-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h1",
+                  "text": "Architectural clarity shaped by typographic proportion.",
+                  "size": "display",
+                  "weight": "normal",
+                  "tracking": "tight",
+                  "line_height": "none",
+                  "align": "center",
+                  "max_width": "wide"
+                }
+              },
+              {
+                "id": "editorialheromonolith-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>We partner with cultural institutions, architectural practices, and independent publishers to compose quiet print monographs and enduring digital archives.</p>",
+                  "tone": "lead",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "editorialheromonolith-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "justify": "center",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "editorialheromonolith-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/inquire",
+                        "label": "Request Commission Dossier",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  },
+                  {
+                    "id": "editorialheromonolith-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/archive",
+                        "label": "Explore Selected Index",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialheromonolith-divider-7",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 100,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialheromonolith-image-8",
+                "block_id": "core/image",
+                "props": {
+                  "image": "$media:editorial_monolith_study",
+                  "alt": "Sunlit architectural limestone pavilion and travertine colonnade bathed in directional daylight",
+                  "caption": "Plate 00 — Sunlit travertine colonnade, archival proportion study.",
+                  "aspect_ratio": "16_9",
+                  "object_fit": "cover",
+                  "radius": "none"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

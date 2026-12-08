@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "token-features-asymmetric",
+  "title": "Asymmetric Capabilities & Checklist",
+  "kind": "section",
+  "category": "features",
+  "collection": "token-first-starter",
+  "tags": [
+    "features",
+    "asymmetric",
+    "capabilities",
+    "token-first"
+  ],
+  "description": "Asymmetric 4/8 capability section pairing a compact architectural summary and documentation link with a two-column Core feature checklist.",
+  "preview_url": "previews/token-features-asymmetric.webp",
+  "mobile_preview_url": "previews/token-features-asymmetric-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenfeaturesasymmetric-section-9",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "tokenfeaturesasymmetric-row-8",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenfeaturesasymmetric-column-5",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenfeaturesasymmetric-stack-4",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16
+                    },
+                    "children": [
+                      {
+                        "id": "tokenfeaturesasymmetric-heading-1",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Structural clarity across every theme switch.",
+                          "size": "3xl",
+                          "weight": "bold",
+                          "tracking": "tight",
+                          "line_height": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenfeaturesasymmetric-text-2",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Keep typography, surface contrast, and container rhythm decoupled from per-block overrides so site-wide token updates propagate everywhere.</p>",
+                          "tone": "muted",
+                          "max_width": "prose",
+                          "font_size": "base"
+                        }
+                      },
+                      {
+                        "id": "tokenfeaturesasymmetric-stack-3",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "tokenfeaturesasymmetric-button-3",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/docs/core-blocks",
+                                "label": "Inspect Block Spec",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "lg",
+                              "icon": "arrow-right",
+                              "icon_pos": "right"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenfeaturesasymmetric-column-7",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenfeaturesasymmetric-feature-list-6",
+                    "block_id": "core/feature-list",
+                    "props": {
+                      "columns": {
+                        "desktop": 2,
+                        "tablet": 2,
+                        "mobile": 1
+                      },
+                      "icon_default": "check",
+                      "variant": "simple",
+                      "items": [
+                        {
+                          "icon": "settings",
+                          "title": "Semantic Token Inheritance",
+                          "description": "Surfaces, borders, and type scales resolve from active theme --od-* variables with zero hardcoded colors."
+                        },
+                        {
+                          "icon": "shield",
+                          "title": "Portable Core Block AST",
+                          "description": "Uses strictly validated core/* nodes without site-bound parts so packages import cleanly into any workspace."
+                        },
+                        {
+                          "icon": "globe",
+                          "title": "Responsive 12-Column Grid",
+                          "description": "Explicit desktop, tablet, and mobile spans eliminate horizontal overflow across 320px to 1440px viewports."
+                        },
+                        {
+                          "icon": "lock",
+                          "title": "Verified Local Media Manifests",
+                          "description": "Every asset uses $media:<key> placeholders backed by SHA-256 digests with zero external CDNs."
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

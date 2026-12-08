@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -13,6 +14,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -362,6 +364,370 @@ def validate_and_collect(source_dir: Path, *, allow_empty: bool = False) -> dict
     return {"index": index_obj, "index_bytes": index_bytes, "bundles": bundles, "copy_files": copy_files}
 
 
+DIVERSITY_BLOCK_KEYS = (
+    "card",
+    "pricing-card",
+    "banner",
+    "divider",
+    "badge",
+    "stats",
+    "spec-list",
+    "tabs",
+    "accordion",
+    "gallery",
+    "slider",
+    "testimonial",
+    "feature-list",
+    "logo-strip",
+    "countdown",
+)
+DIVERSITY_RADIUS_DEFAULTS = {
+    "core/image": "lg",
+    "core/card": "theme",
+    "core/banner": "2xl",
+    "core/button": "theme",
+    "core/gallery": "lg",
+}
+DIVERSITY_SURFACE_KEYS = ("default", "alt", "contrast", "brand", "surface", "glass")
+DIVERSITY_WIDTH_KEYS = ("narrow", "boxed", "wide", "full", "bleed")
+DIVERSITY_RADIUS_KEYS = ("none", "sm", "md", "lg", "xl", "2xl", "full", "theme")
+DIVERSITY_BUTTON_KEYS = ("primary", "contrast", "secondary", "outline", "ghost", "link")
+
+
+def _section_width_mode(props: dict[str, Any]) -> str:
+    if props.get("bleed") is True:
+        return "bleed"
+    return str(props.get("content_width") or "boxed")
+
+
+def _col_desktop_span(col_node: dict[str, Any]) -> int:
+    span = (col_node.get("props") or {}).get("span")
+    if isinstance(span, dict):
+        val = span.get("desktop", 12)
+        return int(val) if isinstance(val, (int, float)) else 12
+    if isinstance(span, (int, float)):
+        return int(span)
+    return 12
+
+
+def _responsive_str_val(val: Any, default: str) -> str:
+    if isinstance(val, dict):
+        return str(val.get("desktop") or val.get("tablet") or val.get("mobile") or default)
+    if isinstance(val, str) and val:
+        return val
+    return default
+
+
+def _has_multi_col_row(blocks: list[dict[str, Any]], *, require_image: bool = False) -> bool:
+    for node in walk_blocks(blocks):
+        if node.get("block_id") != "core/row":
+            continue
+        split_cols = [
+            c
+            for c in (node.get("children") or [])
+            if isinstance(c, dict) and c.get("block_id") == "core/column" and _col_desktop_span(c) < 12
+        ]
+        if len(split_cols) < 2:
+            continue
+        if not require_image:
+            return True
+        if any(
+            inner.get("block_id") == "core/image"
+            for col in split_cols
+            for inner in walk_blocks([col])
+        ):
+            return True
+    return False
+
+
+def _hero_signature(hero_items: list[dict[str, Any]]) -> tuple[Any, ...] | None:
+    if not hero_items:
+        return None
+    item = sorted(hero_items, key=lambda x: str(x.get("slug", "")))[0]
+    blocks = (item.get("document") or {}).get("blocks") or []
+    nodes = walk_blocks(blocks)
+    sec = next((n for n in nodes if n.get("block_id") == "core/section"), {})
+    sec_props = sec.get("props") or {}
+    width_mode = _section_width_mode(sec_props)
+    surface = str(sec_props.get("surface") or "default")
+    if any(n.get("block_id") == "core/banner" for n in nodes):
+        layout_kind = "banner"
+    elif _has_multi_col_row(blocks, require_image=True):
+        layout_kind = "split"
+    else:
+        layout_kind = "stacked"
+    has_badge = any(n.get("block_id") == "core/badge" for n in nodes)
+    has_divider = any(n.get("block_id") == "core/divider" for n in nodes)
+    h1 = next(
+        (n for n in nodes if n.get("block_id") == "core/heading" and (n.get("props") or {}).get("level") == "h1"),
+        None,
+    )
+    h1_props = (h1.get("props") or {}) if h1 else {}
+    h1_align = _responsive_str_val(h1_props.get("align"), "left")
+    h1_weight = str(h1_props.get("weight") or "bold")
+    btn = next((n for n in nodes if n.get("block_id") == "core/button"), None)
+    if btn:
+        btn_props = btn.get("props") or {}
+        primary_btn = (str(btn_props.get("variant") or "primary"), str(btn_props.get("radius") or "theme"))
+    else:
+        primary_btn = ("none", "none")
+    return (width_mode, surface, layout_kind, has_badge, has_divider, h1_align, h1_weight, primary_btn)
+
+
+def _cta_signature(cta_items: list[dict[str, Any]]) -> tuple[Any, ...] | None:
+    if not cta_items:
+        return None
+    item = sorted(cta_items, key=lambda x: str(x.get("slug", "")))[0]
+    blocks = (item.get("document") or {}).get("blocks") or []
+    nodes = walk_blocks(blocks)
+    sec = next((n for n in nodes if n.get("block_id") == "core/section"), {})
+    sec_props = sec.get("props") or {}
+    width_mode = _section_width_mode(sec_props)
+    surface = str(sec_props.get("surface") or "default")
+    banner = next((n for n in nodes if n.get("block_id") == "core/banner"), None)
+    if banner:
+        if any(n.get("block_id") == "core/countdown" for n in nodes):
+            cta_mode = "banner-countdown"
+        elif (banner.get("props") or {}).get("bg_image"):
+            cta_mode = "banner-photo"
+        else:
+            cta_mode = "banner-solid"
+    elif _has_multi_col_row(blocks, require_image=False):
+        cta_mode = "split"
+    else:
+        cta_mode = "centered"
+    btn = next((n for n in nodes if n.get("block_id") == "core/button"), None)
+    btn_radius = str((btn.get("props") or {}).get("radius") or "theme") if btn else "no-btn"
+    return (width_mode, surface, cta_mode, btn_radius)
+
+
+def _faq_signature(faq_items: list[dict[str, Any]]) -> tuple[Any, ...] | None:
+    if not faq_items:
+        return None
+    item = sorted(faq_items, key=lambda x: str(x.get("slug", "")))[0]
+    blocks = (item.get("document") or {}).get("blocks") or []
+    nodes = walk_blocks(blocks)
+    sec = next((n for n in nodes if n.get("block_id") == "core/section"), {})
+    width_mode = _section_width_mode(sec.get("props") or {})
+    layout_shape = "split" if _has_multi_col_row(blocks, require_image=False) else "single"
+    acc = next((n for n in nodes if n.get("block_id") == "core/accordion"), None)
+    acc_style = str((acc.get("props") or {}).get("style") or "bordered") if acc else "none"
+    return (width_mode, layout_shape, acc_style)
+
+
+def _collection_fingerprint(col_items: list[dict[str, Any]]) -> dict[str, Any]:
+    n_items = max(1, len(col_items))
+    block_item_counts: Counter[str] = Counter()
+    surface_counts: Counter[str] = Counter()
+    width_counts: Counter[str] = Counter()
+    radius_counts: Counter[str] = Counter()
+    button_counts: Counter[str] = Counter()
+    heading_markers: Counter[str] = Counter()
+    total_sections = 0
+    total_radii = 0
+    total_buttons = 0
+    total_headings = 0
+
+    for item in col_items:
+        nodes = walk_blocks((item.get("document") or {}).get("blocks") or [])
+        item_short_blocks: set[str] = set()
+        for node in nodes:
+            bid = str(node.get("block_id") or "")
+            short = bid.split("/", 1)[1] if "/" in bid else bid
+            item_short_blocks.add(short)
+            props = node.get("props") or {}
+
+            if bid == "core/section":
+                total_sections += 1
+                surface_counts[str(props.get("surface") or "default")] += 1
+                width_counts[_section_width_mode(props)] += 1
+            elif bid == "core/heading":
+                total_headings += 1
+                if props.get("font_family") == "mono":
+                    heading_markers["mono"] += 1
+                if props.get("weight") == "normal":
+                    heading_markers["weight_normal"] += 1
+                if props.get("italic") is True:
+                    heading_markers["italic"] += 1
+                if _responsive_str_val(props.get("align"), "left") == "center":
+                    heading_markers["align_center"] += 1
+                if props.get("decoration") == "line_side":
+                    heading_markers["decoration_line_side"] += 1
+            elif bid == "core/button":
+                total_buttons += 1
+                variant = str(props.get("variant") or "primary")
+                button_counts[variant] += 1
+
+            if bid in DIVERSITY_RADIUS_DEFAULTS:
+                if bid == "core/button" and props.get("variant") == "link":
+                    continue
+                total_radii += 1
+                radius = str(props.get("radius") or DIVERSITY_RADIUS_DEFAULTS[bid])
+                radius_counts[radius] += 1
+
+        for key in DIVERSITY_BLOCK_KEYS:
+            if key in item_short_blocks:
+                block_item_counts[key] += 1
+
+    sec_denom = max(1, total_sections)
+    rad_denom = max(1, total_radii)
+    btn_denom = max(1, total_buttons)
+    hd_denom = max(1, total_headings)
+
+    vec: dict[str, float] = {}
+    for k in DIVERSITY_BLOCK_KEYS:
+        vec[f"blk:{k}"] = block_item_counts[k] / n_items
+    for k in DIVERSITY_SURFACE_KEYS:
+        vec[f"surf:{k}"] = surface_counts[k] / sec_denom
+    for k in DIVERSITY_WIDTH_KEYS:
+        vec[f"width:{k}"] = width_counts[k] / sec_denom
+    for k in DIVERSITY_RADIUS_KEYS:
+        vec[f"rad:{k}"] = radius_counts[k] / rad_denom
+    for k in DIVERSITY_BUTTON_KEYS:
+        vec[f"btn:{k}"] = button_counts[k] / btn_denom
+    for k in ("mono", "weight_normal", "italic", "align_center", "decoration_line_side"):
+        vec[f"hd:{k}"] = heading_markers[k] / hd_denom
+
+    hero_items = [i for i in col_items if i.get("category") == "hero"]
+    cta_items = [i for i in col_items if i.get("category") == "cta"]
+    faq_items = [i for i in col_items if i.get("category") == "faq"]
+    pricing_items = [i for i in col_items if i.get("category") == "pricing"]
+    pricing_uses_cards = any(
+        node.get("block_id") == "core/pricing-card"
+        for item in pricing_items
+        for node in walk_blocks((item.get("document") or {}).get("blocks") or [])
+    )
+
+    return {
+        "item_count": len(col_items),
+        "section_count": total_sections,
+        "width_counts": {k: width_counts[k] for k in DIVERSITY_WIDTH_KEYS},
+        "surface_contrast_pct": (surface_counts["contrast"] / sec_denom) * 100.0,
+        "hero_signature": _hero_signature(hero_items),
+        "cta_signature": _cta_signature(cta_items),
+        "faq_signature": _faq_signature(faq_items),
+        "has_pricing": bool(pricing_items),
+        "pricing_uses_cards": pricing_uses_cards,
+        "vector": vec,
+    }
+
+
+def _cosine_similarity(v1: dict[str, float], v2: dict[str, float]) -> float:
+    keys = set(v1) | set(v2)
+    dot = sum(v1.get(k, 0.0) * v2.get(k, 0.0) for k in keys)
+    norm1 = math.sqrt(sum(val * val for val in v1.values()))
+    norm2 = math.sqrt(sum(val * val for val in v2.values()))
+    if norm1 == 0.0 or norm2 == 0.0:
+        return 0.0
+    return dot / (norm1 * norm2)
+
+
+def audit_diversity(source_dir: Path) -> dict[str, Any]:
+    items_dir = source_dir / "items"
+    item_files = sorted(p for p in items_dir.glob("*.json") if not p.name.startswith(".")) if items_dir.is_dir() else []
+    grouped: dict[str, list[dict[str, Any]]] = {}
+    for p in item_files:
+        raw = json.loads(p.read_bytes().decode("utf-8"))
+        col = raw.get("collection")
+        if isinstance(col, str) and col:
+            grouped.setdefault(col, []).append(raw)
+
+    col_names = sorted(grouped)
+    summaries = {col: _collection_fingerprint(grouped[col]) for col in col_names}
+    if len(col_names) < 2:
+        return {
+            "checked": False,
+            "collections": summaries,
+            "pairwise_similarity": {},
+            "max_similarity": 0.0,
+            "max_pair": None,
+            "catalog_wide_ratio": 0.0,
+            "pricing_card_collections": [],
+            "distinct_cta_signatures": [],
+            "distinct_faq_signatures": [],
+            "errors": [],
+            "warnings": [],
+        }
+
+    errors: list[str] = []
+    warnings: list[str] = []
+
+    # Gate 1: Unique Hero Signatures across collections
+    hero_map: dict[tuple[Any, ...], list[str]] = {}
+    for col in col_names:
+        sig = summaries[col]["hero_signature"]
+        if sig is not None:
+            hero_map.setdefault(sig, []).append(col)
+    for sig, cols in hero_map.items():
+        if len(cols) > 1:
+            errors.append(
+                f"Duplicate hero_signature across collections {', '.join(cols)}: {sig}"
+            )
+
+    # Gate 2: Container Width Diversity across >= 3 collections
+    total_sections = sum(s["section_count"] for s in summaries.values())
+    wide_sections = sum(s["width_counts"]["wide"] for s in summaries.values())
+    wide_ratio = (wide_sections / total_sections) if total_sections > 0 else 0.0
+    if len(col_names) >= 3 and total_sections > 0 and wide_ratio > 0.80:
+        errors.append(
+            f"Over-reliance on wide sections: {wide_sections}/{total_sections} ({wide_ratio * 100:.1f}% > 80.0%); mix boxed, narrow, or bleed layouts."
+        )
+
+    # Gate 3: Non-SaaS Pricing Variety across >= 4 collections with pricing items
+    pricing_cols = [col for col in col_names if summaries[col]["has_pricing"]]
+    pricing_card_cols = [col for col in pricing_cols if summaries[col]["pricing_uses_cards"]]
+    if len(pricing_cols) >= 4 and (len(pricing_card_cols) / len(pricing_cols)) > 0.60:
+        errors.append(
+            f"Too many pricing collections use core/pricing-card ({len(pricing_card_cols)}/{len(pricing_cols)} > 60%): {', '.join(pricing_card_cols)}"
+        )
+
+    # Gate 4: CTA Archetype Variety across >= 4 collections with cta items
+    cta_sigs = [summaries[col]["cta_signature"] for col in col_names if summaries[col]["cta_signature"] is not None]
+    distinct_cta = list(dict.fromkeys(cta_sigs))
+    if len(cta_sigs) >= 4 and len(distinct_cta) < 3:
+        errors.append(
+            f"Insufficient CTA archetype variety: only {len(distinct_cta)} distinct cta_signature(s) across {len(cta_sigs)} collections (need >= 3)."
+        )
+
+    # Gate 5: FAQ Archetype Variety across >= 3 collections with faq items
+    faq_sigs = [summaries[col]["faq_signature"] for col in col_names if summaries[col]["faq_signature"] is not None]
+    distinct_faq = list(dict.fromkeys(faq_sigs))
+    if len(faq_sigs) >= 3 and len(distinct_faq) < 2:
+        errors.append(
+            f"Insufficient FAQ archetype variety: only {len(distinct_faq)} distinct faq_signature across {len(faq_sigs)} collections (need >= 2)."
+        )
+
+    # Gate 6: Pairwise Structural Cosine Similarity
+    pairwise: dict[str, float] = {}
+    max_sim = 0.0
+    max_pair: tuple[str, str] | None = None
+    for idx, col_a in enumerate(col_names):
+        for col_b in col_names[idx + 1 :]:
+            sim = _cosine_similarity(summaries[col_a]["vector"], summaries[col_b]["vector"])
+            pairwise[f"{col_a} vs {col_b}"] = round(sim, 4)
+            if sim > max_sim:
+                max_sim = sim
+                max_pair = (col_a, col_b)
+            if sim > 0.90:
+                errors.append(
+                    f"Structural cloning detected between '{col_a}' and '{col_b}': cosine similarity {sim:.3f} (> 0.900)."
+                )
+
+    return {
+        "checked": True,
+        "collections": summaries,
+        "pairwise_similarity": pairwise,
+        "max_similarity": max_sim,
+        "max_pair": max_pair,
+        "catalog_wide_ratio": wide_ratio,
+        "pricing_card_collections": pricing_card_cols,
+        "distinct_cta_signatures": distinct_cta,
+        "distinct_faq_signatures": distinct_faq,
+        "errors": errors,
+        "warnings": warnings,
+    }
+
+
 def cmd_check(args: argparse.Namespace) -> int:
     source_dir = args.source_dir.resolve()
     result = validate_and_collect(source_dir, allow_empty=args.allow_empty)
@@ -378,7 +744,47 @@ def cmd_check(args: argparse.Namespace) -> int:
             [sys.executable, str(upstream_cli), "--source-dir", str(source_dir), "--check"],
             check=True,
         )
+    if not args.skip_diversity:
+        div = audit_diversity(source_dir)
+        if div["errors"]:
+            bullet_errors = "\n  - ".join(div["errors"])
+            raise ValueError(f"Cross-collection structural diversity gate failed:\n  - {bullet_errors}")
+        if div["checked"]:
+            print(
+                f"PASS diversity audit: {len(div['collections'])} collections, max pairwise similarity {div['max_similarity']:.3f}"
+            )
     print(f"PASS check cloud-library: {len(items)} items, {cats} categories, {cols} collections")
+    return 0
+
+
+def cmd_diversity(args: argparse.Namespace) -> int:
+    source_dir = args.source_dir.resolve()
+    div = audit_diversity(source_dir)
+    cols = div["collections"]
+    if not div["checked"]:
+        print(f"Collection Structural Diversity Matrix: skipped ({len(cols)} collection(s) with items).")
+        return 0
+
+    print("Collection Structural Diversity Matrix:")
+    for col, info in cols.items():
+        wc = info["width_counts"]
+        widths = f"n={wc['narrow']},b={wc['boxed']},w={wc['wide']},f={wc['full']},bl={wc['bleed']}"
+        pricing_mode = "pricing-card" if info["pricing_uses_cards"] else ("custom/spec" if info["has_pricing"] else "none")
+        print(
+            f"  - {col:21} | contrast={info['surface_contrast_pct']:4.1f}% | widths({widths}) | pricing={pricing_mode:12} | hero={info['hero_signature']} | cta={info['cta_signature']} | faq={info['faq_signature']}"
+        )
+    print("Pairwise Structural Cosine Similarity:")
+    for pair, sim in div["pairwise_similarity"].items():
+        flag = "FAIL (>0.900)" if sim > 0.90 else "OK"
+        print(f"  - {pair:44} : {sim:.3f} [{flag}]")
+    if div["errors"]:
+        print("FAIL diversity gates:", file=sys.stderr)
+        for err in div["errors"]:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
+    print(
+        f"PASS diversity audit: {len(cols)} collections, wide={div['catalog_wide_ratio'] * 100:.1f}%, max_sim={div['max_similarity']:.3f}"
+    )
     return 0
 
 
@@ -561,6 +967,200 @@ class CloudPackSelfTests(unittest.TestCase):
                 with self.assertRaises(ValueError, msg=f"Expected failure for {label}"):
                     validate_and_collect(bad, allow_empty=False)
 
+    def _seed_diversity_item(
+        self,
+        src: Path,
+        col: str,
+        slug: str,
+        cat: str,
+        blocks: list[dict[str, Any]],
+    ) -> None:
+        pkg = {
+            "schema_version": 1,
+            "slug": slug,
+            "title": slug,
+            "kind": "section",
+            "category": cat,
+            "collection": col,
+            "tags": [cat],
+            "description": slug,
+            "min_cms_version": "0.1.0",
+            "assets": [
+                {
+                    "key": "hero",
+                    "url": "assets/hero.png",
+                    "sha256": hashlib.sha256((src / "assets" / "hero.png").read_bytes()).hexdigest(),
+                    "mime_type": "image/png",
+                    "filename": "hero.png",
+                }
+            ]
+            if any("$media:hero" in json.dumps(b) for b in blocks)
+            else [],
+            "document": {"schema_version": 1, "blocks": blocks},
+        }
+        (src / "items" / f"{slug}.json").write_text(json.dumps(pkg), encoding="utf-8")
+
+    def test_diversity_rejects_cloned_collections(self) -> None:
+        with tempfile.TemporaryDirectory(prefix="opendash-div-clone-") as tmp:
+            root = Path(tmp)
+            src, _ = self._seed_library(root)
+            (src / "items" / "hero-ok.json").unlink()
+            cols = ["col-a", "col-b", "col-c", "col-d"]
+            for c in cols:
+                self._seed_diversity_item(
+                    src,
+                    c,
+                    f"{c}-hero",
+                    "hero",
+                    [
+                        {
+                            "id": "s1",
+                            "block_id": "core/section",
+                            "props": {"content_width": "wide", "surface": "default"},
+                            "children": [
+                                {"id": "bd", "block_id": "core/badge", "props": {"text": "NEW"}},
+                                {
+                                    "id": "r1",
+                                    "block_id": "core/row",
+                                    "children": [
+                                        {
+                                            "id": "c1",
+                                            "block_id": "core/column",
+                                            "props": {"span": {"desktop": 6}},
+                                            "children": [
+                                                {"id": "h1", "block_id": "core/heading", "props": {"level": "h1", "text": "Hi"}},
+                                                {"id": "b1", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": "primary"}},
+                                            ],
+                                        },
+                                        {
+                                            "id": "c2",
+                                            "block_id": "core/column",
+                                            "props": {"span": {"desktop": 6}},
+                                            "children": [
+                                                {"id": "i1", "block_id": "core/image", "props": {"image": "$media:hero"}},
+                                            ],
+                                        },
+                                    ],
+                                },
+                            ],
+                        }
+                    ],
+                )
+                self._seed_diversity_item(
+                    src,
+                    c,
+                    f"{c}-pricing",
+                    "pricing",
+                    [
+                        {
+                            "id": "s2",
+                            "block_id": "core/section",
+                            "props": {"content_width": "wide"},
+                            "children": [{"id": "pc", "block_id": "core/pricing-card", "props": {"name": "Pro"}}],
+                        }
+                    ],
+                )
+                self._seed_diversity_item(
+                    src,
+                    c,
+                    f"{c}-cta",
+                    "cta",
+                    [
+                        {
+                            "id": "s3",
+                            "block_id": "core/section",
+                            "props": {"content_width": "wide", "surface": "contrast"},
+                            "children": [{"id": "bc", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}}}],
+                        }
+                    ],
+                )
+                self._seed_diversity_item(
+                    src,
+                    c,
+                    f"{c}-faq",
+                    "faq",
+                    [
+                        {
+                            "id": "s4",
+                            "block_id": "core/section",
+                            "props": {"content_width": "wide"},
+                            "children": [{"id": "ac", "block_id": "core/accordion", "props": {"style": "bordered"}}],
+                        }
+                    ],
+                )
+            div = audit_diversity(src)
+            self.assertTrue(div["errors"])
+            joined = "\n".join(div["errors"])
+            self.assertIn("Duplicate hero_signature", joined)
+            self.assertIn("Over-reliance on wide", joined)
+            self.assertIn("core/pricing-card", joined)
+            self.assertIn("Structural cloning detected", joined)
+
+    def test_diversity_accepts_distinct_collections(self) -> None:
+        with tempfile.TemporaryDirectory(prefix="opendash-div-ok-") as tmp:
+            root = Path(tmp)
+            src, _ = self._seed_library(root)
+            (src / "items" / "hero-ok.json").unlink()
+            specs = [
+                ("saas", "wide", "default", True, "pricing-card", "banner-countdown", "separated", "2xl", "primary"),
+                ("ops", "wide", "contrast", False, "spec-list", "banner-solid", "minimal", "sm", "secondary"),
+                ("print", "boxed", "default", False, "spec-list", "centered", "minimal", "none", "contrast"),
+                ("craft", "bleed", "alt", False, "spec-list", "banner-photo", "bordered", "xl", "outline"),
+            ]
+            for idx, (col, w, surf, use_badge, p_blk, cta_kind, faq_style, rad, btn_var) in enumerate(specs):
+                hero_children: list[dict[str, Any]] = []
+                if use_badge:
+                    hero_children.append({"id": "bd", "block_id": "core/badge", "props": {"text": "NEW"}})
+                if cta_kind == "banner-photo":
+                    hero_children.append({
+                        "id": "bn",
+                        "block_id": "core/banner",
+                        "props": {"bg_image": "$media:hero", "radius": "none"},
+                        "children": [
+                            {"id": "h1", "block_id": "core/heading", "props": {"level": "h1", "text": col, "align": "center", "weight": "semibold"}},
+                            {"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": btn_var, "radius": "full"}},
+                        ],
+                    })
+                elif idx == 2:
+                    hero_children.extend([
+                        {"id": "h1", "block_id": "core/heading", "props": {"level": "h1", "text": col, "align": "center", "weight": "normal"}},
+                        {"id": "dv", "block_id": "core/divider", "props": {}},
+                        {"id": "im", "block_id": "core/image", "props": {"image": "$media:hero", "radius": rad}},
+                        {"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": btn_var, "radius": rad}},
+                    ])
+                else:
+                    hero_children.extend([
+                        {"id": "h1", "block_id": "core/heading", "props": {"level": "h1", "text": col, "font_family": "mono" if col == "ops" else "heading", "decoration": "line_side" if col == "ops" else "none"}},
+                        {"id": "st", "block_id": "core/stats", "props": {}} if col == "ops" else {"id": "tx", "block_id": "core/text", "props": {"content": "<p>Copy</p>"}},
+                        {"id": "im", "block_id": "core/image", "props": {"image": "$media:hero", "radius": rad}},
+                        {"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": btn_var, "radius": rad}},
+                    ])
+                sec_props = {"bleed": True, "surface": "contrast"} if w == "bleed" else {"content_width": w, "surface": surf}
+                self._seed_diversity_item(src, col, f"{col}-hero", "hero", [{"id": "s1", "block_id": "core/section", "props": sec_props, "children": hero_children}])
+
+                p_node = {"id": "p1", "block_id": f"core/{p_blk}", "props": {"variant": "menu" if col == "craft" else ("table" if col == "ops" else "specs")}} if p_blk == "spec-list" else {"id": "p1", "block_id": "core/pricing-card", "props": {"name": "Pro"}}
+                self._seed_diversity_item(src, col, f"{col}-pricing", "pricing", [{"id": "s2", "block_id": "core/section", "props": {"content_width": "boxed" if col in ("print", "craft") else "wide", "surface": surf}, "children": [p_node]}])
+
+                if cta_kind == "banner-countdown":
+                    cta_nodes = [{"id": "bn", "block_id": "core/banner", "props": {"radius": "2xl"}, "children": [{"id": "cd", "block_id": "core/countdown", "props": {}}, {"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "radius": "lg"}}]}]
+                elif cta_kind == "banner-solid":
+                    cta_nodes = [{"id": "bn", "block_id": "core/banner", "props": {"tone": "brand", "radius": "md"}, "children": [{"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": "contrast", "radius": "md"}}]}]
+                elif cta_kind == "banner-photo":
+                    cta_nodes = [{"id": "bn", "block_id": "core/banner", "props": {"bg_image": "$media:hero", "radius": "none"}, "children": [{"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": "secondary", "radius": "full"}}]}]
+                else:
+                    cta_nodes = [{"id": "dv", "block_id": "core/divider", "props": {}}, {"id": "bt", "block_id": "core/button", "props": {"cta": {"url": "/a", "label": "Go"}, "variant": "contrast", "radius": "none"}}]
+                self._seed_diversity_item(src, col, f"{col}-cta", "cta", [{"id": "s3", "block_id": "core/section", "props": {"content_width": "narrow" if col == "print" else "boxed", "surface": surf}, "children": cta_nodes}])
+
+                faq_nodes = (
+                    [{"id": "r2", "block_id": "core/row", "children": [{"id": "c1", "block_id": "core/column", "props": {"span": {"desktop": 5}}}, {"id": "c2", "block_id": "core/column", "props": {"span": {"desktop": 7}}, "children": [{"id": "ac", "block_id": "core/accordion", "props": {"style": faq_style}}]}]}]
+                    if col == "craft"
+                    else [{"id": "ac", "block_id": "core/accordion", "props": {"style": faq_style}}]
+                )
+                self._seed_diversity_item(src, col, f"{col}-faq", "faq", [{"id": "s4", "block_id": "core/section", "props": {"content_width": "narrow" if col == "print" else "boxed"}, "children": faq_nodes}])
+
+            div = audit_diversity(src)
+            self.assertEqual(div["errors"], [], f"Unexpected diversity errors: {div['errors']}")
+
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Validate and package OpenDash CloudLibraryV1 collections.")
@@ -571,6 +1171,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_check.add_argument("--source-dir", type=Path, default=DEFAULT_SOURCE_DIR)
     p_check.add_argument("--allow-empty", action="store_true", help="Pass when library/items/ has 0 items.")
     p_check.add_argument("--skip-upstream", action="store_true", help="Skip sibling build-cloud-library.py check.")
+    p_check.add_argument("--skip-diversity", action="store_true", help="Skip cross-collection structural diversity gate.")
+
+    p_div = sub.add_parser("diversity", help="Print structural diversity metrics across collections.")
+    p_div.add_argument("--source-dir", type=Path, default=DEFAULT_SOURCE_DIR)
 
     p_build = sub.add_parser("build", help="Validate and build static CloudLibraryV1 feed directory.")
     p_build.add_argument("--source-dir", type=Path, default=DEFAULT_SOURCE_DIR)
@@ -602,6 +1206,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.command == "check":
             return cmd_check(args)
+        if args.command == "diversity":
+            return cmd_diversity(args)
         if args.command == "build":
             return cmd_build(args)
         if args.command == "pack-zip":

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "slug": "token-pricing-tiers",
+  "title": "Three-Tier Token Pricing Matrix",
+  "kind": "section",
+  "category": "pricing",
+  "collection": "token-first-starter",
+  "tags": [
+    "pricing",
+    "tiers",
+    "saas",
+    "contrast"
+  ],
+  "description": "Three-column transparent pricing grid featuring self-hosted open core, highlighted team workspace, and contrast enterprise SLA tier.",
+  "preview_url": "previews/token-pricing-tiers.webp",
+  "mobile_preview_url": "previews/token-pricing-tiers-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenpricingtiers-section-1",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenpricingtiers-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 28
+            },
+            "children": [
+              {
+                "id": "tokenpricingtiers-stack-3",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 12,
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenpricingtiers-heading-4",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Predictable licensing from single binary to fleet.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "tracking": "tight"
+                    }
+                  },
+                  {
+                    "id": "tokenpricingtiers-text-5",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Run the self-hosted engine at zero cost, or add team governance and dedicated engineering SLAs as your publishing footprint scales.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenpricingtiers-row-6",
+                "block_id": "core/row",
+                "props": {
+                  "layout_mode": "equal",
+                  "columns": 3,
+                  "gap": 24,
+                  "v_align": "stretch",
+                  "stack_below": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenpricingtiers-column-7",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenpricingtiers-pricing-card-8",
+                        "block_id": "core/pricing-card",
+                        "props": {
+                          "name": "Self-Hosted Core",
+                          "badge": "",
+                          "price": "$0",
+                          "period": "/ forever",
+                          "description": "Complete single-binary CMS and portable Cloud Library runtime for independent builders.",
+                          "features": [
+                            {
+                              "text": "All portable core/* blocks included",
+                              "included": true
+                            },
+                            {
+                              "text": "SQLite WAL atomic snapshot backups",
+                              "included": true
+                            },
+                            {
+                              "text": "Cross-theme design token inheritance",
+                              "included": true
+                            },
+                            {
+                              "text": "Multi-seat audit log & SAML SSO",
+                              "included": false
+                            }
+                          ],
+                          "cta": {
+                            "url": "/download",
+                            "label": "Download Binary",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "cta_variant": "outline",
+                          "featured": false,
+                          "tone": "default",
+                          "padding": {
+                            "top": 28,
+                            "right": 24,
+                            "bottom": 28,
+                            "left": 24
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenpricingtiers-column-9",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenpricingtiers-pricing-card-10",
+                        "block_id": "core/pricing-card",
+                        "props": {
+                          "name": "Studio Team",
+                          "badge": "RECOMMENDED",
+                          "price": "$29",
+                          "period": "/ workspace / mo",
+                          "description": "Shared pattern governance, scheduled backups, and priority support for product teams.",
+                          "features": [
+                            {
+                              "text": "Everything in Self-Hosted Core",
+                              "included": true
+                            },
+                            {
+                              "text": "Workspace roles & TOTP 2FA enforcement",
+                              "included": true
+                            },
+                            {
+                              "text": "Automated 4-viewport preview captures",
+                              "included": true
+                            },
+                            {
+                              "text": "Team pattern library sync & rollbacks",
+                              "included": true
+                            }
+                          ],
+                          "cta": {
+                            "url": "/signup",
+                            "label": "Start Team Trial",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "cta_variant": "primary",
+                          "featured": true,
+                          "tone": "default",
+                          "padding": {
+                            "top": 28,
+                            "right": 24,
+                            "bottom": 28,
+                            "left": 24
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenpricingtiers-column-11",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenpricingtiers-pricing-card-12",
+                        "block_id": "core/pricing-card",
+                        "props": {
+                          "name": "Enterprise Dedicated",
+                          "badge": "",
+                          "price": "Custom",
+                          "period": "/ annual SLA",
+                          "description": "Private template registries, custom compliance audits, and dedicated engineering escalation.",
+                          "features": [
+                            {
+                              "text": "Unlimited production workspace nodes",
+                              "included": true
+                            },
+                            {
+                              "text": "Private Cloud Library Hub mirror",
+                              "included": true
+                            },
+                            {
+                              "text": "Wasmi plugin capability security audit",
+                              "included": true
+                            },
+                            {
+                              "text": "99.99% uptime SLA & 4-hour response",
+                              "included": true
+                            }
+                          ],
+                          "cta": {
+                            "url": "/contact",
+                            "label": "Contact Engineering",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "cta_variant": "secondary",
+                          "featured": false,
+                          "tone": "contrast",
+                          "padding": {
+                            "top": 28,
+                            "right": 24,
+                            "bottom": 28,
+                            "left": 24
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

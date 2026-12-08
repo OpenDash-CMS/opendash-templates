@@ -1,0 +1,894 @@
+{
+  "schema_version": 1,
+  "slug": "token-studio-overview",
+  "title": "Token-First Studio & Architecture Overview",
+  "kind": "page",
+  "category": "landing",
+  "collection": "token-first-starter",
+  "tags": [
+    "landing",
+    "studio",
+    "overview",
+    "architecture",
+    "token-first"
+  ],
+  "description": "Six-section architectural overview page featuring split hero, core design principles, specification matrix, multi-viewport QA standard, focus tracks table, and contrast CTA.",
+  "preview_url": "previews/token-studio-overview.webp",
+  "mobile_preview_url": "previews/token-studio-overview-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [
+    {
+      "key": "starter_workspace_ui",
+      "url": "assets/starter-workspace-ui.webp",
+      "sha256": "fa12269aa1f877015e11f73eba33b492ee311fde84352587278c076b96fe0ceb",
+      "mime_type": "image/webp",
+      "filename": "starter-workspace-ui.webp",
+      "title": "OpenDash Studio Block Tree & Token Inspector",
+      "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector"
+    },
+    {
+      "key": "starter_publish_preview",
+      "url": "assets/starter-publish-preview.webp",
+      "sha256": "9a306d92c5c62ac67c03c6491216abfb38fe9e300b950212b45d89e1509b4db4",
+      "mime_type": "image/webp",
+      "filename": "starter-publish-preview.webp",
+      "title": "Multi-Viewport Responsive Verification Board",
+      "alt": "Synchronized desktop 1440px and mobile 390px viewport layout verification schematic"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenstudiooverview-section-1",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "xl",
+          "border": "bottom"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-row-2",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-column-3",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-stack-4",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 20
+                    },
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-badge-5",
+                        "block_id": "core/badge",
+                        "props": {
+                          "text": "STUDIO ARCHITECTURE",
+                          "variant": "eyebrow",
+                          "tone": "primary",
+                          "size": "sm"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-heading-6",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h1",
+                          "text": "One structured block tree across every OpenDash theme.",
+                          "size": {
+                            "desktop": "5xl",
+                            "tablet": "4xl",
+                            "mobile": "3xl"
+                          },
+                          "weight": "bold",
+                          "tracking": "tight",
+                          "line_height": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-text-7",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Token-First Starter separates layout composition from theme styling so teams can build once in Studio, verify every breakpoint, and switch active themes without rewriting page markup.</p>",
+                          "font_size": "lg",
+                          "tone": "lead",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-stack-8",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "tokenstudiooverview-button-9",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/studio",
+                                "label": "Open Studio Guide",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "primary",
+                              "size": "lg",
+                              "icon": "arrow-right",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "tokenstudiooverview-button-10",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/specs",
+                                "label": "View Schema Contract",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "lg",
+                              "icon": "file-text",
+                              "icon_pos": "left"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenstudiooverview-column-11",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-image-12",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:starter_workspace_ui",
+                      "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "xl"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tokenstudiooverview-section-13",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-stack-14",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 28
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-stack-15",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 12,
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-heading-16",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Core design principles behind every portable starter.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "tracking": "tight"
+                    }
+                  },
+                  {
+                    "id": "tokenstudiooverview-text-17",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Built for long-lived product and documentation sites where structural clarity, security boundaries, and token consistency outlast visual trends.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenstudiooverview-row-18",
+                "block_id": "core/row",
+                "props": {
+                  "layout_mode": "equal",
+                  "columns": 3,
+                  "gap": 24,
+                  "v_align": "stretch",
+                  "stack_below": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-column-19",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-card-20",
+                        "block_id": "core/card",
+                        "props": {
+                          "media_position": "none",
+                          "surface_style": "bordered",
+                          "tone": "default",
+                          "icon": "settings",
+                          "icon_style": "badge",
+                          "padding": {
+                            "top": 24,
+                            "right": 24,
+                            "bottom": 24,
+                            "left": 24
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenstudiooverview-heading-21",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Semantic Token Inheritance",
+                              "size": "xl",
+                              "weight": "bold",
+                              "tracking": "tight"
+                            }
+                          },
+                          {
+                            "id": "tokenstudiooverview-text-22",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Surfaces, typography scales, and border radii resolve via active --od-* variables instead of brittle inline color overrides.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenstudiooverview-column-23",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-card-24",
+                        "block_id": "core/card",
+                        "props": {
+                          "media_position": "none",
+                          "surface_style": "bordered",
+                          "tone": "default",
+                          "icon": "shield",
+                          "icon_style": "badge",
+                          "padding": {
+                            "top": 24,
+                            "right": 24,
+                            "bottom": 24,
+                            "left": 24
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenstudiooverview-heading-25",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Core-Only AST Guarantees",
+                              "size": "xl",
+                              "weight": "bold",
+                              "tracking": "tight"
+                            }
+                          },
+                          {
+                            "id": "tokenstudiooverview-text-26",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Strict block allowlists exclude raw HTML, site-bound menus, and query loops so packages import cleanly into any workspace.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenstudiooverview-column-27",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-card-28",
+                        "block_id": "core/card",
+                        "props": {
+                          "media_position": "none",
+                          "surface_style": "bordered",
+                          "tone": "default",
+                          "icon": "globe",
+                          "icon_style": "badge",
+                          "padding": {
+                            "top": 24,
+                            "right": 24,
+                            "bottom": 24,
+                            "left": 24
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenstudiooverview-heading-29",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Deterministic Viewport Grids",
+                              "size": "xl",
+                              "weight": "bold",
+                              "tracking": "tight"
+                            }
+                          },
+                          {
+                            "id": "tokenstudiooverview-text-30",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Explicit 12-column spans and wrapping button groups preserve comfortable 65ch prose measure from 1440px down to 320px.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tokenstudiooverview-section-31",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-stack-32",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 28
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-stack-33",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 12,
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-heading-34",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Verified packaging contract and runtime bounds.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "tracking": "tight"
+                    }
+                  },
+                  {
+                    "id": "tokenstudiooverview-text-35",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Hard engineering bounds keep every CloudLibraryV1 package fast to validate, deterministic to import, and safe under strict CSP.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenstudiooverview-row-36",
+                "block_id": "core/row",
+                "props": {
+                  "layout_mode": "equal",
+                  "columns": 2,
+                  "gap": 32,
+                  "v_align": "start",
+                  "stack_below": "lg"
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-column-37",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-spec-list-38",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "Block & Token Contract",
+                          "variant": "specs",
+                          "columns": 1,
+                          "items": [
+                            {
+                              "label": "Block Namespace",
+                              "meta": "AST Allowlist",
+                              "detail": "Every document node resolves strictly to portable core/* primitives.",
+                              "value": "100% Core",
+                              "highlight": true
+                            },
+                            {
+                              "label": "Surface Tokens",
+                              "meta": "Theme Mapping",
+                              "detail": "Alternates default, alt, and contrast modes without inline hex.",
+                              "value": "Semantic",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Heading Outline",
+                              "meta": "Document Structure",
+                              "detail": "Single hero h1 followed by h2 section leads and h3 card headings.",
+                              "value": "h1 -> h2",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Template Security",
+                              "meta": "C-SEC Gate",
+                              "detail": "Excludes core/html, core/video, and site-bound pattern references.",
+                              "value": "CSP Safe",
+                              "highlight": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tokenstudiooverview-column-39",
+                    "block_id": "core/column",
+                    "props": {},
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-spec-list-40",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "Asset & Runtime Bounds",
+                          "variant": "specs",
+                          "columns": 1,
+                          "items": [
+                            {
+                              "label": "Media Addressing",
+                              "meta": "SHA-256",
+                              "detail": "Bundled WebP visuals resolve through portable content-addressed media keys.",
+                              "value": "Verified",
+                              "highlight": true
+                            },
+                            {
+                              "label": "Asset Ceiling",
+                              "meta": "Per Package",
+                              "detail": "At most 24 image files, <= 8 MiB each, <= 48 MiB total.",
+                              "value": "<= 48 MiB",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Package Payload",
+                              "meta": "JSON Envelope",
+                              "detail": "Self-contained descriptor bounded for single-request import.",
+                              "value": "<= 2 MiB",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Layout Overflow",
+                              "meta": "4-Viewport QA",
+                              "detail": "Verified across 1440px, 1024px, 390px, and 320px viewports.",
+                              "value": "0px",
+                              "highlight": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tokenstudiooverview-section-41",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-row-42",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-column-43",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-image-44",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:starter_publish_preview",
+                      "alt": "Synchronized desktop 1440px and mobile 390px viewport layout verification schematic",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "xl"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenstudiooverview-column-45",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-stack-46",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 20
+                    },
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-heading-47",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Verified across four viewports before publication.",
+                          "size": "3xl",
+                          "weight": "bold",
+                          "tracking": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-text-48",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Every page and section is rendered in an isolated OpenDash instance and checked across desktop, tablet, and compact mobile widths.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-feature-list-49",
+                        "block_id": "core/feature-list",
+                        "props": {
+                          "columns": 1,
+                          "icon_default": "check",
+                          "variant": "compact",
+                          "items": [
+                            {
+                              "icon": "check-circle",
+                              "title": "0px horizontal overflow at 1440px, 1024px, 390px, and 320px",
+                              "description": "scrollWidth stays within innerWidth at all four breakpoints."
+                            },
+                            {
+                              "icon": "shield",
+                              "title": "WCAG AA 4.5:1 contrast across default, alt, and contrast bands",
+                              "description": "Semantic surface and button pairs remain legible on every theme."
+                            },
+                            {
+                              "icon": "file-text",
+                              "title": "Strict h1 -> h2 -> h3 outline with 44px touch-safe lg CTAs",
+                              "description": "Button stacks wrap cleanly on 320px mobile screens."
+                            },
+                            {
+                              "icon": "lock",
+                              "title": "Isolated temp-site import and CLI export round-trip parity",
+                              "description": "Zero local SQLite residue or leaked 64-hex media IDs."
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tokenstudiooverview-section-50",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-stack-52",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 12,
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-heading-53",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Engineering and design governance focus tracks.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "tracking": "tight"
+                }
+              },
+              {
+                "id": "tokenstudiooverview-text-54",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Continuous quality streams keeping portable starter packages synchronized with OpenDash CMS block schemas and accessibility gates.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tokenstudiooverview-spec-list-55",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "table",
+              "col_label": "Track",
+              "col_meta": "Scope",
+              "col_value": "Cadence",
+              "items": [
+                {
+                  "label": "Block Schema Parity",
+                  "meta": "Builtin core/* FieldSpec",
+                  "detail": "Audit responsive props and conditions against upstream server",
+                  "value": "Per Release",
+                  "highlight": true
+                },
+                {
+                  "label": "Design Token Fidelity",
+                  "meta": "Cross-Theme Surfaces",
+                  "detail": "Validate default, alt, and contrast rendering across active themes",
+                  "value": "Weekly",
+                  "highlight": false
+                },
+                {
+                  "label": "Viewport & A11y Audits",
+                  "meta": "4-Breakpoint Suite",
+                  "detail": "Verify 0px overflow, focus outlines, and heading order",
+                  "value": "Every Commit",
+                  "highlight": true
+                },
+                {
+                  "label": "Asset Digest Packaging",
+                  "meta": "CloudLibraryV1 CLI",
+                  "detail": "Enforce WebP budgets, SHA-256 checks, and zero orphan keys",
+                  "value": "Automated",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "tokenstudiooverview-section-56",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "tokenstudiooverview-row-57",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenstudiooverview-column-58",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 8,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-stack-59",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12
+                    },
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-heading-60",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Adopt the Token-First baseline across your OpenDash sites.",
+                          "size": "3xl",
+                          "weight": "bold",
+                          "tracking": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-text-61",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Import individual sections or full architectural landing pages directly into Studio with verified assets and zero inline CSS lock-in.</p>",
+                          "font_size": "lg",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenstudiooverview-column-62",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 4,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstudiooverview-stack-63",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "wrap": true,
+                      "justify": "end"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenstudiooverview-button-64",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/studio",
+                            "label": "Launch Studio",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "primary",
+                          "size": "lg",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "tokenstudiooverview-button-65",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/specs",
+                            "label": "View Specs",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

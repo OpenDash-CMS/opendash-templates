@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "slug": "token-workflow-tabs",
+  "title": "Template Lifecycle Workflow Tabs",
+  "kind": "section",
+  "category": "features",
+  "collection": "token-first-starter",
+  "tags": [
+    "features",
+    "tabs",
+    "workflow",
+    "token-first"
+  ],
+  "description": "Three-stage underline tab showcase pairing specification breakdowns with Studio, token pipeline, and responsive QA visuals.",
+  "preview_url": "previews/token-workflow-tabs.webp",
+  "mobile_preview_url": "previews/token-workflow-tabs-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [
+    {
+      "key": "starter_workspace_ui",
+      "url": "assets/starter-workspace-ui.webp",
+      "sha256": "fa12269aa1f877015e11f73eba33b492ee311fde84352587278c076b96fe0ceb",
+      "mime_type": "image/webp",
+      "filename": "starter-workspace-ui.webp",
+      "title": "OpenDash Studio Block Tree & Token Inspector",
+      "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector"
+    },
+    {
+      "key": "starter_workflow_diagram",
+      "url": "assets/starter-workflow-diagram.webp",
+      "sha256": "b01e8924ba6890be85464603ccd324e605ff85b27e88726f4f59b49dd2c344e7",
+      "mime_type": "image/webp",
+      "filename": "starter-workflow-diagram.webp",
+      "title": "Portable AST to Multi-Theme Token Pipeline",
+      "alt": "Architectural diagram mapping one portable Core block AST across light, editorial, and dark theme tokens"
+    },
+    {
+      "key": "starter_publish_preview",
+      "url": "assets/starter-publish-preview.webp",
+      "sha256": "9a306d92c5c62ac67c03c6491216abfb38fe9e300b950212b45d89e1509b4db4",
+      "mime_type": "image/webp",
+      "filename": "starter-publish-preview.webp",
+      "title": "Multi-Viewport Responsive Verification Board",
+      "alt": "Synchronized desktop 1440px and mobile 390px viewport layout verification schematic"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenworkflowtabs-section-23",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "tokenworkflowtabs-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 12,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "tokenworkflowtabs-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Inspect each template stage from canvas to publish.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "tracking": "tight",
+                  "line_height": "tight"
+                }
+              },
+              {
+                "id": "tokenworkflowtabs-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Review how portable Core blocks, semantic token resolution, and multi-viewport verification align before any package ships.</p>",
+                  "tone": "muted",
+                  "max_width": "prose",
+                  "font_size": "base"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tokenworkflowtabs-tabs-22",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "underline",
+              "default_tab": 1,
+              "aria_label": "Template lifecycle stages"
+            },
+            "children": [
+              {
+                "id": "tokenworkflowtabs-tab-panel-9",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "01. Visual Canvas",
+                  "icon": "file-text",
+                  "padding": {
+                    "top": 24,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenworkflowtabs-row-8",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 32,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenworkflowtabs-column-5",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-spec-list-4",
+                            "block_id": "core/spec-list",
+                            "props": {
+                              "heading": "Compose with deterministic grid structure",
+                              "variant": "specs",
+                              "columns": 1,
+                              "items": [
+                                {
+                                  "label": "Grid Foundation",
+                                  "meta": "core/row",
+                                  "detail": "12-column desktop proportions stack cleanly to full-width columns below lg.",
+                                  "value": "12-col",
+                                  "highlight": true
+                                },
+                                {
+                                  "label": "Portable Primitives",
+                                  "meta": "core/*",
+                                  "detail": "Strictly scoped to theme-agnostic Core blocks with zero site-bound parts.",
+                                  "value": "Core AST",
+                                  "highlight": false
+                                },
+                                {
+                                  "label": "Bundled Media",
+                                  "meta": "assets[]",
+                                  "detail": "Images bind through $media:<key> placeholders backed by verified SHA-256 digests.",
+                                  "value": "$media",
+                                  "highlight": false
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenworkflowtabs-column-7",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-image-6",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:starter_workspace_ui",
+                              "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "xl"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenworkflowtabs-tab-panel-15",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "02. Token Resolution",
+                  "icon": "settings",
+                  "padding": {
+                    "top": 24,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenworkflowtabs-row-14",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 32,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenworkflowtabs-column-11",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-spec-list-10",
+                            "block_id": "core/spec-list",
+                            "props": {
+                              "heading": "Bind surfaces and typography to theme tokens",
+                              "variant": "specs",
+                              "columns": 1,
+                              "items": [
+                                {
+                                  "label": "Surface Alternation",
+                                  "meta": "core/section",
+                                  "detail": "Sections inherit default, alt, and contrast bands from active theme variables.",
+                                  "value": "--od-*",
+                                  "highlight": true
+                                },
+                                {
+                                  "label": "Prose Measure",
+                                  "meta": "core/text",
+                                  "detail": "Lead and muted paragraphs preserve readable 65ch line length across themes.",
+                                  "value": "65ch",
+                                  "highlight": false
+                                },
+                                {
+                                  "label": "Contrast Compliance",
+                                  "meta": "WCAG AA",
+                                  "detail": "Foreground and surface pairs maintain clear legibility on light and dark themes.",
+                                  "value": ">= 4.5:1",
+                                  "highlight": false
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenworkflowtabs-column-13",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-image-12",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:starter_workflow_diagram",
+                              "alt": "Architectural diagram mapping one portable Core block AST across light, editorial, and dark theme tokens",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "xl"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenworkflowtabs-tab-panel-21",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "03. Viewport QA",
+                  "icon": "check-circle",
+                  "padding": {
+                    "top": 24,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenworkflowtabs-row-20",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 32,
+                      "v_align": "center",
+                      "stack_below": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "tokenworkflowtabs-column-17",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-spec-list-16",
+                            "block_id": "core/spec-list",
+                            "props": {
+                              "heading": "Verify responsive layout and bundle integrity",
+                              "variant": "specs",
+                              "columns": 1,
+                              "items": [
+                                {
+                                  "label": "Overflow Guard",
+                                  "meta": "4 viewports",
+                                  "detail": "Checked at 1440px, 1024px, 390px, and 320px widths with zero horizontal scroll.",
+                                  "value": "0px",
+                                  "highlight": true
+                                },
+                                {
+                                  "label": "Interactive Targets",
+                                  "meta": "core/button",
+                                  "detail": "Buttons use lg padding inside wrapping flex stacks for accessible touch sizing.",
+                                  "value": ">= 44px",
+                                  "highlight": false
+                                },
+                                {
+                                  "label": "Preview Parity",
+                                  "meta": "WebP",
+                                  "detail": "Desktop and mobile WebP previews are captured from live isolated CMS renders.",
+                                  "value": "800 / 390w",
+                                  "highlight": false
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "tokenworkflowtabs-column-19",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 12,
+                            "mobile": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "tokenworkflowtabs-image-18",
+                            "block_id": "core/image",
+                            "props": {
+                              "image": "$media:starter_publish_preview",
+                              "alt": "Synchronized desktop 1440px and mobile 390px viewport layout verification schematic",
+                              "aspect_ratio": "16_9",
+                              "object_fit": "cover",
+                              "radius": "xl"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

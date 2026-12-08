@@ -1,0 +1,907 @@
+{
+  "schema_version": 1,
+  "slug": "craft-boutique-hospitality",
+  "title": "Boutique Dining & Tasting House Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "commerce-hospitality",
+  "tags": [
+    "landing",
+    "hospitality",
+    "dining",
+    "tasting"
+  ],
+  "description": "Full-bleed hospitality experience pairing atmospheric hero banner, two-column tasting menu, atelier storytelling, seating ledger with quote, in-situ gallery, and full-bleed booking banner.",
+  "preview_url": "previews/craft-boutique-hospitality.webp",
+  "mobile_preview_url": "previews/craft-boutique-hospitality-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "craft_dining_room",
+      "url": "assets/craft-dining-room.webp",
+      "sha256": "bf4864951c89161c9a45df0e539a7cc000c5142c1ed5b99d6617c6b6bb2da332",
+      "mime_type": "image/webp",
+      "filename": "craft-dining-room.webp",
+      "title": "Boutique Dining Room in Limewash & Solid Oak",
+      "alt": "Intimate boutique dining room with limewashed plaster walls, solid oak tables, and stoneware serviceware"
+    },
+    {
+      "key": "craft_flagship_object",
+      "url": "assets/craft-flagship-object.webp",
+      "sha256": "9fef619e51a92ad3aacef64181082297bc8531dc7e37bda48df56996cd914bea",
+      "mime_type": "image/webp",
+      "filename": "craft-flagship-object.webp",
+      "title": "Hand-Turned Stoneware Carafe & Brass Kettle",
+      "alt": "Hand-turned stoneware carafe and brass pour-over vessel arranged on honed limestone in natural daylight"
+    },
+    {
+      "key": "craft_atelier_detail",
+      "url": "assets/craft-atelier-detail.webp",
+      "sha256": "93408b4fa27594ebb6439e7db930a3e108fde684230f1e7456fc22ed473843d6",
+      "mime_type": "image/webp",
+      "filename": "craft-atelier-detail.webp",
+      "title": "Atelier Craft: Stoneware Grain, Linen & Walnut",
+      "alt": "Close-up material study of unglazed stoneware texture, woven flax linen, and hand-planed walnut joinery"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "craftboutiquehospitality-section-8",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "contrast",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-banner-7",
+            "block_id": "core/banner",
+            "props": {
+              "bg_image": "$media:craft_dining_room",
+              "bg_overlay": "#0f172a8c",
+              "tone": "contrast",
+              "text_scheme": "light",
+              "min_height": {
+                "desktop": 560,
+                "tablet": 460,
+                "mobile": 400
+              },
+              "v_align": "end",
+              "h_align": "center",
+              "radius": "none",
+              "padding": {
+                "desktop": {
+                  "top": 64,
+                  "right": 32,
+                  "bottom": 64,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 48,
+                  "right": 20,
+                  "bottom": 48,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "center"
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>HOUSE OF STONEWARE &amp; TABLE · EDITION 04</em></p>",
+                      "font_size": "sm",
+                      "tone": "default",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h1",
+                      "text": "Hand-turned stoneware shaped for shared tables.",
+                      "size": "display",
+                      "weight": "semibold",
+                      "line_height": "tight",
+                      "align": "center",
+                      "max_width": "wide"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Small-batch wood-fired vessels and intimate evening seatings rooted in raw clay and oiled oak.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "2xl"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-stack-5",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "justify": "center",
+                      "wrap": true,
+                      "padding": {
+                        "top": 8,
+                        "right": 0,
+                        "bottom": 0,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "craftboutiquehospitality-button-4",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/reservations",
+                            "label": "Reserve Evening Seating",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "full",
+                          "icon": "calendar",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "craftboutiquehospitality-section-14",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-stack-11",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-text-9",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>AUTUMN TASTING · SIX COURSES</em></p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "craftboutiquehospitality-heading-10",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Seasonal Tasting Menu.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              }
+            ]
+          },
+          {
+            "id": "craftboutiquehospitality-divider-12",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 15,
+              "align": "center",
+              "margin": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "craftboutiquehospitality-speclist-13",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "menu",
+              "columns": {
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "items": [
+                {
+                  "label": "Charred Turnip & Smoked Dashi",
+                  "meta": "Course I · Broth",
+                  "detail": "Roasted garden turnips poured tableside from stoneware carafe.",
+                  "value": "$24",
+                  "highlight": false
+                },
+                {
+                  "label": "Cured Scallop & Sea Buckthorn",
+                  "meta": "Course II · Raw",
+                  "detail": "Cold-pressed rapeseed oil, shaved fennel, and crispy buckwheat.",
+                  "value": "$32",
+                  "highlight": false
+                },
+                {
+                  "label": "Hearth-Baked Celeriac",
+                  "meta": "Course III · Ember",
+                  "detail": "Slow-roasted in clay crust with hazelnut emulsion.",
+                  "value": "$28",
+                  "highlight": false
+                },
+                {
+                  "label": "Line-Caught Sea Bass",
+                  "meta": "Course IV · Ash",
+                  "detail": "Fennel pollen glaze, wild leeks, and preserved lemon jus.",
+                  "value": "$46",
+                  "highlight": false
+                },
+                {
+                  "label": "Dry-Aged Duck Breast",
+                  "meta": "Course V · Hearth",
+                  "detail": "Blackcurrant reduction over blistered Savoy cabbage.",
+                  "value": "$52",
+                  "highlight": false
+                },
+                {
+                  "label": "Roasted Barley Ice Cream",
+                  "meta": "Course VI · Finish",
+                  "detail": "Warm chestnut honey poured over toasted sobacha crunch.",
+                  "value": "$20",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "craftboutiquehospitality-section-27",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-stack-17",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 36,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-text-15",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>THE ATELIER &amp; SALON</em></p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "craftboutiquehospitality-heading-16",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Objects thrown for warmth and tactile longevity.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              }
+            ]
+          },
+          {
+            "id": "craftboutiquehospitality-stack-26",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 40,
+              "align": "stretch"
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-card-21",
+                "block_id": "core/card",
+                "props": {
+                  "image": "$media:craft_flagship_object",
+                  "media_position": "left",
+                  "media_ratio": "4_3",
+                  "surface_style": "flat",
+                  "tone": "ghost",
+                  "radius": "xl",
+                  "padding": {
+                    "desktop": {
+                      "top": 24,
+                      "right": 16,
+                      "bottom": 24,
+                      "left": 32
+                    },
+                    "mobile": {
+                      "top": 16,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-heading-18",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h3",
+                      "text": "Edition 04 — Pour-Over Carafe & Brass Vessel",
+                      "size": "2xl",
+                      "weight": "semibold"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-text-19",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Thrown on a slow wheel from coarse iron-flecked stoneware, glazed purely along the interior rim so the raw matte exterior seasons naturally in the hand.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-button-20",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/atelier/edition-04",
+                        "label": "Explore Kiln Notes",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "md",
+                      "radius": "full",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "craftboutiquehospitality-card-25",
+                "block_id": "core/card",
+                "props": {
+                  "image": "$media:craft_atelier_detail",
+                  "media_position": "right",
+                  "media_ratio": "4_3",
+                  "surface_style": "flat",
+                  "tone": "ghost",
+                  "radius": "xl",
+                  "padding": {
+                    "desktop": {
+                      "top": 24,
+                      "right": 32,
+                      "bottom": 24,
+                      "left": 16
+                    },
+                    "mobile": {
+                      "top": 16,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-heading-22",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h3",
+                      "text": "Joinery, Heavy Flax & Unvarnished Timber",
+                      "size": "2xl",
+                      "weight": "semibold"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-text-23",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Each dining counter uses mortised European walnut finished in cold-pressed linseed oil, paired with unbleached Belgian flax napery woven for daily service.</p>",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-button-24",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/atelier/materials",
+                        "label": "Visit Workshop Showroom",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "md",
+                      "radius": "full",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "craftboutiquehospitality-section-42",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-row-41",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-column-35",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-stack-34",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "craftboutiquehospitality-text-28",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><em>SEATINGS &amp; COLLECTOR EDITIONS</em></p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "craftboutiquehospitality-heading-29",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Gather around the kiln and dining table.",
+                          "size": "3xl",
+                          "weight": "semibold"
+                        }
+                      },
+                      {
+                        "id": "craftboutiquehospitality-speclist-30",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "",
+                          "variant": "menu",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "items": [
+                            {
+                              "label": "Evening Tasting Counter",
+                              "meta": "Six Courses · Main Room",
+                              "detail": "Counter seating facing the open hearth with paired seasonal broths.",
+                              "value": "$165 / guest",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Kiln Vessel Pairing Edition",
+                              "meta": "Take-Home Carafe",
+                              "detail": "Tasting dinner accompanied by a numbered Edition 04 stoneware vessel.",
+                              "value": "$310 / guest",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Private Salon Table",
+                              "meta": "6–10 Guests · Cellar",
+                              "detail": "Dedicated sommelier service and custom family-style roasted courses.",
+                              "value": "$1,850 / table",
+                              "highlight": false
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "craftboutiquehospitality-stack-33",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true,
+                          "padding": {
+                            "top": 8,
+                            "right": 0,
+                            "bottom": 0,
+                            "left": 0
+                          }
+                        },
+                        "children": [
+                          {
+                            "id": "craftboutiquehospitality-button-31",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/reservations",
+                                "label": "Book Evening Table",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "contrast",
+                              "size": "lg",
+                              "radius": "full",
+                              "icon": "calendar",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "craftboutiquehospitality-button-32",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/salon",
+                                "label": "Inquire Private Salon",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "lg",
+                              "radius": "full"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "craftboutiquehospitality-column-40",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-stack-39",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 24,
+                      "align": "stretch"
+                    },
+                    "children": [
+                      {
+                        "id": "craftboutiquehospitality-image-36",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:craft_flagship_object",
+                          "alt": "Hand-turned stoneware carafe and brass pour-over vessel arranged on honed limestone in natural daylight",
+                          "aspect_ratio": "4_3",
+                          "object_fit": "cover",
+                          "radius": "xl"
+                        }
+                      },
+                      {
+                        "id": "craftboutiquehospitality-card-38",
+                        "block_id": "core/card",
+                        "props": {
+                          "media_position": "none",
+                          "surface_style": "bordered",
+                          "tone": "muted",
+                          "radius": "xl"
+                        },
+                        "children": [
+                          {
+                            "id": "craftboutiquehospitality-text-37",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p><em>“Every plate leaves the kiln with subtle wood-ash variations that soften the transition between studio workshop and dining room.”</em></p><p><strong>Kenji Takahashi</strong> — Master Potter &amp; Co-Founder, Kiln &amp; Table House</p>",
+                              "tone": "default",
+                              "font_size": "sm"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "craftboutiquehospitality-section-47",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-stack-45",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-text-43",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>IN SITU GALLERY</em></p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "craftboutiquehospitality-heading-44",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Spaces, raw textures, and table service.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              }
+            ]
+          },
+          {
+            "id": "craftboutiquehospitality-gallery-46",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:craft_flagship_object",
+                "$media:craft_atelier_detail",
+                "$media:craft_dining_room"
+              ],
+              "captions": "Carafe & Brass Vessel on Limestone\nUnglazed Stoneware & Walnut Joinery\nMain Dining Room at Golden Hour",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "24",
+              "aspect_ratio": "4_3",
+              "radius": "xl",
+              "lightbox": true,
+              "show_captions": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "craftboutiquehospitality-section-55",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "contrast",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "craftboutiquehospitality-banner-54",
+            "block_id": "core/banner",
+            "props": {
+              "bg_image": "$media:craft_atelier_detail",
+              "bg_overlay": "#0f172a99",
+              "tone": "contrast",
+              "text_scheme": "light",
+              "min_height": {
+                "desktop": 420,
+                "tablet": 380,
+                "mobile": 340
+              },
+              "v_align": "center",
+              "h_align": "center",
+              "radius": "none",
+              "padding": {
+                "desktop": {
+                  "top": 56,
+                  "right": 32,
+                  "bottom": 56,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 40,
+                  "right": 20,
+                  "bottom": 40,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "craftboutiquehospitality-stack-53",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "center"
+                },
+                "children": [
+                  {
+                    "id": "craftboutiquehospitality-text-48",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><em>OPEN THURSDAY TO SUNDAY</em></p>",
+                      "font_size": "sm",
+                      "tone": "default",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-heading-49",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Reserve a quiet evening table or studio viewing.",
+                      "size": "4xl",
+                      "weight": "semibold",
+                      "align": "center",
+                      "max_width": "medium"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-text-50",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Twelve counter seats per evening plus private afternoon visits inside the ceramic salon.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "craftboutiquehospitality-stack-52",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "justify": "center",
+                      "wrap": true,
+                      "padding": {
+                        "top": 8,
+                        "right": 0,
+                        "bottom": 0,
+                        "left": 0
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "craftboutiquehospitality-button-51",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/reservations",
+                            "label": "Reserve Your Seating",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "full",
+                          "icon": "calendar",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

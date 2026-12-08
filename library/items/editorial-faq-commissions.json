@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-faq-commissions",
+  "title": "Narrow Minimal Commissions FAQ Column",
+  "kind": "section",
+  "category": "faq",
+  "collection": "editorial-studio",
+  "tags": [
+    "faq",
+    "editorial",
+    "narrow",
+    "minimal"
+  ],
+  "description": "Centered narrow monograph FAQ column pairing minimal disclosures with sharp monochrome inquiry CTA.",
+  "preview_url": "previews/editorial-faq-commissions.webp",
+  "mobile_preview_url": "previews/editorial-faq-commissions-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialfaqcommissions-section-16",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "border": "bottom",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialfaqcommissions-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 12,
+              "align": "center",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "editorialfaqcommissions-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>05 / COMMISSION NOTES</p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialfaqcommissions-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Publishing & archiving clarifications.",
+                  "size": "3xl",
+                  "weight": "normal",
+                  "align": "center"
+                }
+              }
+            ]
+          },
+          {
+            "id": "editorialfaqcommissions-divider-4",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "editorialfaqcommissions-accordion-13",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "minimal",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "editorialfaqcommissions-accordionitem-6",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How far ahead should institutions book an exhibition monograph?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "editorialfaqcommissions-text-5",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>We recommend initiating dialogue 10 to 12 weeks before catalogue print deadlines so paper proofing and digital indexing stay aligned.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialfaqcommissions-accordionitem-8",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Do digital editorial layouts preserve strict print hierarchy across themes?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "editorialfaqcommissions-text-7",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Every hairline rule, 65ch prose column, and 0px plate radius carries semantic theme variables cleanly.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialfaqcommissions-accordionitem-10",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can curators reorder or extend plates without developer intervention?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "editorialfaqcommissions-text-9",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>All plates, pull quotes, and index entries live inside structured Core gallery, spec-list, and divider blocks editable in Studio.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "editorialfaqcommissions-accordionitem-12",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Do you collaborate on bilingual European and Japanese print editions?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "editorialfaqcommissions-text-11",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Layouts enforce balanced heading weights and explicit line heights suited to multi-script typographic pairs.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "editorialfaqcommissions-stack-15",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "row",
+              "justify": "center",
+              "padding": {
+                "top": 28,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "editorialfaqcommissions-button-14",
+                "block_id": "core/button",
+                "props": {
+                  "link_source": "custom",
+                  "cta": {
+                    "url": "/inquire",
+                    "label": "Write to Studio Desk",
+                    "new_tab": false,
+                    "nofollow": false
+                  },
+                  "variant": "outline",
+                  "size": "lg",
+                  "radius": "none"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

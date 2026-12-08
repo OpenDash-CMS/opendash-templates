@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "slug": "platform-security-trust",
+  "title": "Zero-Trust Security & Compliance Portal Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "enterprise-platform",
+  "tags": [
+    "landing",
+    "security",
+    "compliance",
+    "trust"
+  ],
+  "description": "Dark-first security trust portal combining contrast hero, SLA ledger, compliance table, isolation pipeline, minimal procurement FAQ, and action bar.",
+  "preview_url": "previews/platform-security-trust.webp",
+  "mobile_preview_url": "previews/platform-security-trust-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "platform_topology_map",
+      "url": "assets/platform-topology-map.webp",
+      "sha256": "cc562249ae254821f709742a454017ddf9a538ae57080d8880f66e1817fd83e6",
+      "mime_type": "image/webp",
+      "filename": "platform-topology-map.webp",
+      "title": "Multi-Region Zero-Trust Control Plane Topology",
+      "alt": "Multi-region cloud infrastructure topology schematic showing isolated control plane nodes, failover routing, and encrypted ingress boundaries"
+    },
+    {
+      "key": "platform_isolation_layers",
+      "url": "assets/platform-isolation-layers.webp",
+      "sha256": "f759c494e9fd16e57ba5db14ecf8bba72fa91361f0c5260a6618f72127aa0e73",
+      "mime_type": "image/webp",
+      "filename": "platform-isolation-layers.webp",
+      "title": "Layered Zero-Trust Runtime Isolation Boundary",
+      "alt": "Layered zero-trust runtime architecture schematic illustrating sandboxed execution boundaries, build attestation, and isolated key enclaves"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "platformsecuritytrust-section-13",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "bg_gradient": "contrast_glow",
+          "border": "bottom",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-row-11",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-column-8",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-stack-7",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 18,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "platformsecuritytrust-text-1",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>SYS-01 // ZERO-TRUST CONTROL PLANE</strong></p>",
+                          "font_size": "sm",
+                          "tone": "default"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-heading-2",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h1",
+                          "text": "Sovereign cloud infrastructure built for verifiable isolation.",
+                          "size": "display",
+                          "weight": "bold",
+                          "tracking": "tight",
+                          "line_height": "tight",
+                          "decoration": "line_side"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-text-3",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Enforce deterministic workload isolation, hardware-backed key custody, and signed append-only audit logs across every private cluster node.</p>",
+                          "tone": "default",
+                          "max_width": "prose",
+                          "font_size": "lg"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-stack-6",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "platformsecuritytrust-button-4",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/contact",
+                                "label": "Schedule Security Briefing",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "primary",
+                              "size": "lg",
+                              "radius": "md",
+                              "icon": "shield",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "platformsecuritytrust-button-5",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/security/specs",
+                                "label": "Inspect Control Matrix",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "secondary",
+                              "size": "lg",
+                              "radius": "md"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-column-10",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-image-9",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:platform_topology_map",
+                      "alt": "Multi-region cloud infrastructure topology schematic showing isolated control plane nodes, failover routing, and encrypted ingress boundaries",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "platformsecuritytrust-stats-12",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 4,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "align": "start",
+              "padding": {
+                "top": 32,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "items": [
+                {
+                  "value": "3 Zones",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Active Failover Topology",
+                  "caption": "Regional consensus routing"
+                },
+                {
+                  "value": "WASM",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Isolation Boundary",
+                  "caption": "Scoped tenant memory caps"
+                },
+                {
+                  "value": "Ed25519",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Log Signatures",
+                  "caption": "Chained append-only digest"
+                },
+                {
+                  "value": "TLS 1.3",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Transport Posture",
+                  "caption": "Mutual service auth (mTLS)"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "platformsecuritytrust-section-31",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "border": "both",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-stack-16",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-text-14",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-04 // AVAILABILITY TARGETS</strong></p>",
+                  "font_size": "sm",
+                  "tone": "default"
+                }
+              },
+              {
+                "id": "platformsecuritytrust-heading-15",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Contractual SLA envelopes scoped per cluster tier.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformsecuritytrust-stats-17",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 4,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "align": "start",
+              "items": [
+                {
+                  "value": "99.99",
+                  "prefix": "",
+                  "suffix": "%",
+                  "label": "Production Target",
+                  "caption": "Dedicated HA topology slot"
+                },
+                {
+                  "value": "< 15",
+                  "prefix": "",
+                  "suffix": "s",
+                  "label": "Region Failover",
+                  "caption": "Automated health drain window"
+                },
+                {
+                  "value": "365",
+                  "prefix": "",
+                  "suffix": "d",
+                  "label": "Audit Retention",
+                  "caption": "Immutable WORM digest tier"
+                },
+                {
+                  "value": "0 Hops",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Direct VPC Peering",
+                  "caption": "Private subnet ingress bridge"
+                }
+              ]
+            }
+          },
+          {
+            "id": "platformsecuritytrust-row-30",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "equal",
+              "columns": 3,
+              "gap": 24,
+              "stack_below": "md",
+              "padding": {
+                "top": 24,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-column-21",
+                "block_id": "core/column",
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-stack-20",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 6,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "platformsecuritytrust-heading-18",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "RPO // JOURNALING",
+                          "size": "md",
+                          "font_family": "mono",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-text-19",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Continuous WAL checkpoint streaming bounds recovery point objectives to configured region intervals.</p>",
+                          "tone": "default",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-column-25",
+                "block_id": "core/column",
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-stack-24",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 6,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "platformsecuritytrust-heading-22",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "RTO // FAILOVER",
+                          "size": "md",
+                          "font_family": "mono",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-text-23",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Deterministic DNS health probes re-route active traffic automatically onto warm secondary clusters.</p>",
+                          "tone": "default",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-column-29",
+                "block_id": "core/column",
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-stack-28",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 6,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "platformsecuritytrust-heading-26",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "SLA // TELEMETRY",
+                          "size": "md",
+                          "font_family": "mono",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "platformsecuritytrust-text-27",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Signed uptime counters integrate directly with customer status hooks without black-box proxies.</p>",
+                          "tone": "default",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "platformsecuritytrust-section-37",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-stack-35",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-text-32",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-06 // SECURITY CONTROL SPECIFICATION</strong></p>",
+                  "font_size": "sm",
+                  "tone": "muted"
+                }
+              },
+              {
+                "id": "platformsecuritytrust-heading-33",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Auditable technical guardrails mapped by domain.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              },
+              {
+                "id": "platformsecuritytrust-text-34",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Baseline architectural safeguards ready for procurement security reviews without external middleware dependencies.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformsecuritytrust-speclist-36",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "table",
+              "col_label": "Area",
+              "col_meta": "Control Specification",
+              "col_value": "Posture",
+              "items": [
+                {
+                  "label": "Wasmi Guard",
+                  "meta": "Sandbox Runtime",
+                  "detail": "Deterministic CPU fuel & linear memory limits on extensions",
+                  "value": "Enforced",
+                  "highlight": true
+                },
+                {
+                  "label": "Data VPC",
+                  "meta": "Network Isolation",
+                  "detail": "Private IPsec & VPC peering with zero shared ingress hops",
+                  "value": "Isolated",
+                  "highlight": false
+                },
+                {
+                  "label": "TLS Auth",
+                  "meta": "Transport",
+                  "detail": "Mutual TLS 1.3 handshake with rotating node certificates",
+                  "value": "Strict",
+                  "highlight": false
+                },
+                {
+                  "label": "Digest Proof",
+                  "meta": "Supply Chain",
+                  "detail": "SHA-256 package & media hash checks verified before boot",
+                  "value": "Verified",
+                  "highlight": false
+                },
+                {
+                  "label": "CSP Policy",
+                  "meta": "Browser",
+                  "detail": "Per-request script nonces blocking inline script injection",
+                  "value": "Active",
+                  "highlight": false
+                },
+                {
+                  "label": "WAL Store",
+                  "meta": "Durability",
+                  "detail": "SQLite WAL snapshots synced to encrypted multi-AZ buckets",
+                  "value": "Continuous",
+                  "highlight": false
+                },
+                {
+                  "label": "Audit Log",
+                  "meta": "Compliance",
+                  "detail": "Signed append-only operator & key rotation event ledger",
+                  "value": "365d Retain",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "platformsecuritytrust-section-62",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "border": "bottom",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-stack-40",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-text-38",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-02 // RUNTIME ISOLATION PIPELINE</strong></p>",
+                  "font_size": "sm",
+                  "tone": "default"
+                }
+              },
+              {
+                "id": "platformsecuritytrust-heading-39",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Four verifiable enforcement boundaries before traffic lands.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformsecuritytrust-row-61",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 24,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-column-42",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-image-41",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:platform_isolation_layers",
+                      "alt": "Layered zero-trust runtime architecture schematic illustrating sandboxed execution boundaries, build attestation, and isolated key enclaves",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-column-60",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-row-59",
+                    "block_id": "core/row",
+                    "props": {
+                      "layout_mode": "grid_12",
+                      "gap": 16,
+                      "v_align": "stretch",
+                      "equal_rows": true,
+                      "stack_below": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "platformsecuritytrust-column-46",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformsecuritytrust-card-45",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "settings",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformsecuritytrust-heading-43",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "01. Ephemeral Attestation",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformsecuritytrust-text-44",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Every deployment artifact compiles inside a read-only build jail verified via SHA-256 checksums.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformsecuritytrust-column-50",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformsecuritytrust-card-49",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "shield",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformsecuritytrust-heading-47",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "02. Zero-Trust Ingress",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformsecuritytrust-text-48",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Mutual TLS certificates rotate per tunnel with deny-by-default network policy enforcement.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformsecuritytrust-column-54",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformsecuritytrust-card-53",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "lock",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformsecuritytrust-heading-51",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "03. Isolated Key Enclaves",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformsecuritytrust-text-52",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Tenant signing keys remain sealed from worker memory during request and batch execution.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "platformsecuritytrust-column-58",
+                        "block_id": "core/column",
+                        "props": {
+                          "span": {
+                            "desktop": 6,
+                            "tablet": 6,
+                            "mobile": 12
+                          },
+                          "v_align": "stretch"
+                        },
+                        "children": [
+                          {
+                            "id": "platformsecuritytrust-card-57",
+                            "block_id": "core/card",
+                            "props": {
+                              "media_position": "none",
+                              "surface_style": "bordered",
+                              "tone": "default",
+                              "radius": "md",
+                              "icon": "file-text",
+                              "icon_style": "solid"
+                            },
+                            "children": [
+                              {
+                                "id": "platformsecuritytrust-heading-55",
+                                "block_id": "core/heading",
+                                "props": {
+                                  "level": "h3",
+                                  "text": "04. Immutable Audit Stream",
+                                  "size": "lg",
+                                  "font_family": "mono",
+                                  "weight": "semibold"
+                                }
+                              },
+                              {
+                                "id": "platformsecuritytrust-text-56",
+                                "block_id": "core/text",
+                                "props": {
+                                  "content": "<p>Administrative actions emit cryptographically chained entries replicated to cold storage.</p>",
+                                  "tone": "muted",
+                                  "font_size": "sm"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "platformsecuritytrust-section-73",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "md"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-stack-65",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-text-63",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><strong>SYS-08 // PROCUREMENT SECURITY REVIEW</strong></p>",
+                  "font_size": "sm",
+                  "tone": "muted"
+                }
+              },
+              {
+                "id": "platformsecuritytrust-heading-64",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Security questionnaire clarifications.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "decoration": "line_side"
+                }
+              }
+            ]
+          },
+          {
+            "id": "platformsecuritytrust-accordion-72",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "minimal",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-accordionitem-67",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How are tenant SQLite databases isolated from each other?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-text-66",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Each tenant cluster and plugin owns an isolated WAL SQLite database file encrypted under scoped volume policies.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-accordionitem-69",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can the runtime deploy fully offline inside air-gapped VPCs?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-text-68",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Single-binary artifacts and CloudLibrary packages verify hashes locally with zero outbound network checks.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-accordionitem-71",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Are cryptographic audit logs exportable to customer SIEM endpoints?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-text-70",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Signed append-only logs stream as structured JSON batches over mutual TLS to your designated collector.</p>",
+                      "tone": "default"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "platformsecuritytrust-section-82",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "md",
+          "border": "none"
+        },
+        "children": [
+          {
+            "id": "platformsecuritytrust-banner-81",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "min_height": 220,
+              "content_layout": "split",
+              "v_align": "center",
+              "h_align": "start",
+              "text_scheme": "light",
+              "radius": "md",
+              "padding": {
+                "top": 36,
+                "right": 32,
+                "bottom": 36,
+                "left": 32
+              }
+            },
+            "children": [
+              {
+                "id": "platformsecuritytrust-stack-77",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 10,
+                  "align": "start",
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-text-74",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>ARCH-REV // ENGINEERING BRIEFING</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "platformsecuritytrust-heading-75",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Initiate an infrastructure architecture review.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "platformsecuritytrust-text-76",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Connect directly with systems architects to validate VPC topologies, sovereign binaries, and compliance artifacts.</p>",
+                      "tone": "default",
+                      "align": "left",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "platformsecuritytrust-stack-80",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "platformsecuritytrust-button-78",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/security/packet",
+                        "label": "Request Security Packet",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "md",
+                      "icon": "file-text",
+                      "icon_pos": "right"
+                    }
+                  },
+                  {
+                    "id": "platformsecuritytrust-button-79",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/contact",
+                        "label": "Talk to Architect",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "secondary",
+                      "size": "lg",
+                      "radius": "md"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

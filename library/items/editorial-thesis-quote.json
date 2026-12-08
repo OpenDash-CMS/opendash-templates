@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "slug": "editorial-thesis-quote",
+  "title": "Narrow Monograph Editorial Thesis Block",
+  "kind": "section",
+  "category": "social-proof",
+  "collection": "editorial-studio",
+  "tags": [
+    "quote",
+    "editorial",
+    "thesis",
+    "narrow"
+  ],
+  "description": "Narrow paper-alt pull-quote chapter centered between hairline dividers with zero fabricated review stars.",
+  "preview_url": "previews/editorial-thesis-quote.webp",
+  "mobile_preview_url": "previews/editorial-thesis-quote-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "editorialthesisquote-section-6",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "border": "both",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "editorialthesisquote-stack-5",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 18,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "editorialthesisquote-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Editorial Thesis",
+                  "size": "sm",
+                  "weight": "medium",
+                  "tracking": "widest",
+                  "uppercase": true,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialthesisquote-divider-2",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 2,
+                  "width_pct": 20,
+                  "align": "center"
+                }
+              },
+              {
+                "id": "editorialthesisquote-testimonial-3",
+                "block_id": "core/testimonial",
+                "props": {
+                  "quote": "A durable publication rarely wins through ornament; it endures because line length, margin tension, and tonal silence let the subject speak uninterrupted.",
+                  "author_name": "Helene Vogt",
+                  "author_role": "Principal Director",
+                  "company": "Studio Vogt Monograph Press",
+                  "rating": 0,
+                  "variant": "editorial"
+                }
+              },
+              {
+                "id": "editorialthesisquote-text-4",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p><em>Colophon Note — Typeset in semantic heading &amp; prose proportions with zero hardcoded palette overrides.</em></p>",
+                  "font_size": "sm",
+                  "tone": "muted",
+                  "align": "center"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "slug": "token-stats-ledger",
+  "title": "Architectural Guarantees Stats Ledger",
+  "kind": "section",
+  "category": "stats",
+  "collection": "token-first-starter",
+  "tags": [
+    "stats",
+    "ledger",
+    "architecture",
+    "token-first"
+  ],
+  "description": "Bordered ledger section pairing a 7/5 heading and summary row with a four-column divided architectural guarantee bar.",
+  "preview_url": "previews/token-stats-ledger.webp",
+  "mobile_preview_url": "previews/token-stats-ledger-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenstatsledger-section-7",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg",
+          "border": "both"
+        },
+        "children": [
+          {
+            "id": "tokenstatsledger-row-5",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 24,
+              "v_align": "end",
+              "stack_below": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 32,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "tokenstatsledger-column-2",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstatsledger-heading-1",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Architecture verified against measurable bounds.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "tracking": "tight",
+                      "line_height": "tight"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "tokenstatsledger-column-4",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenstatsledger-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Every template package enforces strict portability, contrast, payload, and viewport-fit limits rather than marketing estimates.</p>",
+                      "tone": "muted",
+                      "max_width": "prose",
+                      "font_size": "base"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tokenstatsledger-stats-6",
+            "block_id": "core/stats",
+            "props": {
+              "columns": {
+                "desktop": 4,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "variant": "divided",
+              "align": "start",
+              "items": [
+                {
+                  "value": "0",
+                  "prefix": "",
+                  "suffix": "px",
+                  "label": "Horizontal Overflow",
+                  "caption": "Verified across 320px to 1440px"
+                },
+                {
+                  "value": "100",
+                  "prefix": "",
+                  "suffix": "%",
+                  "label": "Core Block Portability",
+                  "caption": "Strictly portable core/* AST nodes"
+                },
+                {
+                  "value": "4.5:1",
+                  "prefix": ">= ",
+                  "suffix": "",
+                  "label": "Text Contrast Floor",
+                  "caption": "WCAG AA legibility across surfaces"
+                },
+                {
+                  "value": "2",
+                  "prefix": "<= ",
+                  "suffix": " MiB",
+                  "label": "Package JSON Cap",
+                  "caption": "Bounded CloudLibraryV1 payload"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

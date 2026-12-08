@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "slug": "token-hero-split",
+  "title": "Split Hero & Token Workspace",
+  "kind": "section",
+  "category": "hero",
+  "collection": "token-first-starter",
+  "tags": [
+    "hero",
+    "split",
+    "token-first",
+    "swiss-grid"
+  ],
+  "description": "Asymmetric 7/5 Swiss-grid hero pairing a token-first eyebrow, display headline, prose lead, dual CTAs, and Studio workspace visual.",
+  "preview_url": "previews/token-hero-split.webp",
+  "mobile_preview_url": "previews/token-hero-split-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "assets": [
+    {
+      "key": "starter_workspace_ui",
+      "url": "assets/starter-workspace-ui.webp",
+      "sha256": "fa12269aa1f877015e11f73eba33b492ee311fde84352587278c076b96fe0ceb",
+      "mime_type": "image/webp",
+      "filename": "starter-workspace-ui.webp",
+      "title": "OpenDash Studio Block Tree & Token Inspector",
+      "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "tokenherosplit-section-12",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg",
+          "border": "none",
+          "bg_gradient": "surface_fade"
+        },
+        "children": [
+          {
+            "id": "tokenherosplit-row-11",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "tokenherosplit-column-8",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenherosplit-stack-7",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 20
+                    },
+                    "children": [
+                      {
+                        "id": "tokenherosplit-badge-1",
+                        "block_id": "core/badge",
+                        "props": {
+                          "text": "TOKEN-FIRST ARCHITECTURE",
+                          "variant": "eyebrow",
+                          "tone": "primary",
+                          "size": "sm"
+                        }
+                      },
+                      {
+                        "id": "tokenherosplit-heading-2",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h1",
+                          "text": "Build portable sites on one token core.",
+                          "size": "5xl",
+                          "weight": "bold",
+                          "tracking": "tight",
+                          "line_height": "tight"
+                        }
+                      },
+                      {
+                        "id": "tokenherosplit-text-3",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Compose sections once with Core blocks, semantic surface tokens, and bundled media manifests that adapt cleanly across any installed OpenDash theme.</p>",
+                          "tone": "lead",
+                          "max_width": "prose",
+                          "font_size": "lg"
+                        }
+                      },
+                      {
+                        "id": "tokenherosplit-stack-6",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "tokenherosplit-button-4",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/templates",
+                                "label": "Browse Templates",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "primary",
+                              "size": "lg",
+                              "icon": "arrow-right",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "tokenherosplit-button-5",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/docs/tokens",
+                                "label": "Read Token Spec",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "lg",
+                              "icon": "book-open",
+                              "icon_pos": "left"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "tokenherosplit-column-10",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "tokenherosplit-image-9",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:starter_workspace_ui",
+                      "alt": "OpenDash Studio visual block tree, 12-column canvas, and semantic design token inspector",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "xl"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
