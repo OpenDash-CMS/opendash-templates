@@ -63,3 +63,10 @@ Every template or collection under `library/items/` should be reviewed through f
   python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<query>" --domain <style|color|typography|ux|landing>
   ```
 - **OpenDash Portability Bridge:** Use `ui-ux-pro-max` font pairings, hex palettes, and layout patterns as design-brief intelligence only — never paste external `fonts.googleapis.com` or CDN links into `library/items/`, and always translate layouts into portable `core/*` block props and `"$media:<key>"` local assets.
+
+## 5. Response Summary Protocol (Mandatory)
+
+- **Required block at the end of every response:** Always conclude with a `Bước tiếp theo (Next Step)` section containing 3 concise items:
+  - **Đã xong (Done):** Summary of completed work with relevant file paths, PR links, branch, or commit SHA.
+  - **Đang chờ (Waiting):** What decision, review, or input is awaited and from whom (write `"Không có"` / `"None"` if unblocked).
+  - **Bước tiếp theo đề xuất (Suggested Next Step):** 1–2 concrete actionable next steps with a clear default recommendation (avoid passive endings).
