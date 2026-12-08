@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "slug": "summit-speakers-lineup",
+  "title": "2x2 Equal-Height Speaker & Track Chair Lineup",
+  "kind": "section",
+  "category": "social-proof",
+  "collection": "event-summit",
+  "tags": [
+    "social-proof",
+    "speakers",
+    "conference"
+  ],
+  "description": "Equal-height 2x2 boxed card lineup introducing keynote chairs and hands-on workshop track leaders.",
+  "preview_url": "previews/summit-speakers-lineup.webp",
+  "mobile_preview_url": "previews/summit-speakers-lineup-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "summit_auditorium_stage",
+      "url": "assets/summit-auditorium-stage.webp",
+      "sha256": "bfc462ca3e219be0be3716dd0a63bc0ac90f549bbdb889a31bf7c3dc8c40e0e8",
+      "mime_type": "image/webp",
+      "filename": "summit-auditorium-stage.webp",
+      "title": "Concrete Conference Auditorium & Stage Beams",
+      "alt": "Architectural concrete auditorium bathed in directional warm-white stage lighting beams over dark tiered seating"
+    },
+    {
+      "key": "summit_workshop_table",
+      "url": "assets/summit-workshop-table.webp",
+      "sha256": "1e38fe9a44e9bd15e62706c9cca075d85c780c58493d031da6877eb3eb280c12",
+      "mime_type": "image/webp",
+      "filename": "summit-workshop-table.webp",
+      "title": "Brutalist Concrete & Oak Roundtable Studio",
+      "alt": "Cast-concrete workshop studio with oiled oak roundtable, blank sketchbooks, and sculptural black task lamps"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitspeakerslineup-section-25",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitspeakerslineup-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "summitspeakerslineup-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Featured track chairs & session leaders.",
+                  "size": "3xl",
+                  "weight": "extrabold"
+                }
+              },
+              {
+                "id": "summitspeakerslineup-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Sample speaker directory slots curated for keynote halls and practical roundtables.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "summitspeakerslineup-row-24",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 20,
+              "v_align": "stretch",
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "summitspeakerslineup-column-8",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitspeakerslineup-card-7",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:summit_auditorium_stage",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "none"
+                    },
+                    "children": [
+                      {
+                        "id": "summitspeakerslineup-text-4",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>Keynote Chair</strong></p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-heading-5",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Dr. Maya Takahashi",
+                          "size": "xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-text-6",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Authoring deterministic layout specifications across multi-brand editorial platforms.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "summitspeakerslineup-column-13",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitspeakerslineup-card-12",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:summit_workshop_table",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "none"
+                    },
+                    "children": [
+                      {
+                        "id": "summitspeakerslineup-text-9",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>Workshop Lead</strong></p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-heading-10",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Tomasz Kowalski",
+                          "size": "xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-text-11",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Hands-on tactile prototyping and grid constraint labs in small-group roundtables.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "summitspeakerslineup-column-18",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitspeakerslineup-card-17",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "muted",
+                      "radius": "none",
+                      "icon": "sparkles",
+                      "icon_style": "solid"
+                    },
+                    "children": [
+                      {
+                        "id": "summitspeakerslineup-text-14",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>Architecture Track</strong></p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-heading-15",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Nadia Benali",
+                          "size": "xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-text-16",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Acoustic, typographic, and modular design systems built for long-lived digital teams.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "summitspeakerslineup-column-23",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitspeakerslineup-card-22",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "muted",
+                      "radius": "none",
+                      "icon": "sparkles",
+                      "icon_style": "solid"
+                    },
+                    "children": [
+                      {
+                        "id": "summitspeakerslineup-text-19",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p><strong>Systems Track</strong></p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-heading-20",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Henrik Lindstrom",
+                          "size": "xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitspeakerslineup-text-21",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Resilient single-binary runtime tooling, offline bundles, and zero-drift accessibility.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

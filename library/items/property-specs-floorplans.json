@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "slug": "property-specs-floorplans",
+  "title": "Underline-Tabbed Floorplans, Upper Gallery & Site Specs",
+  "kind": "section",
+  "category": "specs",
+  "collection": "property-realestate",
+  "tags": [
+    "specs",
+    "floorplans",
+    "tabs",
+    "realestate"
+  ],
+  "description": "Tabbed architectural breakdown listing room footprints across Ground Pavilion, Upper Gallery, and neighborhood walkability.",
+  "preview_url": "previews/property-specs-floorplans.webp",
+  "mobile_preview_url": "previews/property-specs-floorplans-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertyspecsfloorplans-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyspecsfloorplans-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertyspecsfloorplans-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Floorplans, materials & neighborhood context.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyspecsfloorplans-tabs-9",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "underline",
+              "default_tab": 1,
+              "aria_label": "Residence Technical Specifications"
+            },
+            "children": [
+              {
+                "id": "propertyspecsfloorplans-tabpanel-4",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Ground Pavilion"
+                },
+                "children": [
+                  {
+                    "id": "propertyspecsfloorplans-speclist-3",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Living & Gallery Hall",
+                          "meta": "South & West Steel Glazing",
+                          "detail": "",
+                          "value": "148 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Culinary Kitchen & Scullery",
+                          "meta": "Walk-in stone pantry",
+                          "detail": "",
+                          "value": "54 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Primary Garden Suite",
+                          "meta": "Private courtyard bath",
+                          "detail": "",
+                          "value": "68 sqm",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyspecsfloorplans-tabpanel-6",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Upper Gallery"
+                },
+                "children": [
+                  {
+                    "id": "propertyspecsfloorplans-speclist-5",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "North Studio Mezzanine",
+                          "meta": "Acoustic cedar library",
+                          "detail": "",
+                          "value": "48 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Two Guest Suites",
+                          "meta": "En-suite limestone wet rooms",
+                          "detail": "",
+                          "value": "82 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Rooftop Terrace Deck",
+                          "meta": "Drought-native planting",
+                          "detail": "",
+                          "value": "44 sqm",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyspecsfloorplans-tabpanel-8",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Neighborhood & Orientation"
+                },
+                "children": [
+                  {
+                    "id": "propertyspecsfloorplans-speclist-7",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Beachfront & Trailhead",
+                          "meta": "Coastal bluff path",
+                          "detail": "",
+                          "value": "8 Min Walk",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Architecture & Transit",
+                          "meta": "Private gated motor court",
+                          "detail": "",
+                          "value": "2 EV Bays",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Completion Status",
+                          "meta": "Sample Architectural Spec",
+                          "detail": "",
+                          "value": "Ready for Viewing",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

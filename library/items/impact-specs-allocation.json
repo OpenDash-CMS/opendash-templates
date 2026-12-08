@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "impact-specs-allocation",
+  "title": "Sample Audited Fund Allocation Breakdown Table",
+  "kind": "section",
+  "category": "specs",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "specs",
+    "budget",
+    "transparency",
+    "nonprofit"
+  ],
+  "description": "Responsive functional allocation table itemizing direct field restoration, science publishing, and governance share.",
+  "preview_url": "previews/impact-specs-allocation.webp",
+  "mobile_preview_url": "previews/impact-specs-allocation-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactspecsallocation-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactspecsallocation-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactspecsallocation-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Audited fund allocation breakdown (sample ledger).",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "impactspecsallocation-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Illustrative expenditure structure ready to link directly to your organization's verified Form 990 or CPA audit.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactspecsallocation-speclist-4",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "Sample Functional Expense Allocation",
+              "variant": "table",
+              "col_label": "Budget Category",
+              "col_meta": "Program Activities Included",
+              "col_value": "Share (Sample)",
+              "items": [
+                {
+                  "label": "Direct Watershed & Field Restoration",
+                  "meta": "Native nurseries, hydrology labor, equipment grants",
+                  "detail": "",
+                  "value": "84%",
+                  "highlight": false
+                },
+                {
+                  "label": "Public Science & Open Data Publishing",
+                  "meta": "Water telemetry hosting, lab water testing assays",
+                  "detail": "",
+                  "value": "9%",
+                  "highlight": false
+                },
+                {
+                  "label": "Administration & Audited Governance",
+                  "meta": "Independent financial audits, compliance, donor reporting",
+                  "detail": "",
+                  "value": "7%",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

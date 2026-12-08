@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "slug": "property-stats-spatial",
+  "title": "Divided Spatial Footprint & Acoustic Rating Strip",
+  "kind": "section",
+  "category": "stats",
+  "collection": "property-realestate",
+  "tags": [
+    "stats",
+    "metrics",
+    "architecture"
+  ],
+  "description": "Clean three-column divided metrics displaying interior floorplate, lot area, and acoustic envelope measurement.",
+  "preview_url": "previews/property-stats-spatial.webp",
+  "mobile_preview_url": "previews/property-stats-spatial-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertystatsspatial-section-4",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertystatsspatial-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 8,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertystatsspatial-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Measured spatial proportions & acoustic envelope.",
+                  "size": "2xl",
+                  "weight": "medium"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertystatsspatial-stats-3",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 3,
+                "tablet": 3,
+                "mobile": 1
+              },
+              "align": "start",
+              "items": [
+                {
+                  "value": "420 sqm",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Gross Interior Footprint",
+                  "caption": "Two architectural levels"
+                },
+                {
+                  "value": "1,150 sqm",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Landscaped Lot Parcel",
+                  "caption": "Mediterranean cypress slope"
+                },
+                {
+                  "value": "38 dBA",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Measured Acoustic Envelope",
+                  "caption": "Double-laminated low-iron glass"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

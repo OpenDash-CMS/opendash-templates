@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "creator-stats-cadence",
+  "title": "Narrow Divided Publication Cadence Strip",
+  "kind": "section",
+  "category": "stats",
+  "collection": "creator-newsletter",
+  "tags": [
+    "stats",
+    "cadence",
+    "newsletter"
+  ],
+  "description": "Honest publication frequency, average essay word count, and ad-free funding indicator.",
+  "preview_url": "previews/creator-stats-cadence.webp",
+  "mobile_preview_url": "previews/creator-stats-cadence-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorstatscadence-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorstatscadence-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "creatorstatscadence-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Publication format & cadence (starter scope).",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "creatorstatscadence-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Clear editorial rhythm expectations replace inflated vanity counts.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "creatorstatscadence-stats-4",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 3,
+                "tablet": 3,
+                "mobile": 1
+              },
+              "align": "start",
+              "items": [
+                {
+                  "value": "26 Issues",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Bi-Weekly Annual Rhythm",
+                  "caption": "Published alternate Tuesdays"
+                },
+                {
+                  "value": "1,800 wds",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Typical Essay Length",
+                  "caption": "~8 minute uninterrupted read"
+                },
+                {
+                  "value": "100%",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Ad-Free Architecture",
+                  "caption": "Reader & patronage funded"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

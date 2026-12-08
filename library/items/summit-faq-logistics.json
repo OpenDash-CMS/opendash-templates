@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "slug": "summit-faq-logistics",
+  "title": "Wide Split Logistics & Workshop Seating FAQ",
+  "kind": "section",
+  "category": "faq",
+  "collection": "event-summit",
+  "tags": [
+    "faq",
+    "logistics",
+    "conference"
+  ],
+  "description": "Wide split layout with minimal accordion covering ticket transfers, live captions, and lab seats.",
+  "preview_url": "previews/summit-faq-logistics.webp",
+  "mobile_preview_url": "previews/summit-faq-logistics-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitfaqlogistics-section-14",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitfaqlogistics-row-13",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "summitfaqlogistics-column-4",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitfaqlogistics-stack-3",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 10,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "summitfaqlogistics-heading-1",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Attendee & logistics FAQ.",
+                          "size": "3xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitfaqlogistics-text-2",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Ticket transfers, dietary notes, captions, and team billing policies.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "summitfaqlogistics-column-12",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitfaqlogistics-accordion-11",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "minimal",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "summitfaqlogistics-accordionitem-6",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Can passes be transferred to a colleague?",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "summitfaqlogistics-text-5",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Yes — badge names can be reassigned free of charge up to 48 hours before doors open.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summitfaqlogistics-accordionitem-8",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Are all talks recorded and captioned?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "summitfaqlogistics-text-7",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Main hall keynotes feature live human captioning on venue screens and on-demand HD archive access with transcripts.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summitfaqlogistics-accordionitem-10",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "How do Day 03 workshop lab seats work?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "summitfaqlogistics-text-9",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Full Summit and Team passes select one dedicated 3-hour studio bench during check-out.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

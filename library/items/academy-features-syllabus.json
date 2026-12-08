@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "slug": "academy-features-syllabus",
+  "title": "Pill-Tabbed Weekly Syllabus & Bordered Module Accordion",
+  "kind": "section",
+  "category": "features",
+  "collection": "academy-courses",
+  "tags": [
+    "features",
+    "syllabus",
+    "tabs",
+    "academy"
+  ],
+  "description": "Interactive pill tabs organizing multi-week foundations, studio critiques, and live capstone milestones.",
+  "preview_url": "previews/academy-features-syllabus.webp",
+  "mobile_preview_url": "previews/academy-features-syllabus-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academyfeaturessyllabus-section-23",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "academyfeaturessyllabus-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "academyfeaturessyllabus-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Modular curriculum built week by week.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "academyfeaturessyllabus-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Switch between foundation modules, studio sprints, and the final evaluated capstone track.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "academyfeaturessyllabus-tabs-22",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "pills",
+              "default_tab": 1,
+              "aria_label": "Weekly Cohort Curriculum"
+            },
+            "children": [
+              {
+                "id": "academyfeaturessyllabus-tabpanel-9",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Weeks 1–2: Foundations"
+                },
+                "children": [
+                  {
+                    "id": "academyfeaturessyllabus-accordion-8",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "bordered",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-5",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 01 — Structural Grids & Type Hierarchy",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-4",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Establish proportion scales, responsive grid constraints, and clear content hierarchy before styling components.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-7",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 02 — Token Systems & Accessible Contrast",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-6",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Map semantic surface tokens, spacing scales, and keyboard-accessible focus rhythms.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "academyfeaturessyllabus-tabpanel-15",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Weeks 3–5: Systems Studio"
+                },
+                "children": [
+                  {
+                    "id": "academyfeaturessyllabus-accordion-14",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "bordered",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-11",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 03 — Stateful Patterns & Interactive Flows",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-10",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Architect tabs, dialogs, disclosure panels, and progressive mobile layouts cleanly.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-13",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 04–05 — Mentor Design Critiques",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-12",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Present live work-in-progress deliverables to senior studio mentors with written feedback notes.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "academyfeaturessyllabus-tabpanel-21",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Weeks 6–8: Live Capstone"
+                },
+                "children": [
+                  {
+                    "id": "academyfeaturessyllabus-accordion-20",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "bordered",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-17",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 06–07 — End-to-End Capstone Build",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-16",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Assemble a complete multi-page deliverable with verified 4-viewport testing and documentation.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "academyfeaturessyllabus-accordionitem-19",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Week 08 — Public Demo & Written Review",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "academyfeaturessyllabus-text-18",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Publish your documented case study alongside peer evaluations and alumni library access.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

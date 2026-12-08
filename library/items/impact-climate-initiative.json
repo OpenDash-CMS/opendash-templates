@@ -1,0 +1,897 @@
+{
+  "schema_version": 1,
+  "slug": "impact-climate-initiative",
+  "title": "Climate & Watershed Restoration Initiative Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "landing",
+    "watershed",
+    "climate",
+    "nonprofit"
+  ],
+  "description": "Flagship nonprofit landing combining transparency hero, equal-height field programs, giving options, allocation table, FAQ, and split banner CTA.",
+  "preview_url": "previews/impact-climate-initiative.webp",
+  "mobile_preview_url": "previews/impact-climate-initiative-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "impact_watershed_restoration",
+      "url": "assets/impact-watershed-restoration.webp",
+      "sha256": "89db71d686c8192d1633f6dfa0c6428bbdd4299da8597e13e9f83192358f4afa",
+      "mime_type": "image/webp",
+      "filename": "impact-watershed-restoration.webp",
+      "title": "Restored Mountain Watershed Valley & Wetlands",
+      "alt": "Morning documentary view of restored terraced watershed valley with clear stream wetlands, riparian saplings, and soft mist"
+    },
+    {
+      "key": "impact_community_solar",
+      "url": "assets/impact-community-solar.webp",
+      "sha256": "64b3a5f6dfd4b9a39a3c362beff7377697a9cd9a8edcd6b0ce94a566e848264d",
+      "mime_type": "image/webp",
+      "filename": "impact-community-solar.webp",
+      "title": "Community Timber Microgrid Pavilion & Bioswale",
+      "alt": "Rural timber-and-steel community pavilion topped with matte solar canopy beside landscaped rainwater bioswale terraces"
+    },
+    {
+      "key": "impact_field_researchers",
+      "url": "assets/impact-field-researchers.webp",
+      "sha256": "c3f6b81a7fdb0572d77f4a514cbabb68fd3127ed2ad639b28614235d2d9d5ba9",
+      "mime_type": "image/webp",
+      "filename": "impact-field-researchers.webp",
+      "title": "Ecological Field Survey Tools & Specimens",
+      "alt": "Documentary tabletop of brass ecological soil corer, pressed botanical fern specimen, wordless topographic map, and water sample jar"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactclimateinitiative-section-9",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-stack-8",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 18,
+              "align": "start"
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h1",
+                  "text": "Restoring living watersheds with open public accountability.",
+                  "size": "display",
+                  "weight": "bold",
+                  "tracking": "tight",
+                  "line_height": "tight",
+                  "align": "left"
+                }
+              },
+              {
+                "id": "impactclimateinitiative-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Working alongside rural land trusts and local hydrologists to rebuild riparian forests, resilient community microgrids, and verifiable annual impact records.</p>",
+                  "tone": "muted",
+                  "max_width": "prose",
+                  "font_size": "lg"
+                }
+              },
+              {
+                "id": "impactclimateinitiative-stack-5",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-button-3",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/impact/report",
+                        "label": "Read Sample Annual Ledger",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "primary",
+                      "size": "lg",
+                      "radius": "md",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  },
+                  {
+                    "id": "impactclimateinitiative-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/impact/programs",
+                        "label": "Explore Field Programs",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "md"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactclimateinitiative-stats-6",
+                "block_id": "core/stats",
+                "props": {
+                  "variant": "divided",
+                  "columns": {
+                    "desktop": 3,
+                    "tablet": 3,
+                    "mobile": 1
+                  },
+                  "align": "start",
+                  "items": [
+                    {
+                      "value": "84%",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Direct Field Program Share",
+                      "caption": "Sample annual report allocation"
+                    },
+                    {
+                      "value": "12 Basins",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Active Watershed Corridors",
+                      "caption": "Illustrative project regions"
+                    },
+                    {
+                      "value": "100%",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Open Financial Filings",
+                      "caption": "Published quarterly online"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "impactclimateinitiative-image-7",
+                "block_id": "core/image",
+                "props": {
+                  "image": "$media:impact_watershed_restoration",
+                  "alt": "Morning documentary view of restored terraced watershed valley with clear stream wetlands, riparian saplings, and soft mist",
+                  "aspect_ratio": "16_9",
+                  "object_fit": "cover",
+                  "radius": "md",
+                  "caption": "Field documentary view — illustrative upper watershed restoration terrace."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impactclimateinitiative-section-23",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-stack-12",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-heading-10",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Grounded field programs led by local coalitions.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "impactclimateinitiative-text-11",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Combining soil hydrology measurements, rural solar microgrids, and community watershed stewardship.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactclimateinitiative-featurelist-13",
+            "block_id": "core/feature-list",
+            "props": {
+              "columns": {
+                "desktop": 2,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "variant": "simple",
+              "icon_default": "check",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              },
+              "items": [
+                {
+                  "icon": "check",
+                  "title": "Riparian Tree Corridor Buffers",
+                  "description": "Native flood-resilient plantings stabilize stream banks and cool summer aquatic habitats."
+                },
+                {
+                  "icon": "check",
+                  "title": "Community Solar & Bioswales",
+                  "description": "Clean rural microgrids paired with terraced rainwater infiltration landscapes."
+                }
+              ]
+            }
+          },
+          {
+            "id": "impactclimateinitiative-row-22",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 20,
+              "v_align": "stretch",
+              "equal_rows": true,
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-column-17",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-card-16",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:impact_community_solar",
+                      "media_position": "top",
+                      "media_ratio": "4_3",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "impactclimateinitiative-heading-14",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Civic Microgrid & Catchment Pavilions",
+                          "size": "xl",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-text-15",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Clean solar shelter roofs harvest rainwater into terraced stone bioswales powering local monitoring hubs.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "impactclimateinitiative-column-21",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 6,
+                    "tablet": 6,
+                    "mobile": 12
+                  },
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-card-20",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:impact_field_researchers",
+                      "media_position": "top",
+                      "media_ratio": "4_3",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "impactclimateinitiative-heading-18",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Open Soil & Water Sampling Protocols",
+                          "size": "xl",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-text-19",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Quarterly turbidity, benthic macroinvertebrate, and carbon core logs published directly under open licenses.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impactclimateinitiative-section-40",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-stack-26",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-heading-24",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Ways to fund measurable field stewardship.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "impactclimateinitiative-text-25",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Illustrative sponsorship examples connecting recurring donors and civic grant partners to clear program line items.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactclimateinitiative-row-39",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "equal",
+              "columns": {
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "gap": 24,
+              "v_align": "stretch",
+              "stack_below": "md"
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-column-32",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-card-31",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "impactclimateinitiative-heading-27",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Monthly Watershed Circle",
+                          "size": "xl",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-text-28",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Recurring unrestricted gifts supporting seasonal riparian seedling nurseries and stream monitoring kits.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-speclist-29",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "",
+                          "variant": "menu",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "items": [
+                            {
+                              "label": "Nursery Sapling Allocation",
+                              "meta": "Sample $25 / month gift",
+                              "detail": "",
+                              "value": "$25 / mo",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Water Sensor Maintenance",
+                              "meta": "Sample $75 / month gift",
+                              "detail": "",
+                              "value": "$75 / mo",
+                              "highlight": false
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-button-30",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/impact/donate",
+                            "label": "Join Monthly Support",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "primary",
+                          "size": "md",
+                          "radius": "md",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "impactclimateinitiative-column-38",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-card-37",
+                    "block_id": "core/card",
+                    "props": {
+                      "media_position": "none",
+                      "surface_style": "bordered",
+                      "tone": "muted",
+                      "radius": "md"
+                    },
+                    "children": [
+                      {
+                        "id": "impactclimateinitiative-heading-33",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Institutional & Foundation Grants",
+                          "size": "xl",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-text-34",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Multi-year watershed corridor grants paired with quarterly GIS sampling and independent CPA expense reports.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-speclist-35",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "",
+                          "variant": "menu",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "items": [
+                            {
+                              "label": "Basin Telemetry Co-Funding",
+                              "meta": "Sample $15k / annual grant",
+                              "detail": "",
+                              "value": "$15,000",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Community Solar Shelter Grant",
+                              "meta": "Sample $50k / project tranche",
+                              "detail": "",
+                              "value": "$50,000",
+                              "highlight": false
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "impactclimateinitiative-button-36",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/impact/grants",
+                            "label": "Request Grant Prospectus",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "outline",
+                          "size": "md",
+                          "radius": "md"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impactclimateinitiative-section-45",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-stack-43",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-heading-41",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Audited fund allocation breakdown (sample ledger).",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "impactclimateinitiative-text-42",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Illustrative expenditure structure ready to link directly to your organization's verified Form 990 or CPA audit.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactclimateinitiative-speclist-44",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "Sample Functional Expense Allocation",
+              "variant": "table",
+              "col_label": "Budget Category",
+              "col_meta": "Program Activities Included",
+              "col_value": "Share (Sample)",
+              "items": [
+                {
+                  "label": "Direct Watershed & Field Restoration",
+                  "meta": "Native nurseries, hydrology labor, equipment grants",
+                  "detail": "",
+                  "value": "84%",
+                  "highlight": false
+                },
+                {
+                  "label": "Public Science & Open Data Publishing",
+                  "meta": "Water telemetry hosting, lab water testing assays",
+                  "detail": "",
+                  "value": "9%",
+                  "highlight": false
+                },
+                {
+                  "label": "Administration & Audited Governance",
+                  "meta": "Independent financial audits, compliance, donor reporting",
+                  "detail": "",
+                  "value": "7%",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "impactclimateinitiative-section-55",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-stack-47",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-heading-46",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Governance, transparency & volunteer questions.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactclimateinitiative-accordion-54",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "separated",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-accordionitem-49",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Where can donors inspect annual audited financial statements?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-text-48",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>All audited financial reports and board conflict-of-interest disclosures publish freely in the open Governance Archive without sign-up gates.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactclimateinitiative-accordionitem-51",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How are local field partner coalitions selected?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-text-50",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Grants fund community-led watershed boards that co-design soil stabilization plans and retain local stewardship ownership.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactclimateinitiative-accordionitem-53",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can community members volunteer during seasonal planting weeks?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-text-52",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Seasonal riparian planting weekends open in early spring and autumn across active watershed partner locations.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impactclimateinitiative-section-61",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "impactclimateinitiative-banner-60",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "contrast",
+              "text_scheme": "light",
+              "content_layout": "stacked",
+              "h_align": "center",
+              "v_align": "center",
+              "min_height": 260,
+              "radius": "md",
+              "padding": {
+                "desktop": {
+                  "top": 48,
+                  "right": 36,
+                  "bottom": 48,
+                  "left": 36
+                },
+                "mobile": {
+                  "top": 36,
+                  "right": 20,
+                  "bottom": 36,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "impactclimateinitiative-stack-59",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 14,
+                  "align": "center",
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "impactclimateinitiative-heading-56",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Partner with our next watershed season.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "impactclimateinitiative-text-57",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Support open environmental telemetry, join a seasonal restoration day, or review grant co-funding schedules.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "impactclimateinitiative-button-58",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/impact/partner",
+                        "label": "Get Involved Today",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "primary",
+                      "size": "lg",
+                      "radius": "md",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

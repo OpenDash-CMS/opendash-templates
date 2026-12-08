@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "slug": "academy-faq-enrollment",
+  "title": "Wide Single-Column Admissions & L&D Stipend FAQ",
+  "kind": "section",
+  "category": "faq",
+  "collection": "academy-courses",
+  "tags": [
+    "faq",
+    "admissions",
+    "academy"
+  ],
+  "description": "Wide bordered accordion addressing timezone flexibility, employer invoices, and seat transfers.",
+  "preview_url": "previews/academy-faq-enrollment.webp",
+  "mobile_preview_url": "previews/academy-faq-enrollment-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academyfaqenrollment-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "academyfaqenrollment-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "academyfaqenrollment-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Admissions, timezones & tuition reimbursement.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "academyfaqenrollment-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Straightforward answers before applying to an upcoming cohort intake.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "academyfaqenrollment-accordion-10",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "bordered",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "academyfaqenrollment-accordionitem-5",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can I attend asynchronously if live critiques fall outside my timezone?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "academyfaqenrollment-text-4",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes. Every critique session is recorded within one hour, and mentors leave asynchronous timestamped written notes on submitted projects.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "academyfaqenrollment-accordionitem-7",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Do you provide invoices formatted for company L&D stipends?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "academyfaqenrollment-text-6",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Itemized VAT/tax invoices with syllabus breakdowns and seat counts are generated immediately upon enrollment or invoice request.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "academyfaqenrollment-accordionitem-9",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "What if my schedule changes mid-cohort?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "academyfaqenrollment-text-8",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>You retain full access to recorded materials and may transfer an active live seat once to the immediately following cohort intake.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

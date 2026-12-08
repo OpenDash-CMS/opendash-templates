@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "creator-social-quotes",
+  "title": "Narrow Unstarred Editorial Reader Note + Pill Share",
+  "kind": "section",
+  "category": "social-proof",
+  "collection": "creator-newsletter",
+  "tags": [
+    "social-proof",
+    "quotes",
+    "newsletter"
+  ],
+  "description": "Calm reader testimonial quote without fake ratings paired with pill-style social sharing controls.",
+  "preview_url": "previews/creator-social-quotes.webp",
+  "mobile_preview_url": "previews/creator-social-quotes-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorsocialquotes-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorsocialquotes-stack-4",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 20,
+              "align": "start"
+            },
+            "children": [
+              {
+                "id": "creatorsocialquotes-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "What long-time readers value most.",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "creatorsocialquotes-testimonial-2",
+                "block_id": "core/testimonial",
+                "props": {
+                  "quote": "Sample reader note: This is the only technical letter I read in one sitting on Sunday morning—every edition respects your time, cites primary sources cleanly, and skips recycled link bait.",
+                  "author_name": "Martin Lindholm",
+                  "author_role": "Systems Architect & Annual Patron (Sample Entry)",
+                  "company": "Stockholm",
+                  "rating": 0,
+                  "variant": "editorial"
+                }
+              },
+              {
+                "id": "creatorsocialquotes-socialshare-3",
+                "block_id": "core/social-share",
+                "props": {
+                  "heading": "Recommend an edition",
+                  "display_style": "pill",
+                  "align": "left",
+                  "show_facebook": false,
+                  "show_x": true,
+                  "show_linkedin": true,
+                  "show_email": true,
+                  "show_copy_link": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

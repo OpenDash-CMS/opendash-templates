@@ -23,5 +23,35 @@
     "key": "enterprise-platform",
     "label": "Enterprise Platform",
     "description": "Infrastructure SLAs, trust matrices, compliance specs, and security workflows."
+  },
+  {
+    "key": "wellness-clinic",
+    "label": "Wellness Clinic",
+    "description": "Calm healthcare receptions, care pillars, transparent clinic fee schedules, and pre-visit FAQs."
+  },
+  {
+    "key": "academy-courses",
+    "label": "Academy Courses",
+    "description": "Cohort bootcamps, interactive weekly syllabi, capstone sliders, and multi-tier tuition plans."
+  },
+  {
+    "key": "event-summit",
+    "label": "Event Summit",
+    "description": "High-contrast conference posters, multi-day track schedules, speaker grids, and pass registration."
+  },
+  {
+    "key": "creator-newsletter",
+    "label": "Creator Newsletter",
+    "description": "Quiet single-column publications, issue archives, editorial endorsements, and reader patronage."
+  },
+  {
+    "key": "property-realestate",
+    "label": "Property & Real Estate",
+    "description": "Architectural residence showcases, spatial room tours, tabbed floorplans, and private viewing CTAs."
+  },
+  {
+    "key": "nonprofit-impact",
+    "label": "Nonprofit Impact",
+    "description": "Documentary mission leads, transparent annual fund allocations, and watershed field dispatches."
   }
 ]

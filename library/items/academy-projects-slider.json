@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "slug": "academy-projects-slider",
+  "title": "3-Up Student Capstone Showcase Carousel",
+  "kind": "section",
+  "category": "gallery",
+  "collection": "academy-courses",
+  "tags": [
+    "gallery",
+    "slider",
+    "capstone",
+    "academy"
+  ],
+  "description": "Responsive 3/2/1 carousel spotlighting workshop critique setups, scale models, and library study spaces.",
+  "preview_url": "previews/academy-projects-slider.webp",
+  "mobile_preview_url": "previews/academy-projects-slider-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "academy_studio_workshop",
+      "url": "assets/academy-studio-workshop.webp",
+      "sha256": "540c8c5fef09f04842df560bf5e36781d94d8afd1f8d9c08931ec074472e3cdf",
+      "mime_type": "image/webp",
+      "filename": "academy-studio-workshop.webp",
+      "title": "Design-Engineering Seminar Studio & Birch Tables",
+      "alt": "Contemporary cohort workshop studio featuring pale birch tables, pin-up boards, and clean overhead skylight illumination"
+    },
+    {
+      "key": "academy_capstone_sprint",
+      "url": "assets/academy-capstone-sprint.webp",
+      "sha256": "a6a4196039d149425ad3f3da72ae078540810df67ab63a3b21a9fab9dce8ad07",
+      "mime_type": "image/webp",
+      "filename": "academy-capstone-sprint.webp",
+      "title": "Capstone Hardware & Architectural Grid Prototypes",
+      "alt": "Daylight tabletop study of blank grid sketchbooks, brushed aluminum calipers, and tactile studio models on oak"
+    },
+    {
+      "key": "academy_mentor_critique",
+      "url": "assets/academy-mentor-critique.webp",
+      "sha256": "ea4e589245ccb10e0136ac3705812573401b34dfe01ab44c3b95f2c6722e4f8f",
+      "mime_type": "image/webp",
+      "filename": "academy-mentor-critique.webp",
+      "title": "Modern Library Study Alcove & Acoustic Panels",
+      "alt": "Quiet study alcove with acoustic wool wall panels, light ash bookshelves, and warm reading desk illumination"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academyprojectsslider-section-17",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "academyprojectsslider-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "academyprojectsslider-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Inside the cohort capstone studio.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "academyprojectsslider-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Browse how learners iterate from blank grid sketches to reviewed multi-screen builds.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "academyprojectsslider-slider-16",
+            "block_id": "core/slider",
+            "props": {
+              "slides_per_view": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": 20,
+              "show_arrows": true,
+              "show_dots": true,
+              "loop": false,
+              "aria_label": "Capstone Studio Showcase Carousel"
+            },
+            "children": [
+              {
+                "id": "academyprojectsslider-slide-7",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "academyprojectsslider-card-6",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:academy_studio_workshop",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "academyprojectsslider-heading-4",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Architecture Critique Studio",
+                          "size": "lg",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "academyprojectsslider-text-5",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Live workshop pin-ups balancing layout clarity, grid rhythm, and written critique notes.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "academyprojectsslider-slide-11",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "academyprojectsslider-card-10",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:academy_capstone_sprint",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "academyprojectsslider-heading-8",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Hardware & Spatial Prototypes",
+                          "size": "lg",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "academyprojectsslider-text-9",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Hands-on physical scale studies paired with annotated design-system spec notebooks.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "academyprojectsslider-slide-15",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "academyprojectsslider-card-14",
+                    "block_id": "core/card",
+                    "props": {
+                      "image": "$media:academy_mentor_critique",
+                      "media_position": "top",
+                      "media_ratio": "16_9",
+                      "surface_style": "bordered",
+                      "tone": "default",
+                      "radius": "lg"
+                    },
+                    "children": [
+                      {
+                        "id": "academyprojectsslider-heading-12",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "Focused Peer Review Alcoves",
+                          "size": "lg",
+                          "weight": "bold"
+                        }
+                      },
+                      {
+                        "id": "academyprojectsslider-text-13",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Small-group desk reviews focused on tightening prose hierarchy and interactive flows.</p>",
+                          "tone": "muted",
+                          "font_size": "sm"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

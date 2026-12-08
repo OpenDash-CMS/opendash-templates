@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "slug": "impact-stats-annual",
+  "title": "Full-Bleed Contrast Divided Annual Report Stats Band",
+  "kind": "section",
+  "category": "stats",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "stats",
+    "annual-report",
+    "nonprofit"
+  ],
+  "description": "Full-bleed dark contrast band framing high-contrast divided metrics cards for audited annual report figures.",
+  "preview_url": "previews/impact-stats-annual.webp",
+  "mobile_preview_url": "previews/impact-stats-annual-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactstatsannual-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactstatsannual-stack-4",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 20,
+              "align": "stretch",
+              "max_width": "xl",
+              "center_box": true,
+              "padding": {
+                "desktop": {
+                  "top": 0,
+                  "right": 24,
+                  "bottom": 0,
+                  "left": 24
+                },
+                "mobile": {
+                  "top": 0,
+                  "right": 16,
+                  "bottom": 0,
+                  "left": 16
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "impactstatsannual-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Annual transparency snapshot (sample template figures).",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "impactstatsannual-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Replace these illustrative starter placeholders with audited year-end metrics before publishing.</p>",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "impactstatsannual-stats-3",
+                "block_id": "core/stats",
+                "props": {
+                  "variant": "divided",
+                  "columns": {
+                    "desktop": 3,
+                    "tablet": 3,
+                    "mobile": 1
+                  },
+                  "align": "start",
+                  "items": [
+                    {
+                      "value": "1,400 ha",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Riparian Zone Under Stewardship",
+                      "caption": "Sample annual report figure"
+                    },
+                    {
+                      "value": "38 Stations",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Open Telemetry Water Sensors",
+                      "caption": "Public CSV data repository"
+                    },
+                    {
+                      "value": "$0 Debt",
+                      "prefix": "",
+                      "suffix": "",
+                      "label": "Restricted Capital Reserve Policy",
+                      "caption": "Independent CPA review"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

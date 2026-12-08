@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "slug": "summit-gallery-moments",
+  "title": "3-Column Sharp Poster Venue Spaces Gallery",
+  "kind": "section",
+  "category": "gallery",
+  "collection": "event-summit",
+  "tags": [
+    "gallery",
+    "venue",
+    "conference"
+  ],
+  "description": "Clean 16:9 gallery showcasing keynote hall, studio roundtables, and registration atrium with lightbox.",
+  "preview_url": "previews/summit-gallery-moments.webp",
+  "mobile_preview_url": "previews/summit-gallery-moments-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "summit_auditorium_stage",
+      "url": "assets/summit-auditorium-stage.webp",
+      "sha256": "bfc462ca3e219be0be3716dd0a63bc0ac90f549bbdb889a31bf7c3dc8c40e0e8",
+      "mime_type": "image/webp",
+      "filename": "summit-auditorium-stage.webp",
+      "title": "Concrete Conference Auditorium & Stage Beams",
+      "alt": "Architectural concrete auditorium bathed in directional warm-white stage lighting beams over dark tiered seating"
+    },
+    {
+      "key": "summit_workshop_table",
+      "url": "assets/summit-workshop-table.webp",
+      "sha256": "1e38fe9a44e9bd15e62706c9cca075d85c780c58493d031da6877eb3eb280c12",
+      "mime_type": "image/webp",
+      "filename": "summit-workshop-table.webp",
+      "title": "Brutalist Concrete & Oak Roundtable Studio",
+      "alt": "Cast-concrete workshop studio with oiled oak roundtable, blank sketchbooks, and sculptural black task lamps"
+    },
+    {
+      "key": "summit_venue_atrium",
+      "url": "assets/summit-venue-atrium.webp",
+      "sha256": "9f54eccb517c58c0f0f2212dbe07a0fe18ac5fb637401391769d1af175f03312",
+      "mime_type": "image/webp",
+      "filename": "summit-venue-atrium.webp",
+      "title": "Industrial Skylight Transit Atrium & Mezzanine",
+      "alt": "Double-height contemporary industrial exhibition atrium with exposed steel trusses and sunlit limestone walkways"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitgallerymoments-section-4",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitgallerymoments-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "summitgallerymoments-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Auditorium, studio labs & atrium spaces.",
+                  "size": "3xl",
+                  "weight": "extrabold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "summitgallerymoments-gallery-3",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:summit_auditorium_stage",
+                "$media:summit_workshop_table",
+                "$media:summit_venue_atrium"
+              ],
+              "captions": "Main auditorium keynote stage\nSmall-group concrete & oak studio roundtables\nDaylight registration and transit atrium",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "16",
+              "aspect_ratio": "16_9",
+              "radius": "none",
+              "lightbox": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

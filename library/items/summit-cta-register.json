@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "slug": "summit-cta-register",
+  "title": "Bleed Solid Brand Poster Registration CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "event-summit",
+  "tags": [
+    "cta",
+    "registration",
+    "conference"
+  ],
+  "description": "Full-bleed split brand-tone registration banner with sharp contrast pass button.",
+  "preview_url": "previews/summit-cta-register.webp",
+  "mobile_preview_url": "previews/summit-cta-register-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitctaregister-section-7",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "brand",
+          "text_scheme": "light",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "summitctaregister-banner-6",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "bg_gradient": "brand_soft",
+              "content_layout": "split",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": 240,
+              "radius": "none",
+              "text_scheme": "light",
+              "padding": {
+                "desktop": {
+                  "top": 48,
+                  "right": 48,
+                  "bottom": 48,
+                  "left": 48
+                },
+                "mobile": {
+                  "top": 36,
+                  "right": 20,
+                  "bottom": 36,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "summitctaregister-stack-3",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 8,
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "summitctaregister-heading-1",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Join us in Zurich or via live hall stream.",
+                      "size": "3xl",
+                      "weight": "extrabold"
+                    }
+                  },
+                  {
+                    "id": "summitctaregister-text-2",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Lock early registration pricing for individuals or coordinated engineering teams.</p>",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitctaregister-stack-5",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "summitctaregister-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/summit/passes",
+                        "label": "Get Summit Pass",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

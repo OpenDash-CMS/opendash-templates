@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "slug": "creator-podcast-dispatch",
+  "title": "Audio Commentary & Print Studio Dispatch Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "creator-newsletter",
+  "tags": [
+    "landing",
+    "podcast",
+    "audio",
+    "creator"
+  ],
+  "description": "Spoken audio and print companion page showcasing studio microphone room, publication formats, cadence ledger, and calm subscribe CTA.",
+  "preview_url": "previews/creator-podcast-dispatch.webp",
+  "mobile_preview_url": "previews/creator-podcast-dispatch-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "creator_desk_journal",
+      "url": "assets/creator-desk-journal.webp",
+      "sha256": "a0b1ada7d87f3320d8451b52abdea7f6bf138f47ac55442467a40b1e1b7d1c83",
+      "mime_type": "image/webp",
+      "filename": "creator-desk-journal.webp",
+      "title": "Sunlit Walnut Writer Desk & Blank Linen Notebook",
+      "alt": "Quiet sunlit walnut writer desk beside a steel-mullioned window with open blank linen journal, fountain pen, and espresso cup"
+    },
+    {
+      "key": "creator_microphone_studio",
+      "url": "assets/creator-microphone-studio.webp",
+      "sha256": "15065c655a732f66ee1399ff6325af9226986d3638d8987fbe432b2e752e1e9b",
+      "mime_type": "image/webp",
+      "filename": "creator-microphone-studio.webp",
+      "title": "Minimalist Acoustic Oak Podcast Recording Desk",
+      "alt": "Warm acoustic podcast nook with matte black studio condenser microphone, white oak desk, and ribbed sand felt panels"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorpodcastdispatch-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "creatorpodcastdispatch-stack-10",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 16,
+              "align": "start"
+            },
+            "children": [
+              {
+                "id": "creatorpodcastdispatch-text-1",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>BI-WEEKLY ESSAYS &amp; SPOKEN COMMENTARY</p>",
+                  "font_size": "sm",
+                  "tone": "muted"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h1",
+                  "text": "Field notes on enduring tools, quiet software, and craft.",
+                  "size": "display",
+                  "weight": "semibold",
+                  "tracking": "tight",
+                  "line_height": "tight",
+                  "align": "left"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>An independent reader-supported dispatch examining long-lived engineering architecture, calm print typography, and deliberate creative practice.</p>",
+                  "tone": "muted",
+                  "max_width": "prose",
+                  "font_size": "lg"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "creatorpodcastdispatch-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/newsletter/latest",
+                        "label": "Read Latest Dispatch",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "full",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  },
+                  {
+                    "id": "creatorpodcastdispatch-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/newsletter/patronage",
+                        "label": "Support the Archive",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "outline",
+                      "size": "lg",
+                      "radius": "full"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "creatorpodcastdispatch-divider-7",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 100
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-image-8",
+                "block_id": "core/image",
+                "props": {
+                  "image": "$media:creator_desk_journal",
+                  "alt": "Quiet sunlit walnut writer desk beside a steel-mullioned window with open blank linen journal, fountain pen, and espresso cup",
+                  "aspect_ratio": "16_9",
+                  "object_fit": "cover",
+                  "radius": "sm",
+                  "caption": "Issue notes written weekly at the studio window without algorithmic feeds."
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-socialshare-9",
+                "block_id": "core/social-share",
+                "props": {
+                  "heading": "Share this dispatch",
+                  "display_style": "minimal",
+                  "align": "left",
+                  "show_facebook": false,
+                  "show_x": true,
+                  "show_linkedin": true,
+                  "show_email": true,
+                  "show_copy_link": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "creatorpodcastdispatch-section-19",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorpodcastdispatch-row-18",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 28,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "creatorpodcastdispatch-column-13",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "creatorpodcastdispatch-image-12",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:creator_microphone_studio",
+                      "alt": "Warm acoustic podcast nook with matte black studio condenser microphone, white oak desk, and ribbed sand felt panels",
+                      "aspect_ratio": "4_3",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "creatorpodcastdispatch-column-17",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "creatorpodcastdispatch-stack-16",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "creatorpodcastdispatch-heading-14",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Recorded in quiet conversation twice a month.",
+                          "size": "2xl",
+                          "weight": "semibold"
+                        }
+                      },
+                      {
+                        "id": "creatorpodcastdispatch-text-15",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Each longform essay ships alongside a forty-minute spoken studio commentary exploring sources, disagreements, and follow-up reader questions.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "creatorpodcastdispatch-section-23",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorpodcastdispatch-stack-21",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 8,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "creatorpodcastdispatch-heading-20",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Delivery channels & archive formats.",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "creatorpodcastdispatch-speclist-22",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "specs",
+              "columns": {
+                "desktop": 1,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "items": [
+                {
+                  "label": "Web & RSS Feed",
+                  "meta": "Clean semantic HTML + Atom/RSS",
+                  "detail": "Zero analytics beacons, open archival permalinks.",
+                  "value": "RSS 2.0",
+                  "highlight": false
+                },
+                {
+                  "label": "Spoken Audio Companion",
+                  "meta": "Recorded in studio on white oak desk",
+                  "detail": "Direct RSS podcast feed for patron episodes.",
+                  "value": "MP3 / AAC",
+                  "highlight": false
+                },
+                {
+                  "label": "Print Zine Compendium",
+                  "meta": "120gsm uncoated natural archival stock",
+                  "detail": "Ships annually to Annual Print subscribers.",
+                  "value": "Print",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "creatorpodcastdispatch-section-28",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorpodcastdispatch-stack-26",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "creatorpodcastdispatch-heading-24",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Publication format & cadence (starter scope).",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-text-25",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Clear editorial rhythm expectations replace inflated vanity counts.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "creatorpodcastdispatch-stats-27",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 3,
+                "tablet": 3,
+                "mobile": 1
+              },
+              "align": "start",
+              "items": [
+                {
+                  "value": "26 Issues",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Bi-Weekly Annual Rhythm",
+                  "caption": "Published alternate Tuesdays"
+                },
+                {
+                  "value": "1,800 wds",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Typical Essay Length",
+                  "caption": "~8 minute uninterrupted read"
+                },
+                {
+                  "value": "100%",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Ad-Free Architecture",
+                  "caption": "Reader & patronage funded"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "creatorpodcastdispatch-section-35",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "creatorpodcastdispatch-stack-34",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 16,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "creatorpodcastdispatch-divider-29",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 100
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-heading-30",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Read quietly, once every two weeks.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-text-31",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Subscribe cleanly via RSS or become an annual reader patron supporting independent design &amp; engineering writing.</p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-button-32",
+                "block_id": "core/button",
+                "props": {
+                  "link_source": "custom",
+                  "cta": {
+                    "url": "/newsletter/subscribe",
+                    "label": "Join Reader Dispatch",
+                    "new_tab": false,
+                    "nofollow": false
+                  },
+                  "variant": "contrast",
+                  "size": "lg",
+                  "radius": "full",
+                  "icon": "arrow-right",
+                  "icon_pos": "right"
+                }
+              },
+              {
+                "id": "creatorpodcastdispatch-socialshare-33",
+                "block_id": "core/social-share",
+                "props": {
+                  "heading": "",
+                  "display_style": "minimal",
+                  "align": "center",
+                  "show_facebook": false,
+                  "show_x": true,
+                  "show_linkedin": true,
+                  "show_email": true,
+                  "show_copy_link": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

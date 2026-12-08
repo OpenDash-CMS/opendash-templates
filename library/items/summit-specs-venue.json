@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "slug": "summit-specs-venue",
+  "title": "Full-Width Contrast Venue Transit & Popup Guide",
+  "kind": "section",
+  "category": "specs",
+  "collection": "event-summit",
+  "tags": [
+    "specs",
+    "venue",
+    "popup",
+    "conference"
+  ],
+  "description": "Dark contrast 7/5 venue split pairing industrial atrium visuals, tram timings, and interactive transit modal popup.",
+  "preview_url": "previews/summit-specs-venue.webp",
+  "mobile_preview_url": "previews/summit-specs-venue-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "summit_venue_atrium",
+      "url": "assets/summit-venue-atrium.webp",
+      "sha256": "9f54eccb517c58c0f0f2212dbe07a0fe18ac5fb637401391769d1af175f03312",
+      "mime_type": "image/webp",
+      "filename": "summit-venue-atrium.webp",
+      "title": "Industrial Skylight Transit Atrium & Mezzanine",
+      "alt": "Double-height contemporary industrial exhibition atrium with exposed steel trusses and sunlit limestone walkways"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitspecsvenue-section-13",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "full",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitspecsvenue-row-12",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "summitspecsvenue-column-2",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitspecsvenue-image-1",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:summit_venue_atrium",
+                      "alt": "Double-height contemporary industrial exhibition atrium with exposed steel trusses and sunlit limestone walkways",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitspecsvenue-column-11",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitspecsvenue-stack-10",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "summitspecsvenue-heading-3",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Venue logistics & step-free transit.",
+                          "size": "3xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitspecsvenue-text-4",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Located at Hardturm Civic Hall (Zurich West), six minutes by tram from Zurich HB main rail concourse with step-free elevators across all levels.</p>",
+                          "tone": "default",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "summitspecsvenue-speclist-5",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "",
+                          "variant": "cards",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "items": [
+                            {
+                              "label": "Rail Access",
+                              "meta": "Zurich HB -> Tram 4 / 17",
+                              "detail": "",
+                              "value": "6 Minutes",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Accessibility",
+                              "meta": "Elevators, hearing loops, live captions",
+                              "detail": "",
+                              "value": "All Halls",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Badge Desk",
+                              "meta": "North Atrium Opens Daily",
+                              "detail": "",
+                              "value": "07:45 UTC",
+                              "highlight": false
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "summitspecsvenue-button-6",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "#venue-transit",
+                            "label": "Open Transit & Map Guide",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "md",
+                          "radius": "none",
+                          "icon": "map-pin",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "summitspecsvenue-popup-9",
+                        "block_id": "core/popup",
+                        "props": {
+                          "popup_id": "venue-transit",
+                          "aria_label": "Venue Transit & Accessibility Details",
+                          "position": "center",
+                          "width": {
+                            "desktop": 560,
+                            "tablet": 500,
+                            "mobile": 320
+                          },
+                          "full_height": false,
+                          "backdrop_style": "blur",
+                          "radius": "none",
+                          "close_on_backdrop": true,
+                          "show_close_button": true
+                        },
+                        "children": [
+                          {
+                            "id": "summitspecsvenue-heading-7",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Hardturm Civic Hall — Arrival Guide",
+                              "size": "xl",
+                              "weight": "extrabold"
+                            }
+                          },
+                          {
+                            "id": "summitspecsvenue-text-8",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Take Tram 4 toward Bahnhof Altstetten directly to Toni-Areal stop (step-free platform). Accessible ground entrances sit along Pfingstweidstrasse with dedicated drop-off bays.</p><p>Quiet sensory rooms and live speech-to-text captions remain active inside Main Hall throughout all keynote sessions.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

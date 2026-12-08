@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "slug": "summit-features-tracks",
+  "title": "Boxed-Tabbed 3-Day Conference Schedule Matrix",
+  "kind": "section",
+  "category": "features",
+  "collection": "event-summit",
+  "tags": [
+    "features",
+    "schedule",
+    "tabs",
+    "conference"
+  ],
+  "description": "Wide tabbed daily timetable switching cleanly between Day 01, Day 02 keynotes, and Day 03 workshops.",
+  "preview_url": "previews/summit-features-tracks.webp",
+  "mobile_preview_url": "previews/summit-features-tracks-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitfeaturestracks-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitfeaturestracks-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "summitfeaturestracks-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Three-day conference schedule by track.",
+                  "size": "3xl",
+                  "weight": "extrabold"
+                }
+              },
+              {
+                "id": "summitfeaturestracks-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Sample multi-day timetable switching cleanly between Main Auditorium keynotes and Studio Workshops.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "summitfeaturestracks-tabs-10",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "boxed",
+              "default_tab": 1,
+              "aria_label": "Summit Daily Schedule"
+            },
+            "children": [
+              {
+                "id": "summitfeaturestracks-tabpanel-5",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Day 01 — Opening & Systems"
+                },
+                "children": [
+                  {
+                    "id": "summitfeaturestracks-speclist-4",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "table",
+                      "col_label": "Session",
+                      "col_meta": "Track / Hall",
+                      "col_value": "UTC Window",
+                      "items": [
+                        {
+                          "label": "Doors Open & Registration Check-In",
+                          "meta": "North Atrium",
+                          "detail": "",
+                          "value": "08:00 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Keynote: Designing Against Homogenized Grids",
+                          "meta": "Main Hall",
+                          "detail": "",
+                          "value": "09:15 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Panel: Resilient Token Contracts",
+                          "meta": "Main Hall",
+                          "detail": "",
+                          "value": "11:00 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Lightning Critiques & Evening Reception",
+                          "meta": "Atrium Deck",
+                          "detail": "",
+                          "value": "16:30 UTC",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitfeaturestracks-tabpanel-7",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Day 02 — Interfaces & Craft"
+                },
+                "children": [
+                  {
+                    "id": "summitfeaturestracks-speclist-6",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "table",
+                      "col_label": "Session",
+                      "col_meta": "Track / Hall",
+                      "col_value": "UTC Window",
+                      "items": [
+                        {
+                          "label": "CSS Grid Diagnostics at Scale",
+                          "meta": "Main Hall",
+                          "detail": "",
+                          "value": "09:00 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Typographic Rhythm for High-Density Tools",
+                          "meta": "Hall B",
+                          "detail": "",
+                          "value": "11:30 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Accessible Modals, Tabs & Native Semantics",
+                          "meta": "Main Hall",
+                          "detail": "",
+                          "value": "14:00 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Closing Fireside & Takeaways",
+                          "meta": "Main Hall",
+                          "detail": "",
+                          "value": "16:15 UTC",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitfeaturestracks-tabpanel-9",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Day 03 — Studio Workshops"
+                },
+                "children": [
+                  {
+                    "id": "summitfeaturestracks-speclist-8",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "table",
+                      "col_label": "Session",
+                      "col_meta": "Track / Hall",
+                      "col_value": "UTC Window",
+                      "items": [
+                        {
+                          "label": "Lab A: Multi-Brand Theme Token Mapping",
+                          "meta": "Studio Room 1",
+                          "detail": "",
+                          "value": "09:30 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Lab B: Zero-Overflow Responsive QA Pipelines",
+                          "meta": "Studio Room 2",
+                          "detail": "",
+                          "value": "13:00 UTC",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Capstone Roundtable & Showcase",
+                          "meta": "Workshop Loft",
+                          "detail": "",
+                          "value": "15:30 UTC",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

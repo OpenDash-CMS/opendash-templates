@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "impact-stories-slider",
+  "title": "2-Up Community Partner Perspective Carousel",
+  "kind": "section",
+  "category": "social-proof",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "social-proof",
+    "partners",
+    "slider",
+    "nonprofit"
+  ],
+  "description": "Two-column accessible testimonial slider sharing unstarred partner perspectives from field stewardship coordinators.",
+  "preview_url": "previews/impact-stories-slider.webp",
+  "mobile_preview_url": "previews/impact-stories-slider-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactstoriesslider-section-8",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactstoriesslider-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactstoriesslider-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Community partners in their own words.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactstoriesslider-slider-7",
+            "block_id": "core/slider",
+            "props": {
+              "slides_per_view": {
+                "desktop": "2",
+                "tablet": "1",
+                "mobile": "1"
+              },
+              "gap": 20,
+              "show_arrows": true,
+              "show_dots": true,
+              "loop": false,
+              "aria_label": "Community Field Partner Perspectives"
+            },
+            "children": [
+              {
+                "id": "impactstoriesslider-slide-4",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "impactstoriesslider-testimonial-3",
+                    "block_id": "core/testimonial",
+                    "props": {
+                      "quote": "Sample field dispatch note: Reconnecting upper meadow wetlands cut seasonal sediment runoff sharply across our partner ranching cooperative while keeping summer streams clear.",
+                      "author_name": "Clara Gomez",
+                      "author_role": "Watershed Field Coordinator (Sample Partner)",
+                      "company": "Basin Stewardship Co-op",
+                      "rating": 0,
+                      "variant": "card"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactstoriesslider-slide-6",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "impactstoriesslider-testimonial-5",
+                    "block_id": "core/testimonial",
+                    "props": {
+                      "quote": "Sample partner reflection: Open soil testing logs let our rural township apply directly for state resilience grants backed by verifiable multi-year baseline measurements.",
+                      "author_name": "Samuel Osei",
+                      "author_role": "Municipal Hydrologist (Sample Partner)",
+                      "company": "River Valley Council",
+                      "rating": 0,
+                      "variant": "card"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

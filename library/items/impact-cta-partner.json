@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "slug": "impact-cta-partner",
+  "title": "Boxed Light Split Solid Banner Partner CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "cta",
+    "volunteer",
+    "partner",
+    "nonprofit"
+  ],
+  "description": "Accessible high-contrast light surface_alt split banner inviting seasonal restoration volunteers and grant partners.",
+  "preview_url": "previews/impact-cta-partner.webp",
+  "mobile_preview_url": "previews/impact-cta-partner-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactctapartner-section-6",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "impactctapartner-banner-5",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "contrast",
+              "text_scheme": "light",
+              "content_layout": "stacked",
+              "h_align": "center",
+              "v_align": "center",
+              "min_height": 260,
+              "radius": "md",
+              "padding": {
+                "desktop": {
+                  "top": 48,
+                  "right": 36,
+                  "bottom": 48,
+                  "left": 36
+                },
+                "mobile": {
+                  "top": 36,
+                  "right": 20,
+                  "bottom": 36,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "impactctapartner-stack-4",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 14,
+                  "align": "center",
+                  "max_width": "lg"
+                },
+                "children": [
+                  {
+                    "id": "impactctapartner-heading-1",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Partner with our next watershed season.",
+                      "size": "3xl",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  },
+                  {
+                    "id": "impactctapartner-text-2",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Support open environmental telemetry, join a seasonal restoration day, or review grant co-funding schedules.</p>",
+                      "tone": "default",
+                      "align": "center",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "impactctapartner-button-3",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/impact/partner",
+                        "label": "Get Involved Today",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "primary",
+                      "size": "lg",
+                      "radius": "md",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

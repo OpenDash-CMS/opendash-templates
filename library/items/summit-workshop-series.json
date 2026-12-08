@@ -1,0 +1,723 @@
+{
+  "schema_version": 1,
+  "slug": "summit-workshop-series",
+  "title": "Small-Group Studio Workshop & Venue Series Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "event-summit",
+  "tags": [
+    "landing",
+    "workshops",
+    "venue"
+  ],
+  "description": "Workshop-focused conference landing highlighting studio labs, venue logistics popup, spaces gallery, and pass options.",
+  "preview_url": "previews/summit-workshop-series.webp",
+  "mobile_preview_url": "previews/summit-workshop-series-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "summit_auditorium_stage",
+      "url": "assets/summit-auditorium-stage.webp",
+      "sha256": "bfc462ca3e219be0be3716dd0a63bc0ac90f549bbdb889a31bf7c3dc8c40e0e8",
+      "mime_type": "image/webp",
+      "filename": "summit-auditorium-stage.webp",
+      "title": "Concrete Conference Auditorium & Stage Beams",
+      "alt": "Architectural concrete auditorium bathed in directional warm-white stage lighting beams over dark tiered seating"
+    },
+    {
+      "key": "summit_workshop_table",
+      "url": "assets/summit-workshop-table.webp",
+      "sha256": "1e38fe9a44e9bd15e62706c9cca075d85c780c58493d031da6877eb3eb280c12",
+      "mime_type": "image/webp",
+      "filename": "summit-workshop-table.webp",
+      "title": "Brutalist Concrete & Oak Roundtable Studio",
+      "alt": "Cast-concrete workshop studio with oiled oak roundtable, blank sketchbooks, and sculptural black task lamps"
+    },
+    {
+      "key": "summit_venue_atrium",
+      "url": "assets/summit-venue-atrium.webp",
+      "sha256": "9f54eccb517c58c0f0f2212dbe07a0fe18ac5fb637401391769d1af175f03312",
+      "mime_type": "image/webp",
+      "filename": "summit-venue-atrium.webp",
+      "title": "Industrial Skylight Transit Atrium & Mezzanine",
+      "alt": "Double-height contemporary industrial exhibition atrium with exposed steel trusses and sunlit limestone walkways"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitworkshopseries-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "brand",
+          "text_scheme": "light",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "summitworkshopseries-banner-10",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "bg_image": "$media:summit_auditorium_stage",
+              "bg_overlay": "#0f172a99",
+              "bg_gradient": "brand_soft",
+              "content_layout": "stacked",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": {
+                "desktop": 600,
+                "tablet": 520,
+                "mobile": 480
+              },
+              "radius": "none",
+              "text_scheme": "light",
+              "padding": {
+                "desktop": {
+                  "top": 72,
+                  "right": 48,
+                  "bottom": 72,
+                  "left": 48
+                },
+                "mobile": {
+                  "top": 48,
+                  "right": 20,
+                  "bottom": 48,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-stack-9",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "start",
+                  "max_width": "xl"
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>OCTOBER 14–16, 2027 • ZURICH &amp; LIVESTREAM</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h1",
+                      "text": "Systems & Interfaces Summit 2027.",
+                      "size": "display",
+                      "weight": "extrabold",
+                      "tracking": "tight",
+                      "line_height": "tight",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Three days of single-hall architectural talks, hands-on layout workshops, and unscripted engineering roundtables.</p>",
+                      "font_size": "lg",
+                      "tone": "default",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-text-4",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>OPENING KEYNOTE • 14 OCT 2027 • 07:00 UTC</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-countdown-5",
+                    "block_id": "core/countdown",
+                    "props": {
+                      "target_datetime": "2027-10-14T07:00:00Z",
+                      "label": "",
+                      "expired_text": "Summit doors are open",
+                      "days_label": "Days",
+                      "hours_label": "Hours",
+                      "minutes_label": "Mins",
+                      "seconds_label": "Secs",
+                      "variant": "cards",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-stack-8",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "wrap": true
+                    },
+                    "children": [
+                      {
+                        "id": "summitworkshopseries-button-6",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/summit/passes",
+                            "label": "Register Summit Pass",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "contrast",
+                          "size": "lg",
+                          "radius": "none",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "summitworkshopseries-button-7",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/summit/schedule",
+                            "label": "Browse Schedule",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "none"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summitworkshopseries-section-24",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "full",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitworkshopseries-row-23",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-column-13",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-image-12",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:summit_venue_atrium",
+                      "alt": "Double-height contemporary industrial exhibition atrium with exposed steel trusses and sunlit limestone walkways",
+                      "aspect_ratio": "16_9",
+                      "object_fit": "cover",
+                      "radius": "sm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitworkshopseries-column-22",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-stack-21",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "summitworkshopseries-heading-14",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Venue logistics & step-free transit.",
+                          "size": "3xl",
+                          "weight": "extrabold"
+                        }
+                      },
+                      {
+                        "id": "summitworkshopseries-text-15",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Located at Hardturm Civic Hall (Zurich West), six minutes by tram from Zurich HB main rail concourse with step-free elevators across all levels.</p>",
+                          "tone": "default",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "summitworkshopseries-speclist-16",
+                        "block_id": "core/spec-list",
+                        "props": {
+                          "heading": "",
+                          "variant": "cards",
+                          "columns": {
+                            "desktop": 1,
+                            "tablet": 1,
+                            "mobile": 1
+                          },
+                          "items": [
+                            {
+                              "label": "Rail Access",
+                              "meta": "Zurich HB -> Tram 4 / 17",
+                              "detail": "",
+                              "value": "6 Minutes",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Accessibility",
+                              "meta": "Elevators, hearing loops, live captions",
+                              "detail": "",
+                              "value": "All Halls",
+                              "highlight": false
+                            },
+                            {
+                              "label": "Badge Desk",
+                              "meta": "North Atrium Opens Daily",
+                              "detail": "",
+                              "value": "07:45 UTC",
+                              "highlight": false
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "summitworkshopseries-button-17",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "#venue-transit",
+                            "label": "Open Transit & Map Guide",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "md",
+                          "radius": "none",
+                          "icon": "map-pin",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "summitworkshopseries-popup-20",
+                        "block_id": "core/popup",
+                        "props": {
+                          "popup_id": "venue-transit",
+                          "aria_label": "Venue Transit & Accessibility Details",
+                          "position": "center",
+                          "width": {
+                            "desktop": 560,
+                            "tablet": 500,
+                            "mobile": 320
+                          },
+                          "full_height": false,
+                          "backdrop_style": "blur",
+                          "radius": "none",
+                          "close_on_backdrop": true,
+                          "show_close_button": true
+                        },
+                        "children": [
+                          {
+                            "id": "summitworkshopseries-heading-18",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Hardturm Civic Hall — Arrival Guide",
+                              "size": "xl",
+                              "weight": "extrabold"
+                            }
+                          },
+                          {
+                            "id": "summitworkshopseries-text-19",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Take Tram 4 toward Bahnhof Altstetten directly to Toni-Areal stop (step-free platform). Accessible ground entrances sit along Pfingstweidstrasse with dedicated drop-off bays.</p><p>Quiet sensory rooms and live speech-to-text captions remain active inside Main Hall throughout all keynote sessions.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summitworkshopseries-section-28",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "summitworkshopseries-stack-26",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-heading-25",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Auditorium, studio labs & atrium spaces.",
+                  "size": "3xl",
+                  "weight": "extrabold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "summitworkshopseries-gallery-27",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:summit_auditorium_stage",
+                "$media:summit_workshop_table",
+                "$media:summit_venue_atrium"
+              ],
+              "captions": "Main auditorium keynote stage\nSmall-group concrete & oak studio roundtables\nDaylight registration and transit atrium",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "16",
+              "aspect_ratio": "16_9",
+              "radius": "none",
+              "lightbox": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "summitworkshopseries-section-37",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "contrast",
+          "spacing_y": "lg",
+          "text_scheme": "light"
+        },
+        "children": [
+          {
+            "id": "summitworkshopseries-stack-31",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-heading-29",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Conference passes & studio workshops.",
+                  "size": "3xl",
+                  "weight": "extrabold"
+                }
+              },
+              {
+                "id": "summitworkshopseries-text-30",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Representative sample ticket pricing structured for individual contributors and cross-functional squads.</p>",
+                  "tone": "default",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "summitworkshopseries-row-36",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "equal",
+              "columns": {
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "gap": 24,
+              "v_align": "stretch",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-column-33",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-pricingcard-32",
+                    "block_id": "core/pricing-card",
+                    "props": {
+                      "name": "Individual All-Access",
+                      "badge": "Most Flexible",
+                      "price": "$590",
+                      "period": "/ 3 days all-access",
+                      "description": "Complete keynote hall access, studio workshop bench registration, coffee service, and on-demand HD session archive.",
+                      "features": [
+                        {
+                          "text": "All 3 days keynote halls & roundtables",
+                          "included": true
+                        },
+                        {
+                          "text": "Guaranteed Day 03 studio workshop bench",
+                          "included": true
+                        },
+                        {
+                          "text": "On-demand HD recordings & transcripts",
+                          "included": true
+                        },
+                        {
+                          "text": "Printed summit field book",
+                          "included": true
+                        }
+                      ],
+                      "cta": {
+                        "url": "/summit/register-full",
+                        "label": "Register Individual Pass",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "cta_variant": "contrast",
+                      "featured": false,
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitworkshopseries-column-35",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-pricingcard-34",
+                    "block_id": "core/pricing-card",
+                    "props": {
+                      "name": "Team & Studio Pack",
+                      "badge": "4 Seats • One Invoice",
+                      "price": "$2,100",
+                      "period": "/ 4-pass squad pack",
+                      "description": "Coordinated pass bundle for product, design, and engineering squads with unified company tax billing.",
+                      "features": [
+                        {
+                          "text": "Four transferable 3-day all-access passes",
+                          "included": true
+                        },
+                        {
+                          "text": "Consolidated company tax invoice",
+                          "included": true
+                        },
+                        {
+                          "text": "Priority workshop table pairing",
+                          "included": true
+                        },
+                        {
+                          "text": "Team access to full HD talk archive",
+                          "included": true
+                        }
+                      ],
+                      "cta": {
+                        "url": "/summit/register-team",
+                        "label": "Book 4-Seat Pack",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "cta_variant": "primary",
+                      "featured": true,
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "summitworkshopseries-section-44",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "brand",
+          "text_scheme": "light",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "summitworkshopseries-banner-43",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "bg_gradient": "brand_soft",
+              "content_layout": "split",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": 240,
+              "radius": "none",
+              "text_scheme": "light",
+              "padding": {
+                "desktop": {
+                  "top": 48,
+                  "right": 48,
+                  "bottom": 48,
+                  "left": 48
+                },
+                "mobile": {
+                  "top": 36,
+                  "right": 20,
+                  "bottom": 36,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "summitworkshopseries-stack-40",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 8,
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-heading-38",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Join us in Zurich or via live hall stream.",
+                      "size": "3xl",
+                      "weight": "extrabold"
+                    }
+                  },
+                  {
+                    "id": "summitworkshopseries-text-39",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Lock early registration pricing for individuals or coordinated engineering teams.</p>",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "summitworkshopseries-stack-42",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "summitworkshopseries-button-41",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/summit/passes",
+                        "label": "Get Summit Pass",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "none",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

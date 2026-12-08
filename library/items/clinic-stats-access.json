@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "slug": "clinic-stats-access",
+  "title": "Divided Clinic Access & Scheduling Ledger",
+  "kind": "section",
+  "category": "stats",
+  "collection": "wellness-clinic",
+  "tags": [
+    "stats",
+    "clinic",
+    "hours"
+  ],
+  "description": "Three-column divided stats strip presenting visit duration, treatment suites, and weekly hours.",
+  "preview_url": "previews/clinic-stats-access.webp",
+  "mobile_preview_url": "previews/clinic-stats-access-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "clinicstatsaccess-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "clinicstatsaccess-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "clinicstatsaccess-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Predictable clinical access (sample schedule parameters).",
+                  "size": "3xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "clinicstatsaccess-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Illustrative operational placeholders you can replace with your clinic's verified appointment windows.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "clinicstatsaccess-stats-4",
+            "block_id": "core/stats",
+            "props": {
+              "variant": "divided",
+              "columns": {
+                "desktop": 3,
+                "tablet": 3,
+                "mobile": 1
+              },
+              "align": "start",
+              "items": [
+                {
+                  "value": "45 min",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Standard New-Patient Visit",
+                  "caption": "Sample scheduling duration"
+                },
+                {
+                  "value": "6 Suites",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Daylight Treatment Rooms",
+                  "caption": "Private acoustic separation"
+                },
+                {
+                  "value": "Mon–Sat",
+                  "prefix": "",
+                  "suffix": "",
+                  "label": "Weekly Clinic Hours",
+                  "caption": "08:00 to 18:30 local time"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

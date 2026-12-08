@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "slug": "property-features-materials",
+  "title": "0px Material Lightbox Gallery & Passive Craft Features",
+  "kind": "section",
+  "category": "features",
+  "collection": "property-realestate",
+  "tags": [
+    "features",
+    "materials",
+    "gallery",
+    "architecture"
+  ],
+  "description": "Three-column 0px lightbox architectural gallery above passive heating, acoustics, and natural ventilation highlights.",
+  "preview_url": "previews/property-features-materials.webp",
+  "mobile_preview_url": "previews/property-features-materials-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "property_living_pavilion",
+      "url": "assets/property-living-pavilion.webp",
+      "sha256": "8e1bde78718b485be837d841004cf6a76d2c20d08a0bbfc3bbc3a6cf5ac395b1",
+      "mime_type": "image/webp",
+      "filename": "property-living-pavilion.webp",
+      "title": "Double-Height Travertine Living Pavilion",
+      "alt": "Sunlit double-height living pavilion with blackened steel floor-to-ceiling glazing, travertine stone floor, and low linen sofa"
+    },
+    {
+      "key": "property_kitchen_stone",
+      "url": "assets/property-kitchen-stone.webp",
+      "sha256": "9d549d4769d0d59683529983318fd506eee5640e63037c7f02734e7a40713e9e",
+      "mime_type": "image/webp",
+      "filename": "property-kitchen-stone.webp",
+      "title": "Monolithic Honed Travertine Kitchen Island",
+      "alt": "Sculptural honed travertine kitchen island paired with rift-cut white oak cabinetry and brushed bronze fixtures in daylight"
+    },
+    {
+      "key": "property_courtyard_pool",
+      "url": "assets/property-courtyard-pool.webp",
+      "sha256": "f2c71d27b1cb229a38b66e37350f3eb96bd42e8f2b9db537a51bef6fa6676dc5",
+      "mime_type": "image/webp",
+      "filename": "property-courtyard-pool.webp",
+      "title": "Twilight Courtyard & Still Reflecting Pool",
+      "alt": "Architectural dusk courtyard overlooking mirror-still reflecting pool and warmly illuminated limestone colonnade"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertyfeaturesmaterials-section-7",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyfeaturesmaterials-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertyfeaturesmaterials-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Material palette & passive daylight craft.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              },
+              {
+                "id": "propertyfeaturesmaterials-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Unlacquered metals, poured architectural concrete, and thermally broken glazing selected to patina honestly.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyfeaturesmaterials-gallery-4",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:property_living_pavilion",
+                "$media:property_kitchen_stone",
+                "$media:property_courtyard_pool"
+              ],
+              "captions": "Double-height glazing and travertine floors\nMonolith honed limestone island & white oak\nReflective dusk courtyard colonnade",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "16",
+              "aspect_ratio": "4_3",
+              "radius": "none",
+              "lightbox": true
+            }
+          },
+          {
+            "id": "propertyfeaturesmaterials-divider-5",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 28,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "propertyfeaturesmaterials-featurelist-6",
+            "block_id": "core/feature-list",
+            "props": {
+              "columns": {
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "variant": "simple",
+              "icon_default": "check",
+              "items": [
+                {
+                  "icon": "check",
+                  "title": "Hydronic Radiant Travertine",
+                  "description": "Continuous indoor-outdoor stone slab warmth powered by high-efficiency heat pump loops."
+                },
+                {
+                  "icon": "check",
+                  "title": "Acoustic Cedar Ceiling Baffles",
+                  "description": "Micro-perforated Western red cedar absorbing echo across the 4.2m living volume."
+                },
+                {
+                  "icon": "check",
+                  "title": "Cross-Ventilated Clerestory",
+                  "description": "Automated high louver windows exhausting afternoon heat naturally without mechanical noise."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

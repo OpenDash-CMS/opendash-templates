@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "slug": "creator-cta-subscribe",
+  "title": "Narrow Centered Divider Dispatch Subscribe CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "creator-newsletter",
+  "tags": [
+    "cta",
+    "subscribe",
+    "newsletter"
+  ],
+  "description": "Quiet centered narrow subscribe band anchored with rule divider, full-pill contrast button, and share bar.",
+  "preview_url": "previews/creator-cta-subscribe.webp",
+  "mobile_preview_url": "previews/creator-cta-subscribe-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorctasubscribe-section-7",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "creatorctasubscribe-stack-6",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 16,
+              "align": "center"
+            },
+            "children": [
+              {
+                "id": "creatorctasubscribe-divider-1",
+                "block_id": "core/divider",
+                "props": {
+                  "line_style": "solid",
+                  "thickness": 1,
+                  "width_pct": 100
+                }
+              },
+              {
+                "id": "creatorctasubscribe-heading-2",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Read quietly, once every two weeks.",
+                  "size": "3xl",
+                  "weight": "semibold",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "creatorctasubscribe-text-3",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Subscribe cleanly via RSS or become an annual reader patron supporting independent design &amp; engineering writing.</p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              },
+              {
+                "id": "creatorctasubscribe-button-4",
+                "block_id": "core/button",
+                "props": {
+                  "link_source": "custom",
+                  "cta": {
+                    "url": "/newsletter/subscribe",
+                    "label": "Join Reader Dispatch",
+                    "new_tab": false,
+                    "nofollow": false
+                  },
+                  "variant": "contrast",
+                  "size": "lg",
+                  "radius": "full",
+                  "icon": "arrow-right",
+                  "icon_pos": "right"
+                }
+              },
+              {
+                "id": "creatorctasubscribe-socialshare-5",
+                "block_id": "core/social-share",
+                "props": {
+                  "heading": "",
+                  "display_style": "minimal",
+                  "align": "center",
+                  "show_facebook": false,
+                  "show_x": true,
+                  "show_linkedin": true,
+                  "show_email": true,
+                  "show_copy_link": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

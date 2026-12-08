@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "slug": "creator-faq-membership",
+  "title": "Narrow Separated Membership & Print Dispatch FAQ",
+  "kind": "section",
+  "category": "faq",
+  "collection": "creator-newsletter",
+  "tags": [
+    "faq",
+    "membership",
+    "newsletter"
+  ],
+  "description": "Calm single-column separated accordion covering RSS delivery, shipping schedule, and editorial independence.",
+  "preview_url": "previews/creator-faq-membership.webp",
+  "mobile_preview_url": "previews/creator-faq-membership-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorfaqmembership-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorfaqmembership-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "creatorfaqmembership-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Questions about membership & RSS.",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "creatorfaqmembership-accordion-9",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "separated",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "creatorfaqmembership-accordionitem-4",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can I read every issue via RSS instead of email?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "creatorfaqmembership-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Yes — full public essays publish cleanly in the standard RSS/Atom feed at the same time emails are sent.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "creatorfaqmembership-accordionitem-6",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "When do annual printed volumes ship?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "creatorfaqmembership-text-5",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Annual Print subscribers receive address confirmation requests every November prior to December binding and dispatch.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "creatorfaqmembership-accordionitem-8",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How are editorial topics chosen without advertisers?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "creatorfaqmembership-text-7",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>All essays and research deep dives remain strictly independent; quarterly underwriting notes carry zero editorial influence.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

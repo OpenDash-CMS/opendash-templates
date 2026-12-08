@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "slug": "clinic-pricing-treatments",
+  "title": "Transparent Clinic Fee Schedule & Insurance Card",
+  "kind": "section",
+  "category": "pricing",
+  "collection": "wellness-clinic",
+  "tags": [
+    "pricing",
+    "fees",
+    "clinic"
+  ],
+  "description": "8/4 split fee menu pairing transparent sample consultation rates with an insurance superbill sidebar card.",
+  "preview_url": "previews/clinic-pricing-treatments.webp",
+  "mobile_preview_url": "previews/clinic-pricing-treatments-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "clinicpricingtreatments-section-14",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "clinicpricingtreatments-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "clinicpricingtreatments-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Transparent visit fee schedule.",
+                  "size": "3xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "clinicpricingtreatments-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Published sample self-pay rates presented plainly prior to booking so patients know visit expectations upfront.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "clinicpricingtreatments-speclist-4",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "cards",
+              "columns": {
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              },
+              "items": [
+                {
+                  "label": "Initial Comprehensive Intake",
+                  "meta": "45 Minutes • Physician",
+                  "detail": "Medical history review, vitals baseline, and coordinated diagnostic roadmap.",
+                  "value": "$165",
+                  "highlight": false
+                },
+                {
+                  "label": "Follow-Up Continuity Consult",
+                  "meta": "25 Minutes • In-Clinic or Telehealth",
+                  "detail": "Lab review, prescription adjustment, and symptom tracking check-in.",
+                  "value": "$95",
+                  "highlight": false
+                },
+                {
+                  "label": "Physiotherapy Movement Assessment",
+                  "meta": "50 Minutes • Manual & Rehab",
+                  "detail": "Joint mobility screening and personalized take-home stabilization exercises.",
+                  "value": "$140",
+                  "highlight": false
+                },
+                {
+                  "label": "Annual Preventive Wellness Panel",
+                  "meta": "60 Minutes • Diagnostics Included",
+                  "detail": "Preventive exam paired with routine metabolic screening and nutritional review.",
+                  "value": "$220",
+                  "highlight": false
+                }
+              ]
+            }
+          },
+          {
+            "id": "clinicpricingtreatments-card-13",
+            "block_id": "core/card",
+            "props": {
+              "media_position": "none",
+              "surface_style": "bordered",
+              "tone": "muted",
+              "radius": "xl"
+            },
+            "children": [
+              {
+                "id": "clinicpricingtreatments-row-12",
+                "block_id": "core/row",
+                "props": {
+                  "layout_mode": "grid_12",
+                  "gap": 20,
+                  "v_align": "center",
+                  "stack_below": "md"
+                },
+                "children": [
+                  {
+                    "id": "clinicpricingtreatments-column-8",
+                    "block_id": "core/column",
+                    "props": {
+                      "span": {
+                        "desktop": 8,
+                        "tablet": 12,
+                        "mobile": 12
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "clinicpricingtreatments-stack-7",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "column",
+                          "gap": 6,
+                          "align": "start"
+                        },
+                        "children": [
+                          {
+                            "id": "clinicpricingtreatments-heading-5",
+                            "block_id": "core/heading",
+                            "props": {
+                              "level": "h3",
+                              "text": "Insurance Superbills & HSA / FSA Documentation",
+                              "size": "lg",
+                              "weight": "semibold"
+                            }
+                          },
+                          {
+                            "id": "clinicpricingtreatments-text-6",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Itemized receipts and standardized diagnostic codes are issued after every session for out-of-network reimbursement.</p>",
+                              "tone": "muted",
+                              "font_size": "sm"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "clinicpricingtreatments-column-11",
+                    "block_id": "core/column",
+                    "props": {
+                      "span": {
+                        "desktop": 4,
+                        "tablet": 12,
+                        "mobile": 12
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "clinicpricingtreatments-stack-10",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true,
+                          "justify": "end"
+                        },
+                        "children": [
+                          {
+                            "id": "clinicpricingtreatments-button-9",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/clinic/contact",
+                                "label": "Request Fee Sheet",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "md",
+                              "radius": "full",
+                              "icon": "arrow-right",
+                              "icon_pos": "right"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

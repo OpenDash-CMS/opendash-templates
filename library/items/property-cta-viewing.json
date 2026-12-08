@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "slug": "property-cta-viewing",
+  "title": "Full-Width Twilight Reflecting Pool Viewing Banner CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "property-realestate",
+  "tags": [
+    "cta",
+    "banner",
+    "realestate"
+  ],
+  "description": "Sharp 0px full-width twilight courtyard photo banner with dark scrim and left-aligned private tour invite.",
+  "preview_url": "previews/property-cta-viewing.webp",
+  "mobile_preview_url": "previews/property-cta-viewing-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "property_courtyard_pool",
+      "url": "assets/property-courtyard-pool.webp",
+      "sha256": "f2c71d27b1cb229a38b66e37350f3eb96bd42e8f2b9db537a51bef6fa6676dc5",
+      "mime_type": "image/webp",
+      "filename": "property-courtyard-pool.webp",
+      "title": "Twilight Courtyard & Still Reflecting Pool",
+      "alt": "Architectural dusk courtyard overlooking mirror-still reflecting pool and warmly illuminated limestone colonnade"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertyctaviewing-section-7",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "full",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyctaviewing-banner-6",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "contrast",
+              "bg_image": "$media:property_courtyard_pool",
+              "bg_overlay": "#0f172a8c",
+              "content_layout": "split",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": 300,
+              "radius": "none",
+              "text_scheme": "light"
+            },
+            "children": [
+              {
+                "id": "propertyctaviewing-stack-3",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 10,
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "propertyctaviewing-heading-1",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Arrange a twilight pavilion walk-through.",
+                      "size": "3xl",
+                      "weight": "medium"
+                    }
+                  },
+                  {
+                    "id": "propertyctaviewing-text-2",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Inspect stonework finishes, natural evening acoustics, and coastal views firsthand by private appointment.</p>",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyctaviewing-stack-5",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "propertyctaviewing-button-4",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/property/viewing",
+                        "label": "Book Private Tour",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "secondary",
+                      "size": "lg",
+                      "radius": "none",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

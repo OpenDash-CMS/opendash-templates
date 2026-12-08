@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "clinic-features-care",
+  "title": "Calm Clinical Care Checklists & Pathways",
+  "kind": "section",
+  "category": "features",
+  "collection": "wellness-clinic",
+  "tags": [
+    "features",
+    "clinic",
+    "care"
+  ],
+  "description": "Two-column feature-list cards highlighting consultation length, diagnostics, and conservative physical therapy.",
+  "preview_url": "previews/clinic-features-care.webp",
+  "mobile_preview_url": "previews/clinic-features-care-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "clinicfeaturescare-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "clinicfeaturescare-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "clinicfeaturescare-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Calm clinical pathways without rushed waiting rooms.",
+                  "size": "3xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "clinicfeaturescare-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Structured care blocks cover diagnostics, physical therapy, and seasonal preventive check-ins under one roof.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "clinicfeaturescare-featurelist-4",
+            "block_id": "core/feature-list",
+            "props": {
+              "columns": {
+                "desktop": 2,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "variant": "cards",
+              "icon_default": "check",
+              "items": [
+                {
+                  "icon": "clock",
+                  "title": "45-Minute Standard Visits",
+                  "description": "Dedicated appointment blocks leave ample room to review symptoms, history, and realistic recovery pacing."
+                },
+                {
+                  "icon": "heart",
+                  "title": "Preventive Diagnostics & Labs",
+                  "description": "On-site specimen collection paired with plain-language physician follow-ups within seven business days."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Conservative Physical Therapy",
+                  "description": "Individual movement assessments tailored for posture restoration, post-injury mobility, and joint comfort."
+                },
+                {
+                  "icon": "calendar",
+                  "title": "Transparent Follow-Up Cadence",
+                  "description": "Clear written care notes after each session with direct scheduling for lab reviews or continuity checks."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

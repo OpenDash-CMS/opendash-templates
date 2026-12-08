@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "slug": "academy-specs-prerequisites",
+  "title": "Cohort Prerequisites & Weekly Cadence Table",
+  "kind": "section",
+  "category": "specs",
+  "collection": "academy-courses",
+  "tags": [
+    "specs",
+    "prerequisites",
+    "academy"
+  ],
+  "description": "Responsive specification table detailing baseline skill prerequisites, critique timing, and weekly hours.",
+  "preview_url": "previews/academy-specs-prerequisites.webp",
+  "mobile_preview_url": "previews/academy-specs-prerequisites-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academyspecsprerequisites-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "academyspecsprerequisites-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "academyspecsprerequisites-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Prerequisites & weekly commitment expectations.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              },
+              {
+                "id": "academyspecsprerequisites-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Review time expectations and recommended familiarity before committing to a live cohort sprint.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "academyspecsprerequisites-speclist-4",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "Cohort Requirements Ledger",
+              "variant": "table",
+              "col_label": "Requirement",
+              "col_meta": "Recommended Baseline",
+              "col_value": "Weekly Cadence",
+              "items": [
+                {
+                  "label": "Core Background",
+                  "meta": "Comfort editing HTML/CSS layouts or UI design tools",
+                  "detail": "",
+                  "value": "Required",
+                  "highlight": false
+                },
+                {
+                  "label": "Studio Critiques",
+                  "meta": "Tuesdays & Thursdays, recorded in full for async timezones",
+                  "detail": "",
+                  "value": "3 hrs / wk",
+                  "highlight": false
+                },
+                {
+                  "label": "Capstone Practice",
+                  "meta": "Independent sprint building + written peer review notes",
+                  "detail": "",
+                  "value": "4–5 hrs / wk",
+                  "highlight": false
+                },
+                {
+                  "label": "Tooling Access",
+                  "meta": "Open-source templates, repo starters, and rubric checklists",
+                  "detail": "",
+                  "value": "Included",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

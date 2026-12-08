@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "slug": "creator-specs-formats",
+  "title": "Narrow Archive Delivery Formats & RSS Specifications",
+  "kind": "section",
+  "category": "specs",
+  "collection": "creator-newsletter",
+  "tags": [
+    "specs",
+    "rss",
+    "print",
+    "newsletter"
+  ],
+  "description": "Specification rows explaining web/RSS feeds, spoken companion audio, and annual cotton-stock print.",
+  "preview_url": "previews/creator-specs-formats.webp",
+  "mobile_preview_url": "previews/creator-specs-formats-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "creatorspecsformats-section-4",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "narrow",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "creatorspecsformats-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 8,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 16,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "creatorspecsformats-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Delivery channels & archive formats.",
+                  "size": "2xl",
+                  "weight": "semibold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "creatorspecsformats-speclist-3",
+            "block_id": "core/spec-list",
+            "props": {
+              "heading": "",
+              "variant": "specs",
+              "columns": {
+                "desktop": 1,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "items": [
+                {
+                  "label": "Web & RSS Feed",
+                  "meta": "Clean semantic HTML + Atom/RSS",
+                  "detail": "Zero analytics beacons, open archival permalinks.",
+                  "value": "RSS 2.0",
+                  "highlight": false
+                },
+                {
+                  "label": "Spoken Audio Companion",
+                  "meta": "Recorded in studio on white oak desk",
+                  "detail": "Direct RSS podcast feed for patron episodes.",
+                  "value": "MP3 / AAC",
+                  "highlight": false
+                },
+                {
+                  "label": "Print Zine Compendium",
+                  "meta": "120gsm uncoated natural archival stock",
+                  "detail": "Ships annually to Annual Print subscribers.",
+                  "value": "Print",
+                  "highlight": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

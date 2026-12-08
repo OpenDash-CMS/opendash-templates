@@ -1,0 +1,1029 @@
+{
+  "schema_version": 1,
+  "slug": "property-residence-showcase",
+  "title": "Architectural Single Residence Flagship Showcase Page",
+  "kind": "page",
+  "category": "landing",
+  "collection": "property-realestate",
+  "tags": [
+    "landing",
+    "residence",
+    "architecture",
+    "realestate"
+  ],
+  "description": "Complete residence flagship landing uniting full 7/5 hero, bleed room slider, material gallery, tabbed floorplans, FAQ, and dusk banner CTA.",
+  "preview_url": "previews/property-residence-showcase.webp",
+  "mobile_preview_url": "previews/property-residence-showcase-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "property_exterior_facade",
+      "url": "assets/property-exterior-facade.webp",
+      "sha256": "169693b861e9355dd16803367a54cf4003632ba7bf54cb021bb302a9b67dbdfa",
+      "mime_type": "image/webp",
+      "filename": "property-exterior-facade.webp",
+      "title": "Concrete & Western Red Cedar Architectural Residence",
+      "alt": "Contemporary board-formed concrete and cedar villa facade framed by tall cypress trees and dry-stone pathway at golden hour"
+    },
+    {
+      "key": "property_living_pavilion",
+      "url": "assets/property-living-pavilion.webp",
+      "sha256": "8e1bde78718b485be837d841004cf6a76d2c20d08a0bbfc3bbc3a6cf5ac395b1",
+      "mime_type": "image/webp",
+      "filename": "property-living-pavilion.webp",
+      "title": "Double-Height Travertine Living Pavilion",
+      "alt": "Sunlit double-height living pavilion with blackened steel floor-to-ceiling glazing, travertine stone floor, and low linen sofa"
+    },
+    {
+      "key": "property_kitchen_stone",
+      "url": "assets/property-kitchen-stone.webp",
+      "sha256": "9d549d4769d0d59683529983318fd506eee5640e63037c7f02734e7a40713e9e",
+      "mime_type": "image/webp",
+      "filename": "property-kitchen-stone.webp",
+      "title": "Monolithic Honed Travertine Kitchen Island",
+      "alt": "Sculptural honed travertine kitchen island paired with rift-cut white oak cabinetry and brushed bronze fixtures in daylight"
+    },
+    {
+      "key": "property_courtyard_pool",
+      "url": "assets/property-courtyard-pool.webp",
+      "sha256": "f2c71d27b1cb229a38b66e37350f3eb96bd42e8f2b9db537a51bef6fa6676dc5",
+      "mime_type": "image/webp",
+      "filename": "property-courtyard-pool.webp",
+      "title": "Twilight Courtyard & Still Reflecting Pool",
+      "alt": "Architectural dusk courtyard overlooking mirror-still reflecting pool and warmly illuminated limestone colonnade"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertyresidenceshowcase-section-14",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "full",
+          "surface": "default",
+          "spacing_y": "none",
+          "padding": {
+            "desktop": {
+              "top": 64,
+              "right": 40,
+              "bottom": 64,
+              "left": 40
+            },
+            "tablet": {
+              "top": 48,
+              "right": 28,
+              "bottom": 48,
+              "left": 28
+            },
+            "mobile": {
+              "top": 36,
+              "right": 20,
+              "bottom": 36,
+              "left": 20
+            }
+          }
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-row-13",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "center",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-column-2",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-image-1",
+                    "block_id": "core/image",
+                    "props": {
+                      "image": "$media:property_exterior_facade",
+                      "alt": "Contemporary board-formed concrete and cedar villa facade framed by tall cypress trees and dry-stone pathway at golden hour",
+                      "aspect_ratio": "4_3",
+                      "object_fit": "cover",
+                      "radius": "none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-column-12",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-stack-11",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 16,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "propertyresidenceshowcase-text-3",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>ARCHITECTURAL RESIDENCES • SANTA BARBARA RIDGE</p>",
+                          "font_size": "sm",
+                          "tone": "muted"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-heading-4",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h1",
+                          "text": "Pavilion House 04 in honed travertine and cedar.",
+                          "size": "display",
+                          "weight": "medium",
+                          "tracking": "tight",
+                          "line_height": "tight",
+                          "align": "left"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-text-5",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Framed between coastal cypress slopes and a quiet central reflecting court, designed for passive solar cross-ventilation and unobstructed horizon views.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-divider-6",
+                        "block_id": "core/divider",
+                        "props": {
+                          "line_style": "solid",
+                          "thickness": 1,
+                          "width_pct": 100
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-stats-7",
+                        "block_id": "core/stats",
+                        "props": {
+                          "variant": "minimal",
+                          "columns": {
+                            "desktop": 3,
+                            "tablet": 3,
+                            "mobile": 1
+                          },
+                          "align": "start",
+                          "items": [
+                            {
+                              "value": "420 sqm",
+                              "prefix": "",
+                              "suffix": "",
+                              "label": "Interior Area",
+                              "caption": ""
+                            },
+                            {
+                              "value": "4.2 m",
+                              "prefix": "",
+                              "suffix": "",
+                              "label": "Living Ceiling",
+                              "caption": ""
+                            },
+                            {
+                              "value": "4 Bed",
+                              "prefix": "",
+                              "suffix": "",
+                              "label": "Private Suites",
+                              "caption": ""
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-stack-10",
+                        "block_id": "core/stack",
+                        "props": {
+                          "direction": "row",
+                          "gap": 12,
+                          "wrap": true
+                        },
+                        "children": [
+                          {
+                            "id": "propertyresidenceshowcase-button-8",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/property/viewing",
+                                "label": "Request Private Viewing",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "contrast",
+                              "size": "lg",
+                              "radius": "none",
+                              "icon": "arrow-right",
+                              "icon_pos": "right"
+                            }
+                          },
+                          {
+                            "id": "propertyresidenceshowcase-button-9",
+                            "block_id": "core/button",
+                            "props": {
+                              "link_source": "custom",
+                              "cta": {
+                                "url": "/property/plans",
+                                "label": "Inspect Floorplans",
+                                "new_tab": false,
+                                "nofollow": false
+                              },
+                              "variant": "outline",
+                              "size": "lg",
+                              "radius": "none"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "propertyresidenceshowcase-section-34",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-stack-17",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "xl",
+              "center_box": true,
+              "padding": {
+                "desktop": {
+                  "top": 0,
+                  "right": 32,
+                  "bottom": 24,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 0,
+                  "right": 16,
+                  "bottom": 20,
+                  "left": 16
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-heading-15",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Architectural room sequence tour.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              },
+              {
+                "id": "propertyresidenceshowcase-text-16",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Step through interior daylit rooms, sculpted stonework, and dusk courtyard thresholds.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyresidenceshowcase-slider-33",
+            "block_id": "core/slider",
+            "props": {
+              "slides_per_view": {
+                "desktop": "1",
+                "tablet": "1",
+                "mobile": "1"
+              },
+              "gap": 0,
+              "show_arrows": true,
+              "show_dots": true,
+              "loop": true,
+              "aria_label": "Residence Architectural Room Tour"
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-slide-22",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-stack-21",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertyresidenceshowcase-image-18",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_living_pavilion",
+                          "alt": "01 / Double-Height Living Pavilion",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-heading-19",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "01 / Double-Height Living Pavilion",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-text-20",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Blackened steel glazing framing uninterrupted travertine planes and afternoon garden shade.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-slide-27",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-stack-26",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertyresidenceshowcase-image-23",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_kitchen_stone",
+                          "alt": "02 / Honed Limestone Culinary Island",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-heading-24",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "02 / Honed Limestone Culinary Island",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-text-25",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Custom rift-cut white oak full-height millwork paired with a single-slab travertine monolith.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-slide-32",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-stack-31",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertyresidenceshowcase-image-28",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_courtyard_pool",
+                          "alt": "03 / Twilight Reflecting Court",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-heading-29",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "03 / Twilight Reflecting Court",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertyresidenceshowcase-text-30",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Limestone colonnade opening directly onto a still architectural courtyard pool.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "propertyresidenceshowcase-section-41",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-stack-37",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-heading-35",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Material palette & passive daylight craft.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              },
+              {
+                "id": "propertyresidenceshowcase-text-36",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Unlacquered metals, poured architectural concrete, and thermally broken glazing selected to patina honestly.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyresidenceshowcase-gallery-38",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:property_living_pavilion",
+                "$media:property_kitchen_stone",
+                "$media:property_courtyard_pool"
+              ],
+              "captions": "Double-height glazing and travertine floors\nMonolith honed limestone island & white oak\nReflective dusk courtyard colonnade",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "16",
+              "aspect_ratio": "4_3",
+              "radius": "none",
+              "lightbox": true
+            }
+          },
+          {
+            "id": "propertyresidenceshowcase-divider-39",
+            "block_id": "core/divider",
+            "props": {
+              "line_style": "solid",
+              "thickness": 1,
+              "width_pct": 100,
+              "margin": {
+                "top": 28,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            }
+          },
+          {
+            "id": "propertyresidenceshowcase-featurelist-40",
+            "block_id": "core/feature-list",
+            "props": {
+              "columns": {
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
+              },
+              "variant": "simple",
+              "icon_default": "check",
+              "items": [
+                {
+                  "icon": "check",
+                  "title": "Hydronic Radiant Travertine",
+                  "description": "Continuous indoor-outdoor stone slab warmth powered by high-efficiency heat pump loops."
+                },
+                {
+                  "icon": "check",
+                  "title": "Acoustic Cedar Ceiling Baffles",
+                  "description": "Micro-perforated Western red cedar absorbing echo across the 4.2m living volume."
+                },
+                {
+                  "icon": "check",
+                  "title": "Cross-Ventilated Clerestory",
+                  "description": "Automated high louver windows exhausting afternoon heat naturally without mechanical noise."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "propertyresidenceshowcase-section-51",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-stack-43",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-heading-42",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Floorplans, materials & neighborhood context.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyresidenceshowcase-tabs-50",
+            "block_id": "core/tabs",
+            "props": {
+              "style": "underline",
+              "default_tab": 1,
+              "aria_label": "Residence Technical Specifications"
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-tabpanel-45",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Ground Pavilion"
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-speclist-44",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Living & Gallery Hall",
+                          "meta": "South & West Steel Glazing",
+                          "detail": "",
+                          "value": "148 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Culinary Kitchen & Scullery",
+                          "meta": "Walk-in stone pantry",
+                          "detail": "",
+                          "value": "54 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Primary Garden Suite",
+                          "meta": "Private courtyard bath",
+                          "detail": "",
+                          "value": "68 sqm",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-tabpanel-47",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Upper Gallery"
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-speclist-46",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "North Studio Mezzanine",
+                          "meta": "Acoustic cedar library",
+                          "detail": "",
+                          "value": "48 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Two Guest Suites",
+                          "meta": "En-suite limestone wet rooms",
+                          "detail": "",
+                          "value": "82 sqm",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Rooftop Terrace Deck",
+                          "meta": "Drought-native planting",
+                          "detail": "",
+                          "value": "44 sqm",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-tabpanel-49",
+                "block_id": "core/tab-panel",
+                "props": {
+                  "title": "Neighborhood & Orientation"
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-speclist-48",
+                    "block_id": "core/spec-list",
+                    "props": {
+                      "heading": "",
+                      "variant": "specs",
+                      "columns": {
+                        "desktop": 1,
+                        "tablet": 1,
+                        "mobile": 1
+                      },
+                      "items": [
+                        {
+                          "label": "Beachfront & Trailhead",
+                          "meta": "Coastal bluff path",
+                          "detail": "",
+                          "value": "8 Min Walk",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Architecture & Transit",
+                          "meta": "Private gated motor court",
+                          "detail": "",
+                          "value": "2 EV Bays",
+                          "highlight": false
+                        },
+                        {
+                          "label": "Completion Status",
+                          "meta": "Sample Architectural Spec",
+                          "detail": "",
+                          "value": "Ready for Viewing",
+                          "highlight": false
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "propertyresidenceshowcase-section-61",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-stack-53",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-heading-52",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Private viewing & acquisition logistics.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertyresidenceshowcase-accordion-60",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "minimal",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-accordionitem-55",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How are private architectural site walk-throughs arranged?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-text-54",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Individual private appointments run morning through late afternoon seven days a week with the project architect or senior advisor.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-accordionitem-57",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Are landscape maintenance and pool systems included under HOA?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-text-56",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Common coastal drive landscaping and perimeter cypress screening remain centrally tended while courtyard pools are independently metered.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-accordionitem-59",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can interior joinery or lighting fixtures still be customized?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-text-58",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Unfinished residences permit tailored stone honing finishes, oak staining tones, and architectural lighting control presets prior to handoff.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "propertyresidenceshowcase-section-68",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "full",
+          "surface": "contrast",
+          "text_scheme": "light",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertyresidenceshowcase-banner-67",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "contrast",
+              "bg_image": "$media:property_courtyard_pool",
+              "bg_overlay": "#0f172a8c",
+              "content_layout": "split",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": 300,
+              "radius": "none",
+              "text_scheme": "light"
+            },
+            "children": [
+              {
+                "id": "propertyresidenceshowcase-stack-64",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 10,
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-heading-62",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Arrange a twilight pavilion walk-through.",
+                      "size": "3xl",
+                      "weight": "medium"
+                    }
+                  },
+                  {
+                    "id": "propertyresidenceshowcase-text-63",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Inspect stonework finishes, natural evening acoustics, and coastal views firsthand by private appointment.</p>",
+                      "max_width": "prose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "propertyresidenceshowcase-stack-66",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "propertyresidenceshowcase-button-65",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/property/viewing",
+                        "label": "Book Private Tour",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "secondary",
+                      "size": "lg",
+                      "radius": "none",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

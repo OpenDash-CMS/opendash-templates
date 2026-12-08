@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "slug": "impact-faq-governance",
+  "title": "Boxed Separated Governance & Field Volunteer FAQ",
+  "kind": "section",
+  "category": "faq",
+  "collection": "nonprofit-impact",
+  "tags": [
+    "faq",
+    "governance",
+    "nonprofit"
+  ],
+  "description": "Boxed separated accordion detailing public audit disclosures, coalition grant selection, and volunteer weekends.",
+  "preview_url": "previews/impact-faq-governance.webp",
+  "mobile_preview_url": "previews/impact-faq-governance-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "impactfaqgovernance-section-10",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "impactfaqgovernance-stack-2",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 20,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "impactfaqgovernance-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Governance, transparency & volunteer questions.",
+                  "size": "3xl",
+                  "weight": "bold"
+                }
+              }
+            ]
+          },
+          {
+            "id": "impactfaqgovernance-accordion-9",
+            "block_id": "core/accordion",
+            "props": {
+              "style": "separated",
+              "allow_multiple": false,
+              "open_first": true
+            },
+            "children": [
+              {
+                "id": "impactfaqgovernance-accordionitem-4",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Where can donors inspect annual audited financial statements?",
+                  "open_by_default": true
+                },
+                "children": [
+                  {
+                    "id": "impactfaqgovernance-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>All audited financial reports and board conflict-of-interest disclosures publish freely in the open Governance Archive without sign-up gates.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactfaqgovernance-accordionitem-6",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "How are local field partner coalitions selected?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "impactfaqgovernance-text-5",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Grants fund community-led watershed boards that co-design soil stabilization plans and retain local stewardship ownership.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "impactfaqgovernance-accordionitem-8",
+                "block_id": "core/accordion-item",
+                "props": {
+                  "title": "Can community members volunteer during seasonal planting weeks?",
+                  "open_by_default": false
+                },
+                "children": [
+                  {
+                    "id": "impactfaqgovernance-text-7",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Seasonal riparian planting weekends open in early spring and autumn across active watershed partner locations.</p>",
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

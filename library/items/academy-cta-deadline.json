@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "slug": "academy-cta-deadline",
+  "title": "Boxed Contrast Banner with Cohort Countdown CTA",
+  "kind": "section",
+  "category": "cta",
+  "collection": "academy-courses",
+  "tags": [
+    "cta",
+    "countdown",
+    "academy"
+  ],
+  "description": "Split lg-radius contrast banner with inline September 2027 countdown and secondary action button.",
+  "preview_url": "previews/academy-cta-deadline.webp",
+  "mobile_preview_url": "previews/academy-cta-deadline-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academyctadeadline-section-8",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "xl"
+        },
+        "children": [
+          {
+            "id": "academyctadeadline-banner-7",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "surface",
+              "bg_gradient": "brand_soft",
+              "content_layout": "split",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": 240,
+              "radius": "lg",
+              "text_scheme": "dark",
+              "padding": {
+                "desktop": {
+                  "top": 40,
+                  "right": 36,
+                  "bottom": 40,
+                  "left": 36
+                },
+                "mobile": {
+                  "top": 28,
+                  "right": 20,
+                  "bottom": 28,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "academyctadeadline-stack-4",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 12,
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "academyctadeadline-heading-1",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h2",
+                      "text": "Reserve your seat for Fall Cohort.",
+                      "size": "3xl",
+                      "weight": "bold"
+                    }
+                  },
+                  {
+                    "id": "academyctadeadline-text-2",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Cohort opens September 14, 2027 (13:00 UTC) with live mentor critique seats capped per studio group.</p>",
+                      "font_size": "base",
+                      "tone": "muted",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "academyctadeadline-countdown-3",
+                    "block_id": "core/countdown",
+                    "props": {
+                      "target_datetime": "2027-09-14T13:00:00Z",
+                      "label": "",
+                      "expired_text": "Registration closed",
+                      "days_label": "Days",
+                      "hours_label": "Hours",
+                      "minutes_label": "Mins",
+                      "seconds_label": "Secs",
+                      "variant": "cards",
+                      "align": "left"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "academyctadeadline-stack-6",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "row",
+                  "gap": 12,
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "id": "academyctadeadline-button-5",
+                    "block_id": "core/button",
+                    "props": {
+                      "link_source": "custom",
+                      "cta": {
+                        "url": "/academy/apply",
+                        "label": "Apply Now",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "variant": "contrast",
+                      "size": "lg",
+                      "radius": "lg",
+                      "icon": "arrow-right",
+                      "icon_pos": "right"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

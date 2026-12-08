@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "slug": "clinic-gallery-sanctuary",
+  "title": "3-Column Soft-Radius Sanctuary Gallery Lightbox",
+  "kind": "section",
+  "category": "gallery",
+  "collection": "wellness-clinic",
+  "tags": [
+    "gallery",
+    "clinic",
+    "sanctuary"
+  ],
+  "description": "Three-column 4:3 lightbox gallery highlighting quiet clinic architecture and tactile room details.",
+  "preview_url": "previews/clinic-gallery-sanctuary.webp",
+  "mobile_preview_url": "previews/clinic-gallery-sanctuary-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "clinic_reception_daylight",
+      "url": "assets/clinic-reception-daylight.webp",
+      "sha256": "333e4b7c1c62a2fa6eb0d61ec5d3e65a20993a67fa9d7f5844c0e8edc510dfbd",
+      "mime_type": "image/webp",
+      "filename": "clinic-reception-daylight.webp",
+      "title": "Sunlit Holistic Clinic Reception Lounge",
+      "alt": "Sunlit modern holistic clinic reception lounge with pale oak seating, acoustic plaster walls, and indoor greenery"
+    },
+    {
+      "key": "clinic_therapy_suite",
+      "url": "assets/clinic-therapy-suite.webp",
+      "sha256": "de2702de7522cb8087d5b81ae57dbb1d4f1d4cc0819b567af7f635c232a3fc66",
+      "mime_type": "image/webp",
+      "filename": "clinic-therapy-suite.webp",
+      "title": "Serene Daylight Consultation & Treatment Suite",
+      "alt": "Calm clinical consultation suite with sheer linen curtains, pale timber cabinetry, and diffused north daylight"
+    },
+    {
+      "key": "clinic_treatment_detail",
+      "url": "assets/clinic-treatment-detail.webp",
+      "sha256": "fccf337c619926ecf1dd396b5599450870a0525a306685add571b84a5fc207b7",
+      "mime_type": "image/webp",
+      "filename": "clinic-treatment-detail.webp",
+      "title": "Stoneware, Organic Linen & Glass Apothecary Vessels",
+      "alt": "Editorial composition of matte ceramic vessels, folded linen towels, and clear amber glass bottles on honed travertine"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "clinicgallerysanctuary-section-5",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "default",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "clinicgallerysanctuary-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "lg",
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 24,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "clinicgallerysanctuary-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Inside the daylight wellness sanctuary.",
+                  "size": "3xl",
+                  "weight": "semibold"
+                }
+              },
+              {
+                "id": "clinicgallerysanctuary-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Natural acoustic timber, low-glare daylighting, and tactile materials selected to ease pre-visit tension.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "clinicgallerysanctuary-gallery-4",
+            "block_id": "core/gallery",
+            "props": {
+              "images": [
+                "$media:clinic_reception_daylight",
+                "$media:clinic_therapy_suite",
+                "$media:clinic_treatment_detail"
+              ],
+              "captions": "Daylight reception lounge with European oak benches\nPrivate consultation & physiotherapy suite\nOrganic flax linen and stoneware apothecary vessels",
+              "layout": "grid",
+              "columns": {
+                "desktop": "3",
+                "tablet": "2",
+                "mobile": "1"
+              },
+              "gap": "16",
+              "aspect_ratio": "4_3",
+              "radius": "xl",
+              "lightbox": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

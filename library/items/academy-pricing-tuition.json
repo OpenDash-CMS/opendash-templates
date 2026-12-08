@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "slug": "academy-pricing-tuition",
+  "title": "3-Tier Cohort Tuition Plans (Self-Paced / Cohort / Team)",
+  "kind": "section",
+  "category": "pricing",
+  "collection": "academy-courses",
+  "tags": [
+    "pricing",
+    "tuition",
+    "academy"
+  ],
+  "description": "Three equal-height pricing cards differentiating self-paced study, mentored live cohort, and team L&D bundles.",
+  "preview_url": "previews/academy-pricing-tuition.webp",
+  "mobile_preview_url": "previews/academy-pricing-tuition-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "academypricingtuition-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "wide",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "academypricingtuition-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "center",
+              "max_width": "lg",
+              "center_box": true,
+              "padding": {
+                "top": 0,
+                "right": 0,
+                "bottom": 28,
+                "left": 0
+              }
+            },
+            "children": [
+              {
+                "id": "academypricingtuition-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Three enrollment formats tailored to how you learn.",
+                  "size": "3xl",
+                  "weight": "bold",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "academypricingtuition-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Transparent sample tuition tiers with itemized receipts ready for employer L&amp;D reimbursement.</p>",
+                  "tone": "muted",
+                  "align": "center",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "academypricingtuition-row-10",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "equal",
+              "columns": {
+                "desktop": 3,
+                "tablet": 1,
+                "mobile": 1
+              },
+              "gap": 24,
+              "v_align": "stretch",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "academypricingtuition-column-5",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "academypricingtuition-pricingcard-4",
+                    "block_id": "core/pricing-card",
+                    "props": {
+                      "name": "Self-Paced Track",
+                      "badge": "",
+                      "price": "$390",
+                      "period": "/ full course",
+                      "description": "Full modular curriculum recordings, notebooks, and reading templates on your own schedule.",
+                      "features": [
+                        {
+                          "text": "All 8 modular curriculum tracks",
+                          "included": true
+                        },
+                        {
+                          "text": "Downloadable starter grid templates",
+                          "included": true
+                        },
+                        {
+                          "text": "Community peer feedback channel",
+                          "included": true
+                        },
+                        {
+                          "text": "Weekly live mentor critiques",
+                          "included": false
+                        }
+                      ],
+                      "cta": {
+                        "url": "/academy/enroll-self",
+                        "label": "Enroll Self-Paced",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "cta_variant": "outline",
+                      "featured": false,
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "academypricingtuition-column-7",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "academypricingtuition-pricingcard-6",
+                    "block_id": "core/pricing-card",
+                    "props": {
+                      "name": "Live Cohort Studio",
+                      "badge": "Most Enrolled",
+                      "price": "$980",
+                      "period": "/ 8-week cohort",
+                      "description": "Small-group studio seat with live instructor critiques, milestone reviews, and capstone evaluation.",
+                      "features": [
+                        {
+                          "text": "All 8 modular curriculum tracks",
+                          "included": true
+                        },
+                        {
+                          "text": "Weekly live studio critiques",
+                          "included": true
+                        },
+                        {
+                          "text": "Capstone spec feedback from mentors",
+                          "included": true
+                        },
+                        {
+                          "text": "Verified completion certificate",
+                          "included": true
+                        }
+                      ],
+                      "cta": {
+                        "url": "/academy/apply",
+                        "label": "Apply for Live Seat",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "cta_variant": "contrast",
+                      "featured": true,
+                      "tone": "default"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "academypricingtuition-column-9",
+                "block_id": "core/column",
+                "props": {
+                  "v_align": "stretch"
+                },
+                "children": [
+                  {
+                    "id": "academypricingtuition-pricingcard-8",
+                    "block_id": "core/pricing-card",
+                    "props": {
+                      "name": "Team Sponsorship",
+                      "badge": "3–5 Seats",
+                      "price": "$2,400",
+                      "period": "/ team bundle",
+                      "description": "Shared cohort access for product and engineering teams with private office hours and L&D invoicing.",
+                      "features": [
+                        {
+                          "text": "Up to 5 live cohort seats",
+                          "included": true
+                        },
+                        {
+                          "text": "Two private team architecture reviews",
+                          "included": true
+                        },
+                        {
+                          "text": "Formal employer reimbursement receipt",
+                          "included": true
+                        },
+                        {
+                          "text": "Shared team capstone workspace",
+                          "included": true
+                        }
+                      ],
+                      "cta": {
+                        "url": "/academy/teams",
+                        "label": "Request Team Invoice",
+                        "new_tab": false,
+                        "nofollow": false
+                      },
+                      "cta_variant": "outline",
+                      "featured": false,
+                      "tone": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

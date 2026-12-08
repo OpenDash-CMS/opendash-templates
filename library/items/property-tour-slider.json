@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "slug": "property-tour-slider",
+  "title": "Full-Bleed Architectural Room Tour Carousel",
+  "kind": "section",
+  "category": "gallery",
+  "collection": "property-realestate",
+  "tags": [
+    "gallery",
+    "slider",
+    "tour",
+    "realestate"
+  ],
+  "description": "Edge-to-edge 1-slide-per-view room sequence carousel showcasing living pavilion, stone kitchen, and dusk pool court.",
+  "preview_url": "previews/property-tour-slider.webp",
+  "mobile_preview_url": "previews/property-tour-slider-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "property_living_pavilion",
+      "url": "assets/property-living-pavilion.webp",
+      "sha256": "8e1bde78718b485be837d841004cf6a76d2c20d08a0bbfc3bbc3a6cf5ac395b1",
+      "mime_type": "image/webp",
+      "filename": "property-living-pavilion.webp",
+      "title": "Double-Height Travertine Living Pavilion",
+      "alt": "Sunlit double-height living pavilion with blackened steel floor-to-ceiling glazing, travertine stone floor, and low linen sofa"
+    },
+    {
+      "key": "property_kitchen_stone",
+      "url": "assets/property-kitchen-stone.webp",
+      "sha256": "9d549d4769d0d59683529983318fd506eee5640e63037c7f02734e7a40713e9e",
+      "mime_type": "image/webp",
+      "filename": "property-kitchen-stone.webp",
+      "title": "Monolithic Honed Travertine Kitchen Island",
+      "alt": "Sculptural honed travertine kitchen island paired with rift-cut white oak cabinetry and brushed bronze fixtures in daylight"
+    },
+    {
+      "key": "property_courtyard_pool",
+      "url": "assets/property-courtyard-pool.webp",
+      "sha256": "f2c71d27b1cb229a38b66e37350f3eb96bd42e8f2b9db537a51bef6fa6676dc5",
+      "mime_type": "image/webp",
+      "filename": "property-courtyard-pool.webp",
+      "title": "Twilight Courtyard & Still Reflecting Pool",
+      "alt": "Architectural dusk courtyard overlooking mirror-still reflecting pool and warmly illuminated limestone colonnade"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "propertytourslider-section-20",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "propertytourslider-stack-3",
+            "block_id": "core/stack",
+            "props": {
+              "direction": "column",
+              "gap": 10,
+              "align": "start",
+              "max_width": "xl",
+              "center_box": true,
+              "padding": {
+                "desktop": {
+                  "top": 0,
+                  "right": 32,
+                  "bottom": 24,
+                  "left": 32
+                },
+                "mobile": {
+                  "top": 0,
+                  "right": 16,
+                  "bottom": 20,
+                  "left": 16
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "propertytourslider-heading-1",
+                "block_id": "core/heading",
+                "props": {
+                  "level": "h2",
+                  "text": "Architectural room sequence tour.",
+                  "size": "3xl",
+                  "weight": "medium"
+                }
+              },
+              {
+                "id": "propertytourslider-text-2",
+                "block_id": "core/text",
+                "props": {
+                  "content": "<p>Step through interior daylit rooms, sculpted stonework, and dusk courtyard thresholds.</p>",
+                  "tone": "muted",
+                  "max_width": "prose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "propertytourslider-slider-19",
+            "block_id": "core/slider",
+            "props": {
+              "slides_per_view": {
+                "desktop": "1",
+                "tablet": "1",
+                "mobile": "1"
+              },
+              "gap": 0,
+              "show_arrows": true,
+              "show_dots": true,
+              "loop": true,
+              "aria_label": "Residence Architectural Room Tour"
+            },
+            "children": [
+              {
+                "id": "propertytourslider-slide-8",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertytourslider-stack-7",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertytourslider-image-4",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_living_pavilion",
+                          "alt": "01 / Double-Height Living Pavilion",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-heading-5",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "01 / Double-Height Living Pavilion",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-text-6",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Blackened steel glazing framing uninterrupted travertine planes and afternoon garden shade.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "propertytourslider-slide-13",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertytourslider-stack-12",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertytourslider-image-9",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_kitchen_stone",
+                          "alt": "02 / Honed Limestone Culinary Island",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-heading-10",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "02 / Honed Limestone Culinary Island",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-text-11",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Custom rift-cut white oak full-height millwork paired with a single-slab travertine monolith.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "propertytourslider-slide-18",
+                "block_id": "core/slide",
+                "children": [
+                  {
+                    "id": "propertytourslider-stack-17",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start",
+                      "padding": {
+                        "desktop": {
+                          "top": 0,
+                          "right": 48,
+                          "bottom": 12,
+                          "left": 48
+                        },
+                        "mobile": {
+                          "top": 0,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "id": "propertytourslider-image-14",
+                        "block_id": "core/image",
+                        "props": {
+                          "image": "$media:property_courtyard_pool",
+                          "alt": "03 / Twilight Reflecting Court",
+                          "aspect_ratio": "16_9",
+                          "object_fit": "cover",
+                          "radius": "none"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-heading-15",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h3",
+                          "text": "03 / Twilight Reflecting Court",
+                          "size": "xl",
+                          "weight": "medium"
+                        }
+                      },
+                      {
+                        "id": "propertytourslider-text-16",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Limestone colonnade opening directly onto a still architectural courtyard pool.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "slug": "clinic-faq-visits",
+  "title": "Split Pre-Visit Clinic Questions & Bordered Accordion",
+  "kind": "section",
+  "category": "faq",
+  "collection": "wellness-clinic",
+  "tags": [
+    "faq",
+    "clinic",
+    "visits"
+  ],
+  "description": "5/7 boxed support layout answering referrals, intake records, telehealth, and rescheduling policies.",
+  "preview_url": "previews/clinic-faq-visits.webp",
+  "mobile_preview_url": "previews/clinic-faq-visits-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "clinicfaqvisits-section-17",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "content_width": "boxed",
+          "surface": "alt",
+          "spacing_y": "lg"
+        },
+        "children": [
+          {
+            "id": "clinicfaqvisits-row-16",
+            "block_id": "core/row",
+            "props": {
+              "layout_mode": "grid_12",
+              "gap": 32,
+              "v_align": "start",
+              "stack_below": "lg"
+            },
+            "children": [
+              {
+                "id": "clinicfaqvisits-column-5",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 5,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "clinicfaqvisits-stack-4",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "column",
+                      "gap": 12,
+                      "align": "start"
+                    },
+                    "children": [
+                      {
+                        "id": "clinicfaqvisits-heading-1",
+                        "block_id": "core/heading",
+                        "props": {
+                          "level": "h2",
+                          "text": "Before your first clinic visit.",
+                          "size": "3xl",
+                          "weight": "semibold"
+                        }
+                      },
+                      {
+                        "id": "clinicfaqvisits-text-2",
+                        "block_id": "core/text",
+                        "props": {
+                          "content": "<p>Helpful logistical notes covering referral requirements, arrival timing, and how follow-up care records are shared.</p>",
+                          "tone": "muted",
+                          "max_width": "prose"
+                        }
+                      },
+                      {
+                        "id": "clinicfaqvisits-button-3",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/clinic/contact",
+                            "label": "Message Care Coordinator",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "outline",
+                          "size": "md",
+                          "radius": "full"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "clinicfaqvisits-column-15",
+                "block_id": "core/column",
+                "props": {
+                  "span": {
+                    "desktop": 7,
+                    "tablet": 12,
+                    "mobile": 12
+                  }
+                },
+                "children": [
+                  {
+                    "id": "clinicfaqvisits-accordion-14",
+                    "block_id": "core/accordion",
+                    "props": {
+                      "style": "bordered",
+                      "allow_multiple": false,
+                      "open_first": true
+                    },
+                    "children": [
+                      {
+                        "id": "clinicfaqvisits-accordionitem-7",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "Do I need a specialist referral before scheduling?",
+                          "open_by_default": true
+                        },
+                        "children": [
+                          {
+                            "id": "clinicfaqvisits-text-6",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>No referral is needed for primary wellness consultations, physical therapy intakes, or preventive screening visits.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "clinicfaqvisits-accordionitem-9",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "What records should I bring to an intake appointment?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "clinicfaqvisits-text-8",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Recent bloodwork panels, current medication dosages, and prior imaging reports help avoid repeating recent tests.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "clinicfaqvisits-accordionitem-11",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "How are telehealth follow-up appointments handled?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "clinicfaqvisits-text-10",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Follow-up consultations reviewing lab results or exercise progressions can be booked either in-clinic or by video call.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "clinicfaqvisits-accordionitem-13",
+                        "block_id": "core/accordion-item",
+                        "props": {
+                          "title": "What is the rescheduling window?",
+                          "open_by_default": false
+                        },
+                        "children": [
+                          {
+                            "id": "clinicfaqvisits-text-12",
+                            "block_id": "core/text",
+                            "props": {
+                              "content": "<p>Appointments may be rescheduled online or through reception at least 24 hours ahead without fee penalties.</p>",
+                              "tone": "muted"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

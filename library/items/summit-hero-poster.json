@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "slug": "summit-hero-poster",
+  "title": "Bleed Brand Poster Banner Hero + Event Countdown",
+  "kind": "section",
+  "category": "hero",
+  "collection": "event-summit",
+  "tags": [
+    "hero",
+    "conference",
+    "poster",
+    "countdown"
+  ],
+  "description": "Edge-to-edge brand poster banner pairing left-aligned extrabold display type, explicit date/city, countdown, and sharp contrast CTA.",
+  "preview_url": "previews/summit-hero-poster.webp",
+  "mobile_preview_url": "previews/summit-hero-poster-mobile.webp",
+  "min_cms_version": "0.1.0",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "assets": [
+    {
+      "key": "summit_auditorium_stage",
+      "url": "assets/summit-auditorium-stage.webp",
+      "sha256": "bfc462ca3e219be0be3716dd0a63bc0ac90f549bbdb889a31bf7c3dc8c40e0e8",
+      "mime_type": "image/webp",
+      "filename": "summit-auditorium-stage.webp",
+      "title": "Concrete Conference Auditorium & Stage Beams",
+      "alt": "Architectural concrete auditorium bathed in directional warm-white stage lighting beams over dark tiered seating"
+    }
+  ],
+  "document": {
+    "schema_version": 1,
+    "blocks": [
+      {
+        "id": "summitheroposter-section-11",
+        "block_id": "core/section",
+        "props": {
+          "tag": "section",
+          "bleed": true,
+          "surface": "brand",
+          "text_scheme": "light",
+          "spacing_y": "none"
+        },
+        "children": [
+          {
+            "id": "summitheroposter-banner-10",
+            "block_id": "core/banner",
+            "props": {
+              "tone": "brand",
+              "bg_image": "$media:summit_auditorium_stage",
+              "bg_overlay": "#0f172a99",
+              "bg_gradient": "brand_soft",
+              "content_layout": "stacked",
+              "h_align": "start",
+              "v_align": "center",
+              "min_height": {
+                "desktop": 600,
+                "tablet": 520,
+                "mobile": 480
+              },
+              "radius": "none",
+              "text_scheme": "light",
+              "padding": {
+                "desktop": {
+                  "top": 72,
+                  "right": 48,
+                  "bottom": 72,
+                  "left": 48
+                },
+                "mobile": {
+                  "top": 48,
+                  "right": 20,
+                  "bottom": 48,
+                  "left": 20
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "summitheroposter-stack-9",
+                "block_id": "core/stack",
+                "props": {
+                  "direction": "column",
+                  "gap": 16,
+                  "align": "start",
+                  "max_width": "xl"
+                },
+                "children": [
+                  {
+                    "id": "summitheroposter-text-1",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>OCTOBER 14–16, 2027 • ZURICH &amp; LIVESTREAM</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "summitheroposter-heading-2",
+                    "block_id": "core/heading",
+                    "props": {
+                      "level": "h1",
+                      "text": "Systems & Interfaces Summit 2027.",
+                      "size": "display",
+                      "weight": "extrabold",
+                      "tracking": "tight",
+                      "line_height": "tight",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "summitheroposter-text-3",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p>Three days of single-hall architectural talks, hands-on layout workshops, and unscripted engineering roundtables.</p>",
+                      "font_size": "lg",
+                      "tone": "default",
+                      "max_width": "prose"
+                    }
+                  },
+                  {
+                    "id": "summitheroposter-text-4",
+                    "block_id": "core/text",
+                    "props": {
+                      "content": "<p><strong>OPENING KEYNOTE • 14 OCT 2027 • 07:00 UTC</strong></p>",
+                      "font_size": "sm",
+                      "tone": "default"
+                    }
+                  },
+                  {
+                    "id": "summitheroposter-countdown-5",
+                    "block_id": "core/countdown",
+                    "props": {
+                      "target_datetime": "2027-10-14T07:00:00Z",
+                      "label": "",
+                      "expired_text": "Summit doors are open",
+                      "days_label": "Days",
+                      "hours_label": "Hours",
+                      "minutes_label": "Mins",
+                      "seconds_label": "Secs",
+                      "variant": "cards",
+                      "align": "left"
+                    }
+                  },
+                  {
+                    "id": "summitheroposter-stack-8",
+                    "block_id": "core/stack",
+                    "props": {
+                      "direction": "row",
+                      "gap": 12,
+                      "wrap": true
+                    },
+                    "children": [
+                      {
+                        "id": "summitheroposter-button-6",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/summit/passes",
+                            "label": "Register Summit Pass",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "contrast",
+                          "size": "lg",
+                          "radius": "none",
+                          "icon": "arrow-right",
+                          "icon_pos": "right"
+                        }
+                      },
+                      {
+                        "id": "summitheroposter-button-7",
+                        "block_id": "core/button",
+                        "props": {
+                          "link_source": "custom",
+                          "cta": {
+                            "url": "/summit/schedule",
+                            "label": "Browse Schedule",
+                            "new_tab": false,
+                            "nofollow": false
+                          },
+                          "variant": "secondary",
+                          "size": "lg",
+                          "radius": "none"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
