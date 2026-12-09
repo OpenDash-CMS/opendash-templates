@@ -3,6 +3,7 @@
 Design research workspace, multi-style review framework, and portable **`CloudLibraryV1`** template collections for [OpenDash CMS](https://github.com/OpenDash-CMS/opendash-cms).
 
 - **Authoring & Design Review Rules:** [AGENTS.md](AGENTS.md)
+- **EGM Design Specifications:** [docs/designs/SITEMAP.md](docs/designs/SITEMAP.md)
 - **Research Workflow & Brief Template:** [research/README.md](research/README.md) · [research/TEMPLATE-BRIEF.md](research/TEMPLATE-BRIEF.md)
 - **Cloud Library Package Spec:** [library/README.md](library/README.md)
 
@@ -12,23 +13,26 @@ Design research workspace, multi-style review framework, and portable **`CloudLi
 opendash-templates/
 ├── .agents/
 │   └── skills/
-│       ├── README.md                # Bundled design skill manifest & upstream tracking
-│       └── ui-ux-pro-max/           # Searchable UI/UX styles, palettes, typography & UX rules
-├── AGENTS.md                        # CloudLibraryV1 guardrails & 4-lens Design Review gates
-├── README.md                        # Overview & authoring/validation/packaging quickstart
+│       ├── README.md                    # Bundled design & EGM skill manifest
+│       ├── opendash-templates-elephant/ # EGM context loader & research bridge skill
+│       └── ui-ux-pro-max/               # Searchable UI/UX styles, palettes, typography & UX rules
+├── AGENTS.md                            # EGM workflow, CloudLibraryV1 guardrails & 4-lens Design Review
+├── README.md                            # Overview & authoring/validation/packaging quickstart
+├── docs/designs/                        # EGM design specs & SITEMAP.md (linked to research/)
 ├── research/
-│   ├── README.md                    # Collection brief, block mapping & critique workflow
-│   └── TEMPLATE-BRIEF.md            # Reusable brief & 4-lens scorecard template
+│   ├── README.md                        # Collection brief, block mapping & critique workflow
+│   └── TEMPLATE-BRIEF.md                # Reusable brief & 4-lens scorecard template
 ├── library/
-│   ├── README.md                    # CloudLibraryV1 JSON & asset limits reference
-│   ├── categories.json              # 10 canonical section & page categories
-│   ├── collections.json             # Curated template collections
-│   ├── items/                       # Portable CloudTemplatePackageRawV1 JSON items
-│   ├── assets/                      # Self-contained .webp/.png/.jpg assets ($media:<key>)
-│   └── previews/                    # Captured desktop (800w) & mobile (390w) .webp previews
+│   ├── README.md                        # CloudLibraryV1 JSON & asset limits reference
+│   ├── categories.json                  # 10 canonical section & page categories
+│   ├── collections.json                 # Curated template collections
+│   ├── items/                           # Portable CloudTemplatePackageRawV1 JSON items
+│   ├── assets/                          # Self-contained .webp/.png/.jpg assets ($media:<key>)
+│   └── previews/                        # Captured desktop (800w) & mobile (390w) .webp previews
 ├── scripts/
-│   └── cloud_pack.py                # Validate, compute SHA-256 assets, build feeds & Hub ZIPs
-└── dist/                            # (.gitignore) Built static feeds & Hub import ZIPs
+│   ├── check-plans.py                   # Markdown links & EGM spec gate validator
+│   └── cloud_pack.py                    # Validate, compute SHA-256 assets, build feeds & Hub ZIPs
+└── dist/                                # (.gitignore) Built static feeds & Hub import ZIPs
 ```
 
 ## Quickstart

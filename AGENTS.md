@@ -2,6 +2,21 @@
 
 This repository hosts design research, collection briefs, and portable **`CloudLibraryV1`** template packages for [OpenDash CMS](https://github.com/OpenDash-CMS/opendash-cms). Review [README.md](README.md), [library/README.md](library/README.md), and [research/README.md](research/README.md) before authoring templates.
 
+## 0. Quy trình EGM Tinh gọn (7 Bước & Cầu nối `research/`)
+
+`opendash-templates` áp dụng **quy trình 7 bước EGM Tinh gọn** cho collection mới, thay đổi schema `CloudLibraryV1` hoặc pipeline `scripts/cloud_pack.py` (chi tiết tại [docs/designs/README.md](docs/designs/README.md)):
+
+1. **Đề bài (Owner):** Chủ dự án nêu bộ collection mới hoặc thay đổi schema/pipeline/diversity.
+2. **Nghiên cứu EGM (Agent — Elephant + Goldfish + `ui-ux-pro-max`):** Nạp ngữ cảnh qua [`.agents/skills/opendash-templates-elephant/SKILL.md`](.agents/skills/opendash-templates-elephant/SKILL.md) và [docs/designs/SITEMAP.md](docs/designs/SITEMAP.md). Với collection mới, viết `research/<collection-slug>/brief.md` (7-axis Architectural DNA + `ui-ux-pro-max` Structural Translation) và tạo `docs/designs/<collection-slug>.md` làm cổng duyệt EGM trỏ trực tiếp tới `research/<collection-slug>/{brief,review-notes}.md` (không viết trùng), rồi đăng ký vào `SITEMAP.md` và chạy 1 vòng Goldfish gọn (hoặc bỏ qua nếu Owner yêu cầu làm nhanh).
+3. **Giải thích bằng ngôn ngữ tự nhiên (Agent):** Tóm tắt cho Owner: **collection/thay đổi làm gì, 7-axis DNA & danh sách item, phần không làm, và rủi ro portability/diversity**.
+4. **Duyệt hướng (Owner):** Owner chốt phương án → đặt `**Status:** Approved` kèm đủ 3 trường provenance (`**Approved By:**`, `**Approval Evidence:**`, `**Goldfish Review:**`) và không còn `Open Questions` mở hay `TODO`/`TBD`.
+5. **Triển khai & Kiểm chứng:** Hoàn thiện `library/items/`, `library/assets/`, `library/previews/`, `research/<collection-slug>/review-notes.md`; chạy `cloud_pack.py --self-test`, `cloud_pack.py check`, `cloud_pack.py diversity`, kiểm chứng import cô lập, `python3 scripts/check-plans.py`, `git diff --check` và 1 lượt drift-check gọn (`/egm-drift-report`).
+6. **Báo cáo bằng ngôn ngữ tự nhiên (Agent):** Tóm tắt hạng mục đã xong, kết quả `cloud_pack.py` & visual QA thực chạy, giới hạn còn lại (nếu có) và branch/SHA/PR.
+7. **Chốt, Merge & Cập nhật SITEMAP:** Merge vào `main` (qua PR hoặc commit/merge nhánh linh hoạt) và cập nhật trạng thái trong [docs/designs/SITEMAP.md](docs/designs/SITEMAP.md).
+
+- **Ngưỡng miễn spec (Fast-Track):** Chỉnh sửa nhỏ 1–2 item có sẵn, thay ảnh trong `library/assets/`, chụp lại preview `.webp` hoặc cập nhật nhỏ ở `research/` / README có thể làm thẳng không cần mở spec mới.
+- **Tiết kiệm Token EGM:** Truyền `file#Lstart-Lend` cho Goldfish; tối đa 2 vòng review; truyền `Model: "flash"` cho `research`, `browser`, `egm-structural`, `egm-style`, `egm-comprehension`.
+
 ## 1. `CloudLibraryV1` Portability & Honesty Guardrails
 
 - **Core-Only Portable Blocks:** Every node in `document.blocks` must use `core/*` blocks. Never include site-bound or unsafe blocks in `FORBIDDEN_CLOUD_BLOCKS` (`core/pattern-ref`, `core/contact-form`, `core/template-part`, `core/entry-*`, `core/archive-*`, `core/taxonomy-filter`, `core/search-*`, `core/menu`, `core/site-brand`, `core/video`, `core/html`, `core/toc`, `core/breadcrumbs`, `core/language-switcher`). `core/list` is permitted **only** when `kind == "page"`.
