@@ -185,8 +185,8 @@
                     "props": {
                       "image": "$media:academy_studio_workshop",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "elevated",
+                      "aspect_ratio": "16_9",
+                      "surface": "elevated",
                       "tone": "default",
                       "radius": "lg"
                     },

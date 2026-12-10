@@ -284,8 +284,8 @@
                     "props": {
                       "image": "$media:summit_auditorium_stage",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "16_9",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "none"
                     },
@@ -340,8 +340,8 @@
                     "props": {
                       "image": "$media:summit_workshop_table",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "16_9",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "none"
                     },
@@ -395,7 +395,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "muted",
                       "radius": "none",
                       "icon": "sparkles",
@@ -451,7 +451,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "muted",
                       "radius": "none",
                       "icon": "sparkles",

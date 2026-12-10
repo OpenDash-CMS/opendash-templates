@@ -104,9 +104,9 @@
                 "props": {
                   "image": "$media:craft_flagship_object",
                   "media_position": "left",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
-                  "tone": "ghost",
+                  "aspect_ratio": "4_3",
+                  "surface": "none",
+                  "tone": "default",
                   "radius": "xl",
                   "padding": {
                     "desktop": {
@@ -169,9 +169,9 @@
                 "props": {
                   "image": "$media:craft_atelier_detail",
                   "media_position": "right",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
-                  "tone": "ghost",
+                  "aspect_ratio": "4_3",
+                  "surface": "none",
+                  "tone": "default",
                   "radius": "xl",
                   "padding": {
                     "desktop": {

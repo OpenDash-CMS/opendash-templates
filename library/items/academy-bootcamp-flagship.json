@@ -202,8 +202,8 @@
                     "props": {
                       "image": "$media:academy_studio_workshop",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "elevated",
+                      "aspect_ratio": "16_9",
+                      "surface": "elevated",
                       "tone": "default",
                       "radius": "lg"
                     },
@@ -515,9 +515,9 @@
             "block_id": "core/slider",
             "props": {
               "slides_per_view": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
               "gap": 20,
               "show_arrows": true,
@@ -536,8 +536,8 @@
                     "props": {
                       "image": "$media:academy_studio_workshop",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "16_9",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "lg"
                     },
@@ -575,8 +575,8 @@
                     "props": {
                       "image": "$media:academy_capstone_sprint",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "16_9",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "lg"
                     },
@@ -614,8 +614,8 @@
                     "props": {
                       "image": "$media:academy_mentor_critique",
                       "media_position": "top",
-                      "media_ratio": "16_9",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "16_9",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "lg"
                     },

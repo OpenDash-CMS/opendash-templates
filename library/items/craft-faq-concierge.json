@@ -56,7 +56,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "flat",
+                      "surface": "flat",
                       "tone": "default",
                       "radius": "xl"
                     },

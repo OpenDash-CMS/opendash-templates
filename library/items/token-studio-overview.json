@@ -263,7 +263,7 @@
                         "block_id": "core/card",
                         "props": {
                           "media_position": "none",
-                          "surface_style": "bordered",
+                          "surface": "bordered",
                           "tone": "default",
                           "icon": "settings",
                           "icon_style": "badge",
@@ -308,7 +308,7 @@
                         "block_id": "core/card",
                         "props": {
                           "media_position": "none",
-                          "surface_style": "bordered",
+                          "surface": "bordered",
                           "tone": "default",
                           "icon": "shield",
                           "icon_style": "badge",
@@ -353,7 +353,7 @@
                         "block_id": "core/card",
                         "props": {
                           "media_position": "none",
-                          "surface_style": "bordered",
+                          "surface": "bordered",
                           "tone": "default",
                           "icon": "globe",
                           "icon_style": "badge",

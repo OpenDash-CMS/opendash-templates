@@ -63,9 +63,9 @@
             "block_id": "core/slider",
             "props": {
               "slides_per_view": {
-                "desktop": "2",
-                "tablet": "1",
-                "mobile": "1"
+                "desktop": 2,
+                "tablet": 1,
+                "mobile": 1
               },
               "gap": 20,
               "show_arrows": true,

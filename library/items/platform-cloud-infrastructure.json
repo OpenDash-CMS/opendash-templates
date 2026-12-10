@@ -479,7 +479,7 @@
                             "block_id": "core/card",
                             "props": {
                               "media_position": "none",
-                              "surface_style": "bordered",
+                              "surface": "bordered",
                               "tone": "default",
                               "radius": "md",
                               "icon": "settings",
@@ -527,7 +527,7 @@
                             "block_id": "core/card",
                             "props": {
                               "media_position": "none",
-                              "surface_style": "bordered",
+                              "surface": "bordered",
                               "tone": "default",
                               "radius": "md",
                               "icon": "shield",
@@ -575,7 +575,7 @@
                             "block_id": "core/card",
                             "props": {
                               "media_position": "none",
-                              "surface_style": "bordered",
+                              "surface": "bordered",
                               "tone": "default",
                               "radius": "md",
                               "icon": "lock",
@@ -623,7 +623,7 @@
                             "block_id": "core/card",
                             "props": {
                               "media_position": "none",
-                              "surface_style": "bordered",
+                              "surface": "bordered",
                               "tone": "default",
                               "radius": "md",
                               "icon": "file-text",
@@ -1169,7 +1169,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "md"
                     },
@@ -1264,7 +1264,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "muted",
                       "radius": "md"
                     },

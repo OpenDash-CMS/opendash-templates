@@ -110,11 +110,11 @@
               "captions": "Carafe & Brass Vessel on Limestone\nUnglazed Stoneware & Walnut Joinery\nMain Dining Room at Golden Hour",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "24",
+              "gap": 24,
               "aspect_ratio": "4_3",
               "radius": "xl",
               "lightbox": true,

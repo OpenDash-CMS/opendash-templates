@@ -239,9 +239,9 @@
                 "props": {
                   "image": "$media:craft_flagship_object",
                   "media_position": "left",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
-                  "tone": "ghost",
+                  "aspect_ratio": "4_3",
+                  "surface": "none",
+                  "tone": "default",
                   "radius": "xl",
                   "padding": {
                     "desktop": {
@@ -304,9 +304,9 @@
                 "props": {
                   "image": "$media:craft_atelier_detail",
                   "media_position": "right",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
-                  "tone": "ghost",
+                  "aspect_ratio": "4_3",
+                  "surface": "none",
+                  "tone": "default",
                   "radius": "xl",
                   "padding": {
                     "desktop": {
@@ -564,11 +564,11 @@
               "captions": "Carafe & Brass Vessel on Limestone\nUnglazed Stoneware & Walnut Joinery\nMain Dining Room at Golden Hour",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "24",
+              "gap": 24,
               "aspect_ratio": "4_3",
               "radius": "xl",
               "lightbox": true,
@@ -613,7 +613,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "flat",
+                      "surface": "flat",
                       "tone": "default",
                       "radius": "xl"
                     },
