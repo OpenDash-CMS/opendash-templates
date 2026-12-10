@@ -114,8 +114,8 @@
                     "props": {
                       "image": "$media:clinic_practitioner_portrait",
                       "media_position": "top",
-                      "media_ratio": "1_1",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "1_1",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "xl"
                     },
@@ -161,8 +161,8 @@
                     "props": {
                       "image": "$media:clinic_therapy_suite",
                       "media_position": "top",
-                      "media_ratio": "1_1",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "1_1",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "xl"
                     },

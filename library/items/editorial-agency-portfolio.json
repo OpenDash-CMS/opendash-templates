@@ -286,11 +286,11 @@
               "captions": "Plate 01 — Linen Monograph Spread on Limestone Plinth\nPlate 02 — Plastered Gallery Room with Archival Prints\nPlate 03 — Studio Material Study: Travertine & Brass",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "24",
+              "gap": 24,
               "aspect_ratio": "4_3",
               "radius": "none",
               "lightbox": true,
@@ -483,9 +483,9 @@
                         "props": {
                           "image": "$media:editorial_plate_01",
                           "media_position": "right",
-                          "media_ratio": "4_3",
-                          "surface_style": "flat",
-                          "tone": "ghost",
+                          "aspect_ratio": "4_3",
+                          "surface": "none",
+                          "tone": "default",
                           "radius": "none",
                           "padding": {
                             "desktop": {
@@ -800,9 +800,10 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
-                      "tone": "outline",
-                      "radius": "none"
+                      "surface": "bordered",
+                      "tone": "default",
+                      "radius": "none",
+                      "bg_color": "transparent"
                     },
                     "children": [
                       {

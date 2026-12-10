@@ -107,11 +107,11 @@
               "captions": "Double-height glazing and travertine floors\nMonolith honed limestone island & white oak\nReflective dusk courtyard colonnade",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "16",
+              "gap": 16,
               "aspect_ratio": "4_3",
               "radius": "none",
               "lightbox": true

@@ -214,9 +214,9 @@
                         "props": {
                           "image": "$media:editorial_plate_01",
                           "media_position": "right",
-                          "media_ratio": "4_3",
-                          "surface_style": "flat",
-                          "tone": "ghost",
+                          "aspect_ratio": "4_3",
+                          "surface": "none",
+                          "tone": "default",
                           "radius": "none",
                           "padding": {
                             "desktop": {

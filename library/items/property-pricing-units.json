@@ -112,7 +112,7 @@
             "block_id": "core/card",
             "props": {
               "media_position": "none",
-              "surface_style": "bordered",
+              "surface": "bordered",
               "tone": "default",
               "radius": "none"
             },

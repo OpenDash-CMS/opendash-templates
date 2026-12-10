@@ -147,7 +147,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "elevated",
+                      "surface": "elevated",
                       "tone": "contrast",
                       "radius": "2xl"
                     },
@@ -191,7 +191,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "brand",
                       "radius": "2xl"
                     },

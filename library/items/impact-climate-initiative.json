@@ -294,8 +294,8 @@
                     "props": {
                       "image": "$media:impact_community_solar",
                       "media_position": "top",
-                      "media_ratio": "4_3",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "4_3",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "md"
                     },
@@ -341,8 +341,8 @@
                     "props": {
                       "image": "$media:impact_field_researchers",
                       "media_position": "top",
-                      "media_ratio": "4_3",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "4_3",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "md"
                     },
@@ -448,7 +448,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "md"
                     },
@@ -535,7 +535,7 @@
                     "block_id": "core/card",
                     "props": {
                       "media_position": "none",
-                      "surface_style": "bordered",
+                      "surface": "bordered",
                       "tone": "muted",
                       "radius": "md"
                     },

@@ -106,11 +106,11 @@
               "captions": "Daylight reception lounge with European oak benches\nPrivate consultation & physiotherapy suite\nOrganic flax linen and stoneware apothecary vessels",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "16",
+              "gap": 16,
               "aspect_ratio": "4_3",
               "radius": "xl",
               "lightbox": true

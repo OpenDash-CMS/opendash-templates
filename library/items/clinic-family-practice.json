@@ -365,8 +365,8 @@
                     "props": {
                       "image": "$media:clinic_practitioner_portrait",
                       "media_position": "top",
-                      "media_ratio": "1_1",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "1_1",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "xl"
                     },
@@ -412,8 +412,8 @@
                     "props": {
                       "image": "$media:clinic_therapy_suite",
                       "media_position": "top",
-                      "media_ratio": "1_1",
-                      "surface_style": "bordered",
+                      "aspect_ratio": "1_1",
+                      "surface": "bordered",
                       "tone": "default",
                       "radius": "xl"
                     },
@@ -564,7 +564,7 @@
             "block_id": "core/card",
             "props": {
               "media_position": "none",
-              "surface_style": "bordered",
+              "surface": "bordered",
               "tone": "muted",
               "radius": "xl"
             },
@@ -730,11 +730,11 @@
               "captions": "Daylight reception lounge with European oak benches\nPrivate consultation & physiotherapy suite\nOrganic flax linen and stoneware apothecary vessels",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "16",
+              "gap": 16,
               "aspect_ratio": "4_3",
               "radius": "xl",
               "lightbox": true
@@ -937,7 +937,7 @@
             "block_id": "core/card",
             "props": {
               "media_position": "none",
-              "surface_style": "elevated",
+              "surface": "elevated",
               "tone": "default",
               "radius": "xl"
             },

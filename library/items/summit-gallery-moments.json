@@ -97,11 +97,11 @@
               "captions": "Main auditorium keynote stage\nSmall-group concrete & oak studio roundtables\nDaylight registration and transit atrium",
               "layout": "grid",
               "columns": {
-                "desktop": "3",
-                "tablet": "2",
-                "mobile": "1"
+                "desktop": 3,
+                "tablet": 2,
+                "mobile": 1
               },
-              "gap": "16",
+              "gap": 16,
               "aspect_ratio": "16_9",
               "radius": "none",
               "lightbox": true

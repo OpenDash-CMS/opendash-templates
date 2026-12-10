@@ -235,8 +235,8 @@
                 "props": {
                   "image": "$media:creator_desk_journal",
                   "media_position": "left",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
+                  "aspect_ratio": "4_3",
+                  "surface": "flat",
                   "tone": "default",
                   "radius": "none"
                 },
@@ -286,8 +286,8 @@
                 "props": {
                   "image": "$media:creator_print_zines",
                   "media_position": "left",
-                  "media_ratio": "4_3",
-                  "surface_style": "flat",
+                  "aspect_ratio": "4_3",
+                  "surface": "flat",
                   "tone": "default",
                   "radius": "none"
                 },

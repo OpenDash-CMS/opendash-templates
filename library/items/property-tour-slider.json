@@ -109,9 +109,9 @@
             "block_id": "core/slider",
             "props": {
               "slides_per_view": {
-                "desktop": "1",
-                "tablet": "1",
-                "mobile": "1"
+                "desktop": 1,
+                "tablet": 1,
+                "mobile": 1
               },
               "gap": 0,
               "show_arrows": true,
